@@ -17,6 +17,11 @@ DOMAINS = [
     "britannica.com",
     "loc.gov",
     "dol.gov",
+    "nyc.gov",
+    "investor.gov",
+    "ecfr.gov",
+    "irs.gov",
+    "census.gov",
     "etymonline.com",
     "teachingenglish.org.uk",
 ]

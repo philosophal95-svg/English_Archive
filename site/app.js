@@ -130,6 +130,7 @@ const scopes = {
   episode: "출처 확인 등장",
   title: "제목 어휘",
   synopsis: "줄거리 출처 확인",
+  series: "작품 소개 어휘",
 };
 const empty = (s) => '<p class="empty">' + esc(s) + "</p>";
 const overviewText = (d) =>
@@ -376,9 +377,90 @@ function controls(i) {
     "</div>"
   );
 }
+function studyFigure(f) {
+  if (!f) return "";
+  const pins = f.panels
+    .map((p, n) =>
+      p.pin
+        ? '<span class="figure-pin" aria-hidden="true" style="left:' +
+          Number(p.pin.x) +
+          "%;top:" +
+          Number(p.pin.y) +
+          '%">' +
+          (n + 1) +
+          "</span>"
+        : "",
+    )
+    .join("");
+  const image = f.image
+    ? '<div class="figure-art"><img loading="lazy" src="./' +
+      attr(f.image) +
+      '" alt="' +
+      attr(f.panels.map((p) => p.label + " · " + p.value).join(", ")) +
+      '">' +
+      pins +
+      "</div>"
+    : "";
+  const panels = f.panels
+    .map(
+      (p, n) =>
+        "<li><small>" +
+        (p.pin ? n + 1 + " · " : "") +
+        esc(p.label) +
+        "</small><strong>" +
+        esc(p.value) +
+        "</strong><span>" +
+        esc(p.detail) +
+        "</span></li>",
+    )
+    .join("");
+  return (
+    '<figure class="field-figure ' +
+    attr(f.layout) +
+    '"><figcaption><h4>' +
+    esc(f.title) +
+    "</h4><p>" +
+    esc(f.caption) +
+    "</p></figcaption>" +
+    image +
+    "<ol>" +
+    panels +
+    "</ol><details><summary>" +
+    esc(f.question) +
+    "</summary><p>" +
+    esc(f.answer) +
+    "</p></details></figure>"
+  );
+}
+function viewingGuide(id, d) {
+  const illustrated = d.items.filter((i) => i.figure);
+  if (!illustrated.length) return "";
+  const first = illustrated.find((i) => i.figure.image) || illustrated[0];
+  return (
+    '<section class="study-item guide"><h2>시청 전 읽을 그림</h2>' +
+    studyFigure(first.figure) +
+    '<div class="tools">' +
+    link(url("episode", id, "culture"), "배경 해설 읽기 →", "btn") +
+    link(url("episode", id, "scene"), "시청하며 장면 비교하기 →", "btn") +
+    link(url("episode", id, "quiz"), "시청 후 이해 점검 →", "btn") +
+    "</div></section>"
+  );
+}
+function studyIndex(items) {
+  if (items.length < 6) return "";
+  return (
+    '<details class="study-index"><summary>이 섹션의 학습 항목 ' +
+    items.length +
+    '개</summary><div class="tools">' +
+    items.map((i) => button("jump", i.key, esc(i.lemma), "chip")).join("") +
+    "</div></details>"
+  );
+}
 function study(i, d, full = false) {
   return (
-    '<article class="study-item"><div class="eyebrow">' +
+    '<article class="study-item" tabindex="-1"' +
+    (full ? "" : ' id="study-' + attr(i.key) + '"') +
+    '> <div class="eyebrow">' +
     esc(i.kind) +
     " · " +
     esc(scopes[i.attestation]) +
@@ -398,6 +480,7 @@ function study(i, d, full = false) {
     esc(i.context) +
     "</p>" +
     (i.evidence ? "<small>" + esc(i.evidence) + "</small>" : "") +
+    studyFigure(i.figure) +
     "<dl>" +
     i.notes
       .map((n) => "<dt>" + esc(n.title) + "</dt><dd>" + esc(n.body) + "</dd>")
@@ -564,7 +647,8 @@ function episodePage(id, tab = "overview") {
         .join("") +
       d.limitations.map((t) => '<p class="note">' + esc(t) + "</p>").join("") +
       sourceList(d, d.overview.sources) +
-      "</article>";
+      "</article>" +
+      viewingGuide(id, d);
   else if (tab === "sources")
     panel =
       '<section class="study-item"><h2>Sources</h2>' +
@@ -579,6 +663,7 @@ function episodePage(id, tab = "overview") {
       "<h2>" +
       esc(tabs.find((t) => t[0] === tab)?.[1] || "Study notes") +
       "</h2>" +
+      studyIndex(items) +
       (items.map((i) => study(i, d)).join("") ||
         empty("확인된 자료가 아직 없습니다."));
   return (
@@ -802,6 +887,12 @@ document.addEventListener("click", (e) => {
   if (!el) return;
   const op = el.dataset.op,
     v = el.dataset.v;
+  if (op === "jump") {
+    const target = document.getElementById("study-" + v);
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: "start" });
+    return;
+  }
   if (op === "audio") {
     audio(v);
     return;

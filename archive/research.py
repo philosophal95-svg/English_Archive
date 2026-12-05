@@ -1,5 +1,6 @@
 """GitHub Actions-only paid generation with bounded search, citations and output."""
 
+import copy
 import json
 import os
 import re
@@ -20,8 +21,8 @@ CONTEXT_TOKENS = 1_047_576
 INPUT_PER_M = 0.40
 OUTPUT_PER_M = 1.60
 SEARCH_FEE = 0.01
-SEARCH_CALLS = 2
-OUTPUT_LIMITS = (3500, 14500)
+SEARCH_CALLS = 4
+OUTPUT_LIMITS = (5500, 30000)
 
 
 def fetch(url, payload=None):
@@ -164,6 +165,12 @@ def generate(series, season, episode, budget, report):
         "allowed_source_urls": sorted(urls),
         "existing_sense_keys": existing[:4000],
     }
+    # Legacy documents may omit figures; strict Responses output needs all fields required.
+    response_schema = copy.deepcopy({k: v for k, v in SCHEMA.items() if k != "$schema"})
+    item_schema = response_schema["properties"]["items"]["items"]
+    item_schema["required"].append("figure")
+    figure_schema = item_schema["properties"]["figure"]["anyOf"][0]
+    figure_schema["properties"]["panels"]["items"]["required"].append("pin")
     response = call(
         {
             "instructions": rules,
@@ -173,7 +180,7 @@ def generate(series, season, episode, budget, report):
                     "type": "json_schema",
                     "name": "episode",
                     "strict": True,
-                    "schema": {k: v for k, v in SCHEMA.items() if k != "$schema"},
+                    "schema": response_schema,
                 }
             },
             "max_output_tokens": OUTPUT_LIMITS[1],

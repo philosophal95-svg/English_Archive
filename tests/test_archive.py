@@ -119,14 +119,17 @@ class ArchiveTests(unittest.TestCase):
             args = SimpleNamespace(
                 series=PILOT["series"], file=data / "input.json", force=False
             )
-            library.atomic_json(args.file, PILOT)
+            published = library.read(
+                library.DATA / "episodes/2-broke-girls-s01e01.json"
+            )
+            library.atomic_json(args.file, published)
             with patch.object(library, "DATA", data), patch(
                 "archive.__main__.DATA", data
             ):
                 episode(args, 1, 1, [])
                 dest = next((data / "episodes").glob("*"))
                 before = dest.read_bytes()
-                bad = copy.deepcopy(PILOT)
+                bad = copy.deepcopy(published)
                 bad["sources"] = []
                 library.atomic_json(args.file, bad)
                 episode(args, 1, 1, [])
@@ -134,8 +137,21 @@ class ArchiveTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     episode(args, 1, 1, [])
                 self.assertEqual(before, dest.read_bytes())
+                library.atomic_json(args.file, PILOT)
+                with self.assertRaisesRegex(ValueError, "20 distinct headwords"):
+                    episode(args, 1, 1, [])
+                self.assertEqual(before, dest.read_bytes())
                 with self.assertRaises(ValueError):
                     episode(args, 1, 25, [])
+
+    def test_visual_data_and_coverage(self):
+        doc = library.read(library.DATA / "episodes/2-broke-girls-s01e01.json")
+        library.validate(doc)
+        library.validate_coverage(doc)
+        figure = next(i["figure"] for i in doc["items"] if i.get("figure"))
+        figure["image"] = "../private.png"
+        with self.assertRaisesRegex(ValueError, "Unknown illustration asset"):
+            library.validate(doc)
 
     def test_budget_preflight_stops_network(self):
         with patch.dict(

@@ -19,6 +19,7 @@ from .library import (
     require,
     series_list,
     validate,
+    validate_coverage,
 )
 from .research import generate
 
@@ -36,6 +37,7 @@ def episode(args, season, number, report):
         else generate(args.series, season, number, args.budget, report)
     )
     require(validate(doc) == eid, "Imported episode does not match request")
+    validate_coverage(doc)
     compile_library(copy.deepcopy(doc))
     atomic_json(path, doc)
     print(f"Saved {eid}")
@@ -75,7 +77,8 @@ def run():
             a.add_argument("--first", type=int, default=1)
             a.add_argument("--last", type=int)
     subs.add_parser("build")
-    subs.add_parser("validate")
+    validator = subs.add_parser("validate")
+    validator.add_argument("--editorial", action="store_true", help="Check full-length publication standards for every episode")
     args = p.parse_args()
     logs = ROOT / "logs"
     logs.mkdir(exist_ok=True)
@@ -87,6 +90,9 @@ def run():
                 build()
             elif args.command == "validate":
                 lib = compile_library()
+                if args.editorial:
+                    for doc in lib["episodes"].values():
+                        validate_coverage(doc)
                 print(
                     f"Validated {len(lib['episodes'])} episode(s), {len(lib['index'])} senses"
                 )

@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 import tempfile
 import unicodedata
 from pathlib import Path
@@ -86,6 +87,30 @@ def validate(doc):
     seen = set()
     quote_total = 0
     for i in doc["items"]:
+        figure = i.get("figure")
+        if figure:
+            require(
+                all(
+                    figure[k].strip()
+                    for k in ("title", "caption", "question", "answer")
+                ),
+                "Incomplete figure or exercise",
+            )
+            require(
+                2 <= len(figure["panels"]) <= 6
+                and all(
+                    all(panel[k].strip() for k in ("label", "value", "detail"))
+                    for panel in figure["panels"]
+                ),
+                "Incomplete figure labels",
+            )
+            image = figure["image"]
+            if image or figure["layout"] == "scene":
+                require(
+                    re.fullmatch(r"[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)", image)
+                    and (ROOT / "site" / image).is_file(),
+                    "Unknown illustration asset",
+                )
         ids = i["sources"]
         require(set(ids) <= sources.keys(), "Unknown item source")
         require(
@@ -110,7 +135,7 @@ def validate(doc):
                 "Vocabulary needs dictionary evidence, POS and IPA",
             )
         if (
-            i["attestation"] in ("episode", "synopsis")
+            i["attestation"] in ("episode", "synopsis", "series")
             or i["audio_basis"] == "actor-verified"
         ):
             require(
@@ -162,6 +187,47 @@ def validate(doc):
         "Lesson requires all six quiz types",
     )
     return eid
+
+
+def validate_coverage(doc):
+    """Editorial minimums for newly imported or generated full-length lessons."""
+    items = doc["items"]
+    vocab = [i for i in items if i["kind"] == "vocabulary"]
+    culture = [i for i in items if i["kind"] == "culture"]
+    scenes = [
+        i
+        for i in items
+        if i["kind"] == "scene" and i["attestation"] in ("synopsis", "episode")
+    ]
+    require(
+        len({i["lemma"].strip().casefold() for i in vocab}) >= 20,
+        "Expand vocabulary to 20 distinct headwords",
+    )
+    require(
+        all(len(i["notes"]) >= 1 and i["examples"] for i in vocab),
+        "Each word needs a usage note and a translated example",
+    )
+    require(
+        sum(
+            len(i["notes"]) >= 2
+            and any(
+                s["status"] == "checked" and s["id"] in i["sources"]
+                for s in doc["sources"]
+            )
+            for i in culture
+        )
+        >= 4,
+        "Develop four sourced background studies",
+    )
+    require(len(scenes) >= 3, "Research three verifiable scene contexts")
+    require(
+        sum(bool(i.get("figure")) for i in culture) >= 2,
+        "Add two visual background exercises",
+    )
+    require(
+        len({q["prompt"].strip() for q in doc["quiz"]}) >= 10,
+        "Add ten distinct retrieval questions",
+    )
 
 
 def compile_library(candidate=None):

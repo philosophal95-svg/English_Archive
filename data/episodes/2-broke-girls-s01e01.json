@@ -14,11 +14,11 @@
     "en": "At a Brooklyn diner, Max knows the job well and Caroline is starting over after losing her family’s wealth. Their working relationship spills into home life when Max offers Caroline a place to stay. Baking gives them a reason to think about a business together.",
     "ko": "브루클린의 식당에서 베테랑 직원 맥스는 한때 부유했지만 이제 생계를 꾸려야 하는 신입 캐럴라인을 만난다. 맥스가 함께 살 곳을 내주면서 둘의 관계는 일터 밖으로 이어진다. 컵케이크는 함께 사업을 구상하는 계기가 된다.",
     "characters": "Max Black · 식당 일에 익숙한 직원. Caroline Channing · 부유한 생활을 뒤로하고 일을 시작한 동료.",
-    "situation": "경제적 배경도 식당 경험도 다른 두 사람이 동료, 룸메이트, 잠재적 사업 파트너가 되는 출발점입니다."
+    "situation": "같은 다이너에서 출발하지만 두 사람이 가진 자원은 다르다. 맥스는 손님과 주방의 리듬을 읽고, 캐럴라인은 맥스가 일상적으로 해 온 제빵에서 팔 수 있는 제품을 본다. 집을 함께 쓰면서 일터에서의 협력이 신뢰의 문제로 바뀐다."
   },
   "limitations": [
     "회차 정보와 줄거리는 출처에 표시한 메타데이터 사본을 대조했습니다. TVmaze 원본, 배급사 페이지, Cambridge 및 Merriam-Webster 원본은 현재 환경에서 접근할 수 없었습니다.",
-    "대본·자막·배우 음성은 Unverified입니다. 줄거리 속 사건과 실제로 발화한 표현을 구분합니다. 제목·줄거리 출처·사전 인용 이외의 예문은 집필한 연습문장이며, 재생 버튼은 미국식 합성 음성입니다."
+    "실제 대본·자막과 배우 음성은 Unverified입니다. ‘줄거리 출처 확인’은 회차 소개에서 대조한 사건이나 어휘입니다. 다른 어휘에는 작품 소개와 연결한 독해·회화 연습도 포함됩니다. 그림·계산 예시·자체 예문은 수업용입니다."
   ],
   "sources": [
     {
@@ -76,6 +76,46 @@
       "locator": "bake · etymologies[0].description · 역사적 형태",
       "status": "checked",
       "kind": "dictionary"
+    },
+    {
+      "id": "series-guide",
+      "title": "TVmaze 작품 소개 · 보존 사본",
+      "url": "https://github.com/RumiYo/phase-2-project/blob/0b83f81dce619f92880071f5e1d38b6436cda94e/db.json",
+      "locator": "shows → id 124 → summary. 작품 전제와 인물 소개이며 대본이 아닙니다.",
+      "kind": "episode",
+      "status": "checked"
+    },
+    {
+      "id": "nyc",
+      "title": "City of New York · AddressParser",
+      "url": "https://github.com/CityOfNewYork/addressparser/blob/44bf0835d6bdecc7cdcfd3c1e3105df76ea10331/nyctext/neighborhoods/brooklyn.py",
+      "locator": "Brooklyn neighborhoods · Williamsburg",
+      "kind": "culture",
+      "status": "checked"
+    },
+    {
+      "id": "waterfront",
+      "title": "뉴욕주 항소법원 · City of New York v TransGas (2006)",
+      "url": "https://github.com/lexifina/united-states-new-york-appellate-1992-2018-caselaw/blob/c94e6e1f7d10467d48f1383d1a03075ad3c96003/decisions/new-york-supreme-court-appellate-division/2006/34-A-D-3d-466.md",
+      "locator": "34 A.D.3d 466 · Greenpoint–Williamsburg 수변 토지 이용 계획의 경과",
+      "kind": "culture",
+      "status": "checked"
+    },
+    {
+      "id": "cfr",
+      "title": "미국 연방규정집 · 의무 서비스료와 팁",
+      "url": "https://github.com/xerj-org/corpus-ecfr-title-29/blob/bf0c9b745ab31723b5304ed9bde68aed7b96b9eb/parts/part-531/sec-531.55.txt",
+      "locator": "29 CFR §531.55(a)–(b), 현행 개념 비교용 · 2011년 요율 자료가 아님",
+      "kind": "culture",
+      "status": "checked"
+    },
+    {
+      "id": "madoff-case",
+      "title": "미국 뉴욕남부 연방지방법원 · Rosenman Family v Picard (2009)",
+      "url": "https://github.com/lexifina/united-states-ca2-district-caselaw/blob/960aa84f418356a6adb4531ffb40901aead3f5f5/decisions/united-states-district-court-for-the-southern-dist/2009/420-B-R-108.md",
+      "locator": "420 B.R. 108 · Madoff 회사의 외견상 수익과 폰지 사기에 대한 사실관계",
+      "kind": "culture",
+      "status": "checked"
     }
   ],
   "items": [
@@ -313,7 +353,7 @@
       "lemma": "Tipping",
       "pos": "custom",
       "sense": "payment-for-service",
-      "priority": 1,
+      "priority": 2,
       "meaning_en": "A service tip is an additional payment.",
       "meaning_ko": "서비스에 대한 추가 지급",
       "ipa": "",
@@ -329,21 +369,56 @@
         {
           "title": "Reference",
           "body": "WordNet data.noun · 13298701. 특정 비율이나 법규는 여기서 단정하지 않습니다."
+        },
+        {
+          "title": "돈의 소유자가 바뀌는 지점",
+          "body": "음식값은 가게 매출이고 손님이 선택한 팁은 서비스에 대한 별도 금액이다. 카드로 한 번 결제해도 이 둘의 성격은 다르다. 이 예시는 결제 내역을 읽는 연습이므로 주별 임금이나 세액은 따로 계산하지 않는다."
+        },
+        {
+          "title": "왜 드라마에서 갈등이 되는가",
+          "body": "작품 소개에 두 사람이 팁을 모은다고 나온다. 고객에게 친절할 경제적 유인과 무례한 대우에 선을 그을 필요가 동시에 생긴다. 친절하게 말하는 동기를 인물의 성격 하나로만 해석하기 어려운 이유다."
         }
       ],
       "examples": [],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
-        "wordnet"
-      ]
+        "wordnet",
+        "cfr",
+        "series-guide"
+      ],
+      "figure": {
+        "layout": "ledger",
+        "title": "계산서 한 장, 서로 다른 세 금액",
+        "caption": "설명을 위한 가상 계산서. 세금과 별도 서비스료는 생략했다. 3달러는 이 손님이 선택한 금액이다.",
+        "panels": [
+          {
+            "label": "메뉴 합계",
+            "value": "Food   $18.00",
+            "detail": "가게가 청구한 음식값"
+          },
+          {
+            "label": "손님이 추가",
+            "value": "Tip     $3.00",
+            "detail": "손님이 선택한 사례금"
+          },
+          {
+            "label": "카드 승인",
+            "value": "Total   $21.00",
+            "detail": "한 번에 결제한 두 금액의 합"
+          }
+        ],
+        "question": "손님이 21달러를 냈다면 서버가 받은 팁도 21달러일까? 계산서에 mandatory service charge가 있으면 무엇을 다시 확인할까?",
+        "answer": "이 예시의 팁은 3달러다. 의무 서비스료가 있는 다른 계산서라면 이미 부과된 금액과 손님이 선택할 수 있는 추가 팁 칸을 따로 확인한다. 특정 배분 비율은 계산서에서 알 수 없다.",
+        "image": ""
+      }
     },
     {
       "kind": "scene",
       "lemma": "Asking a coworker for help",
-      "pos": "practice scene",
+      "pos": "authored practice scene",
       "sense": "request-at-work",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "One coworker asks another to take a shift.",
       "meaning_ko": "동료에게 교대 근무를 부탁하는 연습 상황",
       "ipa": "",
@@ -687,7 +762,7 @@
       "lemma": "From coworkers to roommates",
       "pos": "scene",
       "sense": "housing-and-trust",
-      "priority": 1,
+      "priority": 2,
       "meaning_en": "An offer of housing changes a working relationship.",
       "meaning_ko": "함께 살자는 제안이 동료 관계를 바꾸는 장면",
       "ipa": "",
@@ -1069,6 +1144,2376 @@
       "audio_text": "I will take it",
       "audio_basis": "general-us",
       "sources": []
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "venture",
+      "sense": "wn30-01117164-n",
+      "meaning_en": "A business project whose return is uncertain.",
+      "meaning_ko": "성공 여부를 감수하고 벌이는 사업",
+      "context": "줄거리 마지막에 두 사람이 함께 시작하려는 일이 이 말로 요약된다. 아직 돈을 벌었다는 뜻은 없다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "business는 기존 가게도 포함한다. venture에는 새 시도와 실패 가능성이 함께 들린다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "launch a venture / a joint venture. venture capital은 그 시도에 투자하는 자금이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 01117164"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cupcakes sell well, but a bakery is a different venture.",
+          "ko": "컵케이크가 잘 팔려도 제과점을 여는 건 또 다른 사업이다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/ˈvɛntʃɚ/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "venture",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "former",
+      "sense": "wn30-01729566-a",
+      "meaning_en": "Belonging to an earlier period of someone’s life.",
+      "meaning_ko": "한때의, 이전의",
+      "context": "캐럴라인의 예전 경제적 지위와 지금 모습을 한 단어가 갈라 놓는다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "former는 현재 그 지위가 끝났음을 나타낸다. experienced는 지금도 보유한 경험을 말한다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a former customer와 an old customer를 구별한다. old는 나이나 거래 기간을 뜻할 수도 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.adj · 01729566"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A former customer is now serving tables.",
+          "ko": "한때 손님이었던 사람이 이제 테이블을 담당한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "adjective",
+      "ipa": "/ˈfɔɹmɚ/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "former",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "roommate",
+      "sense": "wn30-10538518-n",
+      "meaning_en": "Someone who shares living accommodation with another person.",
+      "meaning_ko": "생활 공간을 함께 쓰는 사람",
+      "context": "맥스가 캐럴라인에게 지낼 곳을 제안하면서 동료 사이에 사생활과 비용 분담 문제가 들어온다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "미국식 일상어에서는 각자 침실이 있어도 roommate라고 할 수 있다. tenant는 임대 관계를 부각한다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "move in with a roommate / split the rent with a roommate."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 10538518"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My roommate and I have separate bedrooms.",
+          "ko": "룸메이트와 나는 침실을 따로 쓴다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "wiki-pilot"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/ˈrumˌmeɪt/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "roommate",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "distaste",
+      "sense": "wn30-07502669-n",
+      "meaning_en": "A strong feeling of dislike or aversion.",
+      "meaning_ko": "꺼림, 반감",
+      "context": "줄거리의 첫인상과 나중의 협력을 대조하는 감정어다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "disagreement는 의견 차이, distaste는 마음이 끌리지 않는 정서다. disgust보다 절제된 서술에 어울린다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a distaste for something / with distaste. 사람의 실제 말투보다 서술자의 평가일 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 07502669"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her distaste for the idea faded after the first sale.",
+          "ko": "첫 판매 뒤로 그 생각에 대한 반감이 누그러졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/dɪsˈteɪst/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "distaste",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "wealthy",
+      "sense": "wn30-02022167-a",
+      "meaning_en": "Possessing substantial money or valuable property.",
+      "meaning_ko": "재산이 많은",
+      "context": "요약문의 once wealthy를 읽을 때 once가 현재의 형편과 거리를 둔다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "well-paid는 보수가 높다는 말이다. 상속 재산이 많은 사람은 봉급이 없어도 wealthy일 수 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a wealthy family / independently wealthy. wealth에 형용사 접미사 -y가 붙는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.adj · 02022167"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She grew up wealthy but has little cash today.",
+          "ko": "그녀는 부유하게 자랐지만 오늘 쓸 현금은 거의 없다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "wiki-pilot"
+      ],
+      "priority": 2,
+      "pos": "adjective",
+      "ipa": "/ˈwɛlθi/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "wealthy",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "waitress",
+      "sense": "wn30-10763620-n",
+      "meaning_en": "A woman who serves customers at tables.",
+      "meaning_ko": "식당에서 테이블을 담당하는 여성 직원",
+      "context": "같은 직함을 가진 맥스와 캐럴라인의 숙련도 차이가 도입부의 긴장을 만든다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "server는 성별을 특정하지 않는다. cashier는 계산을 맡는 역할이고 두 업무가 겹칠 수도 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "work as a waitress / wait on a table. wait for a table은 빈자리를 기다린다는 뜻이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 10763620"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The waitress handled three tables while I was still taking one order.",
+          "ko": "내가 주문 하나를 받는 사이 그 직원은 세 테이블을 담당했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/ˈweɪtrəs/",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "waitress",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "knack",
+      "sense": "wn30-05624254-n",
+      "meaning_en": "A particular skill that makes an activity come easily.",
+      "meaning_ko": "특정 일을 잘하는 재주, 요령",
+      "context": "작품 소개는 맥스의 제빵 솜씨를 캐럴라인이 발견하는 데 이 말을 쓴다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "qualification은 공식 자격이고 knack은 실제 솜씨다. 경험에서 얻은 요령에도 어울린다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "have a knack for + 명사 또는 -ing. know the knack of도 가능하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 05624254"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She has a knack for pricing things people actually want.",
+          "ko": "그녀는 사람들이 정말 원하는 물건의 가격을 매기는 감각이 있다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/næk/",
+      "register": "Neutral",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "knack",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "streetwise",
+      "sense": "wn30-00439431-a",
+      "meaning_en": "Skilled at reading people and handling practical risks in city life.",
+      "meaning_ko": "도시 생활의 사정과 대처법에 밝은",
+      "context": "소개문이 맥스를 묘사하는 단어다. 학위나 소득이 설명하지 못하는 능력을 인정하는 말이다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "educated는 교육 배경, streetwise는 상황 판단력을 말한다. 둘은 한 사람에게 함께 있을 수 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "streetwise enough to spot a bad deal. wise를 거리에서 배운 판단과 연결한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.adj · 00439431"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He is new to the city but surprisingly streetwise.",
+          "ko": "그는 이 도시에 온 지 얼마 안 됐지만 의외로 처신에 밝다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "adjective",
+      "ipa": "/ˈstritˌwaɪz/",
+      "register": "Neutral",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "streetwise",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "trust fund",
+      "sense": "wn30-13363893-n",
+      "meaning_en": "Money or property managed in trust for a beneficiary.",
+      "meaning_ko": "수익자를 위해 관리되는 신탁 재산",
+      "context": "작품 소개의 캐럴라인 묘사는 계층을 짧게 암시한다. 소개 문구만으로 실제 계약 조건을 알 수는 없다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "inheritance는 물려받는 재산이다. trust fund는 누가 어떤 구조로 관리하는지에 초점이 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a trust fund / a trust-fund kid. 뒤 표현은 평가나 빈정거림을 띨 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13363893"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Having a trust fund does not tell you how much cash someone can spend today.",
+          "ko": "신탁 재산이 있다고 해서 오늘 쓸 수 있는 현금이 얼마인지는 알 수 없다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/ˈtrʌst fʌnd/",
+      "register": "Neutral",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "trust fund",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "greasy spoon",
+      "sense": "wn30-03456548-n",
+      "meaning_en": "An informal name for a modest restaurant serving quick fried meals.",
+      "meaning_ko": "간단한 음식을 내는 소박한 식당을 부르는 구어",
+      "context": "작품 소개가 식당의 분위기를 잡는 표현이다. 숟가락 하나를 가리키는 장면으로 읽으면 뜻을 놓친다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "diner는 업태나 공간을 가리킨다. greasy spoon은 저렴하고 격식 없다는 화자의 태도까지 보탠다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a neighborhood greasy spoon. 자기 단골집에는 애칭, 주인 앞에서는 깎아내리는 말이 될 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 03456548"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I miss the greasy spoon where the cook knew my order.",
+          "ko": "요리사가 내 주문을 외우던 그 소박한 식당이 그립다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "noun",
+      "ipa": "/ˌɡrisi ˈspun/",
+      "register": "Informal",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "greasy spoon",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "check",
+      "sense": "wn30-06517942-n",
+      "meaning_en": "The amount a restaurant asks a customer to pay, shown on a bill.",
+      "meaning_ko": "식당 계산서",
+      "context": "식당에서 직원이 가져오는 종이를 읽을 때 필요한 뜻이다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "receipt는 결제가 이뤄졌다는 증빙이다. check를 달라고 하면 보통 결제할 준비가 됐다는 신호다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "ask for the check / split the check. check on a guest에서는 동사다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 06517942"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could we get separate checks before we pay?",
+          "ko": "결제하기 전에 계산서를 따로 받을 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/tʃɛk/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "check",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "regular",
+      "sense": "wn30-10517405-n",
+      "meaning_en": "A customer who repeatedly visits the same place.",
+      "meaning_ko": "단골손님",
+      "context": "a regular라고 말하면 주문 크기나 보통이라는 형용사와 구별해야 한다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "a customer는 한 번 온 손님도 포함한다. one of our regulars는 직원이 그 사람을 알아본다는 함의를 준다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "be a regular at + 장소. a regular coffee에서는 regular가 명사를 수식한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 10517405"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One of our regulars noticed the new menu right away.",
+          "ko": "단골 한 분이 새 메뉴를 바로 알아보셨다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈɹɛɡjəlɚ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "regular",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "booth",
+      "sense": "wn30-02874214-n",
+      "meaning_en": "A restaurant table flanked by bench seats.",
+      "meaning_ko": "등받이 벤치가 딸린 식당 자리",
+      "context": "삽화의 왼편을 보자. 손님이 booth를 원하면 주문 내용이 아니라 앉을 곳을 지정한다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "a table은 독립 의자 자리까지 포함한다. a seat at the counter는 긴 카운터 앞의 한 자리다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "ask for a booth / slide into a booth. in a booth와 at the counter를 덩어리로 익힌다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 02874214"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could we sit in a booth instead of at the counter?",
+          "ko": "카운터 말고 부스 자리에 앉을 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/buθ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "booth",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "counter",
+      "sense": "wn30-03116530-n",
+      "meaning_en": "A long surface across which goods, food or service are provided.",
+      "meaning_ko": "음식이나 서비스를 건네는 긴 카운터",
+      "context": "다이너의 카운터에는 먹는 자리도 있다. 한국어의 계산대 한 가지 뜻만 대입하면 공간을 잘못 그리게 된다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "register는 계산 기계, counter는 설비다. 하나의 counter에 여러 손님이 앉을 수 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "at the counter / behind the counter. 같은 공간도 손님과 직원 위치에 따라 전치사가 달라진다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 03116530"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "There’s one seat left at the counter.",
+          "ko": "카운터 자리가 하나 남아 있어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈkaʊntɚ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "counter",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "special",
+      "sense": "wn30-07580253-n",
+      "meaning_en": "A dish singled out on a restaurant’s menu.",
+      "meaning_ko": "오늘의 추천 요리, 특별 메뉴",
+      "context": "직원이 the specials라고 할 때 듣는 사람은 메뉴 이름이나 조리법이 이어질 것으로 예상한다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "on special은 할인 중이라는 뜻일 수 있다. the soup special이라는 메뉴명만으로 가격 할인을 추론하지 않는다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "today’s special / run out of the special."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 07580253"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The special costs more than the regular lunch.",
+          "ko": "오늘의 특별 메뉴는 보통 점심 메뉴보다 비싸다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈspɛʃəl/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "special",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "bus",
+      "sense": "wn30-00180728-v",
+      "meaning_en": "To clear used dishes from a restaurant table.",
+      "meaning_ko": "식사 후 그릇을 치우다",
+      "context": "새 손님을 앉히기 전 해야 하는 일을 가리키는 식당 영어다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "serve a table은 식사 중 응대하고 bus a table은 그릇을 걷는다. 사람 수송을 뜻하는 bus와 목적어가 다르다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "bus tables / a busser. bus tables에는 탈것을 뜻하는 관사가 없다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.verb · 00180728"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I’ll bus that booth if you seat the next guest.",
+          "ko": "네가 다음 손님을 안내하면 내가 저 부스의 그릇을 치울게.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "verb",
+      "ipa": "/bʌs/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "bus",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "gratuity",
+      "sense": "wn30-13298701-n",
+      "meaning_en": "An extra payment recognizing a service.",
+      "meaning_ko": "서비스에 대해 주는 팁, 사례금",
+      "context": "계산서 문구에 자주 쓰이는 격식어라 구어의 tip과 연결해 둘 가치가 있다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "gratuity included라는 문구를 보면 금액이 이미 포함됐는지 먼저 읽는다. 명칭만으로 자발적인지 확정하기 어렵다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "leave a gratuity / gratuity included. 감사라는 감정 자체는 gratitude다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13298701"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does the total already include a gratuity?",
+          "ko": "총액에 팁이 이미 포함돼 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ɡrəˈtuəti/",
+      "register": "Formal",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "gratuity",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "service charge",
+      "sense": "wn30-13325847-n",
+      "meaning_en": "An amount added to a bill for service.",
+      "meaning_ko": "청구서에 부과되는 서비스 요금",
+      "context": "계산서의 필수 부과액과 마음대로 정하는 팁을 구별해야 숫자를 이중으로 세지 않는다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "미국 연방 임금 규정은 의무 서비스료와 자발적인 팁을 다르게 취급한다. 실제 매장의 안내를 확인한다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "a mandatory service charge / add a service charge to the bill."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13325847"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The service charge is already part of the amount due.",
+          "ko": "서비스료는 이미 청구액에 포함되어 있습니다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "cfr"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈsɝvɪs tʃɑɹdʒ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "service charge",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "afford",
+      "sense": "wn30-02744451-v",
+      "meaning_en": "To have the means to pay for something.",
+      "meaning_ko": "비용을 감당할 여유가 있다",
+      "context": "사업을 하고 싶은지와 지금 여력이 되는지를 나누어 말하는 데 유용하다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "can afford to는 경제적 여력, can pay는 결제 가능 여부에도 쓰인다. I can’t afford to lose it은 손실을 견딜 여유가 없다는 확장이다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "afford + 명사 / afford to + 동사. afford buying보다 afford to buy를 먼저 익힌다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.verb · 02744451"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We can afford the ingredients, but we can’t afford the rent yet.",
+          "ko": "재료비는 감당할 수 있지만 아직 임차료는 어렵다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "verb",
+      "ipa": "/əˈfɔɹd/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "afford",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "capital",
+      "sense": "wn30-13354420-n",
+      "meaning_en": "Resources available to put into productive activity.",
+      "meaning_ko": "사업에 투입할 수 있는 자본",
+      "context": "컵케이크를 잘 굽는 솜씨와 가게를 열 자금은 서로 다른 조건이다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "revenue는 판매로 들어온 금액이다. 개점 전 모은 capital은 아직 매출이 아니다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "raise capital / start-up capital. 이 뜻에서는 보통 불가산으로 쓴다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13354420"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They need capital before they can sign a lease.",
+          "ko": "임대차 계약에 서명하려면 먼저 자본이 필요하다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈkæpɪtəl/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "capital",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "revenue",
+      "sense": "wn30-13256691-n",
+      "meaning_en": "Income from sales before expenses are deducted.",
+      "meaning_ko": "비용을 차감하기 전 매출",
+      "context": "판매가 늘었다는 이야기에서 주머니에 얼마가 남았는지까지 섣불리 결론 내리지 않는 데 필요한 단어다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "profit은 관련 비용을 뺀 뒤의 이익이다. revenue가 두 배가 되어도 이익은 줄 수 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "generate revenue / sales revenue. 판매 개수만 세는 units sold와도 구별한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13256691"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Revenue rose, but so did the price of butter.",
+          "ko": "매출은 늘었지만 버터 가격도 올랐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈɹɛvəˌnu/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "revenue",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "profit",
+      "sense": "wn30-13258362-n",
+      "meaning_en": "The amount earned after the relevant costs have been paid.",
+      "meaning_ko": "비용을 제하고 남은 이익",
+      "context": "마지막에 제시되는 사업 준비금 잔액과 각 판매의 수익성을 따로 읽어야 한다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "savings는 모아 둔 금액이고 profit은 특정 기간 또는 거래의 이익이다. 같은 숫자일 필요가 없다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "make a profit / sell at a profit. make money는 이보다 범위가 넓다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 13258362"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We sold out and still made no profit.",
+          "ko": "모두 팔았는데도 남은 이익이 없었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/ˈprɑfɪt/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "profit",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "lease",
+      "sense": "wn30-06523132-n",
+      "meaning_en": "An agreement giving someone the right to use property for a period.",
+      "meaning_ko": "일정 기간 사용할 권리를 주는 임대차 계약",
+      "context": "함께 살아도 집에 머물 수 있다는 개인적 초대와 계약상의 권리는 별개다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "rent는 매달 내는 돈을 가리킬 수 있다. sign the lease와 pay the rent에서 목적어를 바꾸지 않는다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "be on the lease / renew a lease. 누가 계약 당사자인지는 Pilot 요약으로 알 수 없다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 06523132"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I live here, but my name isn’t on the lease.",
+          "ko": "여기 살지만 임대차 계약서에 내 이름은 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/lis/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "lease",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "fraud",
+      "sense": "wn30-00769092-n",
+      "meaning_en": "Intentional deception that harms another person.",
+      "meaning_ko": "상대에게 손해를 끼치는 의도적 기만, 사기",
+      "context": "부친의 범죄 이후 캐럴라인의 생활이 달라졌다는 요약에서, 사건을 중립적으로 설명하는 연습에 쓴다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "a mistake는 고의가 없어도 성립한다. a fraud는 사기를 치는 사람이나 사칭자를 가리킬 수도 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "accuse someone of fraud는 사기를 저질렀다고 주장한다는 뜻이고 convict someone of fraud는 유죄 판결을 내렸다는 뜻이다. 두 표현의 근거 수준을 구분한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 00769092"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A bad investment alone does not prove fraud.",
+          "ko": "투자가 실패했다는 사실만으로 사기가 입증되지는 않는다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/frɔd/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "fraud",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "patronize",
+      "sense": "wn30-00908977-v",
+      "meaning_en": "To treat someone as less capable while appearing kind.",
+      "meaning_ko": "친절한 듯하면서 상대를 얕보다",
+      "context": "경험 많은 직원이 초보자에게 설명할 때 도움과 무시의 경계를 읽는 동사다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "patronize a diner는 그 식당을 이용한다는 전혀 다른 뜻도 있다. 말투와 목적어가 단서다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "sound patronizing / don’t patronize me. 칭찬도 기대 수준이 낮으면 깔보는 말처럼 들린다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.verb · 00908977"
+        },
+        {
+          "title": "의미 분기 연습",
+          "body": "The neighbors patronize the diner는 가게를 이용한다는 뜻이 자연스럽다. Please don’t patronize the new server는 상대를 얕보는 태도를 문제 삼는 해석이 자연스럽다. 두 예문은 집필 예문이며 두 번째의 뜻이 이 카드의 표제 의미다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I asked for advice, not for someone to patronize me.",
+          "ko": "조언을 구했지, 나를 애 취급해 달라고 한 건 아니야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "verb",
+      "ipa": "/ˈpeɪtrəˌnaɪz/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "patronize",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "pitch",
+      "sense": "wn30-07248653-n",
+      "meaning_en": "A persuasive presentation designed to win support.",
+      "meaning_ko": "상대의 동의를 얻기 위한 사업 제안 설명",
+      "context": "재주를 알아보는 일과 상대가 실제로 투자하거나 협력하도록 설득하는 일의 차이를 짚는다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "an idea는 생각 자체다. a pitch는 누구를 설득하려고 그 생각을 어떻게 전달하는지에 초점이 있다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "make a pitch to someone / a sales pitch. pitch an idea to a partner로 동사화할 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.noun · 07248653"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her pitch explained who would buy the cupcakes and why.",
+          "ko": "그녀는 누가 왜 컵케이크를 살 것인지 제안에서 설명했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu"
+      ],
+      "priority": 4,
+      "pos": "noun",
+      "ipa": "/pɪtʃ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "pitch",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tally",
+      "sense": "wn30-00949288-v",
+      "meaning_en": "To count amounts and work out a total.",
+      "meaning_ko": "수치를 집계하다",
+      "context": "회차 요약 끝의 final tally는 명사다. 같은 낱말을 동사로 바꾸어 준비금을 설명해 본다.",
+      "notes": [
+        {
+          "title": "의미를 가르는 단서",
+          "body": "estimate는 어림잡고 tally는 실제 항목들을 센다. balance는 특정 시점의 잔액이다."
+        },
+        {
+          "title": "함께 쓰는 말",
+          "body": "tally up the sales / keep a running tally. tally with는 수치가 일치한다는 다른 뜻이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "WordNet 3.0 · data.verb · 00949288"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Let’s tally the orders before we buy more flour.",
+          "ko": "밀가루를 더 사기 전에 주문부터 집계하자.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wordnet",
+        "cmu",
+        "wiki-pilot"
+      ],
+      "priority": 4,
+      "pos": "verb",
+      "ipa": "/ˈtæli/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "tally",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "culture",
+      "lemma": "Reading a Brooklyn diner",
+      "sense": "diner-floor-and-labor",
+      "meaning_en": "The same room encodes two different kinds of expertise.",
+      "meaning_ko": "손님으로 아는 식당과 직원으로 아는 식당",
+      "context": "맥스와 캐럴라인은 같은 유니폼을 입을 수 있지만 빈자리를 찾는 눈과 다음 업무를 예측하는 눈은 다르다. 다이너 내부를 손님 입장에서 한 번, 직원 입장에서 한 번 읽어 보자.",
+      "notes": [
+        {
+          "title": "공간을 읽는 순서",
+          "body": "손님은 booth나 counter 중 어디에 앉을지 본다. 직원은 어느 자리가 주문 전인지, 어느 테이블이 결제했고 다시 치워야 하는지를 살핀다. 영어로는 table이 가구와 그 자리에 앉은 일행을 모두 가리킬 수 있다."
+        },
+        {
+          "title": "한국어로 옮길 때",
+          "body": "I have three tables는 소유한 식탁 수보다 담당 손님 일행 수를 말하기 쉽다. 반대로 We need three tables for the event에서는 실제 가구 수일 수 있다. 주어의 직무와 뒤의 동사가 해석의 단서다. 두 문장 모두 집필 예문이다."
+        },
+        {
+          "title": "인물의 능력",
+          "body": "캐럴라인의 경제적 추락은 식당 기술이 저절로 생긴다는 뜻이 아니다. 첫 근무에서 독자가 봐야 할 것은 누가 고객 요구를 먼저 읽고, 누가 그 지식을 남에게 설명할 위치인지다."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "tvdb-pilot",
+        "series-guide",
+        "wordnet"
+      ],
+      "priority": 1,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none",
+      "figure": {
+        "layout": "scene",
+        "title": "손님과 서버의 시선으로 읽는 다이너",
+        "caption": "학습용으로 그린 가상 다이너. 실제 촬영 세트와 다른 공간이다.",
+        "panels": [
+          {
+            "label": "왼쪽",
+            "value": "the booth",
+            "detail": "등받이 벤치 사이에 테이블이 있다. 손님은 in a booth에 앉는다.",
+            "pin": {
+              "x": 24,
+              "y": 61
+            }
+          },
+          {
+            "label": "가운데",
+            "value": "the server",
+            "detail": "손에 든 주문 수첩은 누가 무엇을 시켰는지 주방에 전달하는 도구다.",
+            "pin": {
+              "x": 48,
+              "y": 42
+            }
+          },
+          {
+            "label": "오른쪽",
+            "value": "the counter",
+            "detail": "긴 상판 앞에 스툴이 놓였다. 손님은 at the counter, 직원은 behind the counter에 있을 수 있다.",
+            "pin": {
+              "x": 80,
+              "y": 53
+            }
+          }
+        ],
+        "question": "“I can take the counter if you take the booths.” 두 사람이 옮기려는 물건은 무엇일까?",
+        "answer": "물건을 옮기는 상황일 필요가 없다. 직원들이 카운터석과 부스석 손님을 나누어 맡는다는 업무 배분으로 읽는 편이 자연스럽다.",
+        "image": "diner-interior.webp"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Williamsburg on the East River",
+      "sense": "williamsburg-geography-and-change",
+      "meaning_en": "A neighborhood name can carry an economic history.",
+      "meaning_ko": "윌리엄스버그라는 지명에 담긴 산업·주거의 변화",
+      "context": "브루클린은 뉴욕시의 자치구이고 윌리엄스버그는 그 안의 동네다. 작품 소개의 Williamsburg Diner를 읽을 때 두 지명은 서로 경쟁하는 장소 이름이 아니다.",
+      "notes": [
+        {
+          "title": "방영 전의 변화",
+          "body": "뉴욕주 법원의 2006년 판결은 그린포인트·윌리엄스버그 수변에서 제조업 활동이 줄고 주거 수요가 늘어난 배경을 기록한다. 시의회는 2005년에 수변 토지 이용 계획 관련 결정을 대체로 승인했다. Pilot의 2011년은 이런 정책 변화 뒤다."
+        },
+        {
+          "title": "거리의 인상을 읽는 법",
+          "body": "동네를 물리적으로 묘사하는 말과 그곳을 누가 소비하는지 평가하는 말은 다르다. retro는 낡은 양식이 의도적인 멋으로 읽힐 수 있다는 말이다. 한 사람에게 일터인 식당이 다른 사람에게는 분위기를 즐기는 공간일 수 있다."
+        },
+        {
+          "title": "추론의 한계",
+          "body": "도시 전체의 임대료 수치나 극 중 가게가 재개발 구역 안에 있다는 사실은 이 자료로 정할 수 없다. 주소를 안다고 인물의 소득·취향을 단정할 수도 없다."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "nyc",
+        "waterfront",
+        "series-guide",
+        "imdb-id"
+      ],
+      "priority": 2,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none",
+      "figure": {
+        "layout": "sequence",
+        "title": "도시 정책과 방영 시점",
+        "caption": "동네 변화의 시간축. 2005년은 극 중 사건 연도가 아니다.",
+        "panels": [
+          {
+            "label": "1998",
+            "value": "주민 계획 제출",
+            "detail": "브루클린 지역위원회가 수변 이용 계획을 제출했다."
+          },
+          {
+            "label": "2005",
+            "value": "시의회 결정",
+            "detail": "주거 수요와 산업용 토지 이용을 둘러싼 계획이 진전됐다."
+          },
+          {
+            "label": "2011",
+            "value": "Pilot 방영",
+            "detail": "이미 변화 중인 동네의 식당을 작품의 출발점으로 읽을 수 있다."
+          }
+        ],
+        "question": "“The diner is in Williamsburg.”라는 말만 듣고 무엇을 알 수 있을까?",
+        "answer": "동네와 자치구는 특정할 수 있다. 식당 소유권, 직원의 소득, 재개발 대상 필지인지는 추가 근거가 필요하다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Trust funds and class signals",
+      "sense": "wealth-access-and-class",
+      "meaning_en": "Family wealth, access to cash and social status can move separately.",
+      "meaning_ko": "부유한 집안, 쓸 수 있는 돈, 계층의 습관은 별개다",
+      "context": "캐럴라인을 소개하는 trust fund라는 말은 장면을 보기 전부터 경제적 보호를 받으며 자랐으리라는 기대를 만든다. 그 기대를 지닌 채 첫 근무를 보면 아이러니가 생긴다.",
+      "notes": [
+        {
+          "title": "금융 구조",
+          "body": "신탁에서 재산을 관리하는 쪽은 trustee이고 이익을 받을 쪽은 beneficiary다. 누군가 수익자라고 해서 계좌 전체를 즉시 인출할 수 있다는 뜻은 아니다. 작품 속 신탁 조건은 알려진 줄거리에서 확인되지 않는다."
+        },
+        {
+          "title": "단어 선택이 인물을 평가한다",
+          "body": "She grew up wealthy는 배경을 설명한다. 집필 예문 Must be nice to have a safety net은 같은 배경을 부러움이나 빈정거림으로 바꿀 수 있다. must가 추론을, nice가 겉으로 긍정적인 평가를 맡는다."
+        },
+        {
+          "title": "반대 방향으로도 읽기",
+          "body": "현재의 현금 부족은 그동안 배운 협상 방식이나 사업 언어를 지우지 않는다. 캐럴라인이 실패하는 업무와 맥스에게서 사업 기회를 발견하는 순간을 각각 찾아보자."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "wordnet",
+        "series-guide",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none"
+    },
+    {
+      "kind": "culture",
+      "lemma": "A financial scandal in 2011",
+      "sense": "period-reference-madoff",
+      "meaning_en": "A contemporary financial scandal helps explain the period’s vocabulary.",
+      "meaning_ko": "2011년 시청자가 알아들었을 금융 스캔들의 어휘",
+      "context": "부친의 범죄로 캐럴라인의 생활이 무너졌다는 회차 소개를 읽을 때 참고할 시대 배경이다. 실제 인물과 극 중 부친을 동일시하거나 배우가 특정 사건을 직접 언급했다고 단정할 근거는 없다.",
+      "notes": [
+        {
+          "title": "당대의 참조점",
+          "body": "2009년 뉴욕 연방법원 기록은 버나드 메이도프가 거대한 폰지 사기를 운영했고 투자자들에게 높은 수익을 꾸준히 내는 인물로 보였다고 설명한다. 이 사건은 2011년 첫 방송보다 앞섰다."
+        },
+        {
+          "title": "뜻을 바꾸는 작은 동사",
+          "body": "The fund appeared to generate returns와 The fund generated returns를 비교하자. 첫 문장은 수익이 발생한 듯 보였다고만 말한다. 사기 사건을 설명할 때 이 차이가 사실관계를 바꾼다. 두 문장은 자체 예문이다."
+        },
+        {
+          "title": "누구의 책임인가",
+          "body": "fraud는 고의적 기만이다. poor returns는 실적 부진일 수 있다. 피해를 본 가족을 서술할 때 her father’s fraud와 her fraud는 책임의 주어가 다르다. 이 구분을 놓치면 캐럴라인에 대한 해석도 달라진다."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "madoff-case",
+        "wiki-pilot",
+        "wordnet"
+      ],
+      "priority": 2,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none"
+    },
+    {
+      "kind": "culture",
+      "lemma": "A couch, a room, a home",
+      "sense": "guest-vs-roommate",
+      "meaning_en": "An invitation can change the terms of a relationship.",
+      "meaning_ko": "집에 머물러도 좋다는 말의 범위",
+      "context": "맥스가 캐럴라인에게 함께 살 곳을 내주는 사건은 일터의 호의가 사적인 의무로 커지는 지점이다. 상대가 무슨 말을 생략했는지 들으면 부탁의 무게가 달라진다.",
+      "notes": [
+        {
+          "title": "기간의 사다리",
+          "body": "crash on my couch는 보통 임시 숙박을 떠올리게 한다. stay with me는 기간이 열려 있다. move in with me는 생활의 거점을 옮기는 더 큰 변화를 암시한다. 연인·친구·가족 중 누구인지에 따라 같은 문장의 기대가 달라진다."
+        },
+        {
+          "title": "한국어 번역의 함정",
+          "body": "“우리 집에서 지내” 한 문장이 영어에서는 for tonight과 until you find a place에 의해 전혀 다른 약속이 된다. Can I bring my things over?라고 되묻는 것은 기간과 공간의 경계를 확인하는 행동이다."
+        },
+        {
+          "title": "시청 질문",
+          "body": "요약에 나오는 말의 이사는 생활 규모의 차이를 시각화한다. 누가 상대의 과거에 딸린 책임까지 받아들이게 되는지 생각해 보자. 정확한 임대차 조건을 추정할 필요는 없다."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "wiki-pilot",
+        "wordnet"
+      ],
+      "priority": 2,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none"
+    },
+    {
+      "kind": "culture",
+      "lemma": "Cupcakes as working capital",
+      "sense": "savings-vs-profit",
+      "meaning_en": "Sales, profit and savings answer different questions.",
+      "meaning_ko": "잘 팔리는 컵케이크가 곧 가게가 되지 않는 이유",
+      "context": "Pilot 회차 목록에 기록된 마지막 사업 준비금 집계는 387.25달러다. 잔액은 지금까지 모아 둔 돈이다. 그 회차의 매출이나 순이익과 같다고 읽으면 안 된다.",
+      "notes": [
+        {
+          "title": "기술과 사업의 간극",
+          "body": "맥스의 제빵 능력은 반복 판매의 출발점이다. 캐럴라인의 사업 제안은 그 능력에 고객·가격·자금을 연결한다. 제품을 만들 수 있는가, 팔 때마다 남는가, 가게를 열 돈이 있는가는 서로 다른 질문이다."
+        },
+        {
+          "title": "대사 없이도 읽히는 숫자",
+          "body": "running tally는 회차가 거듭될 때 갱신되는 누계다. 한국어의 “얼마 벌었어?”는 매출, 이익, 저축액 중 무엇이든 가리킬 수 있으므로 영어로 답할 때 기준을 먼저 고른다."
+        }
+      ],
+      "examples": [],
+      "sources": [
+        "wiki-pilot",
+        "series-guide",
+        "wordnet"
+      ],
+      "priority": 2,
+      "pos": "cultural context",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "",
+      "audio_basis": "none",
+      "figure": {
+        "layout": "ledger",
+        "title": "한 번의 판매를 계산해 보기",
+        "caption": "수업용 가정. 작품의 가격과 비용이 아니다.",
+        "panels": [
+          {
+            "label": "판매",
+            "value": "12 × $3 = $36",
+            "detail": "revenue · 판 금액"
+          },
+          {
+            "label": "재료와 포장",
+            "value": "$24",
+            "detail": "이 예에서 주어진 비용"
+          },
+          {
+            "label": "차액",
+            "value": "$12",
+            "detail": "다른 비용을 반영하기 전 남은 금액"
+          }
+        ],
+        "question": "12달러를 바로 순이익 또는 사업 준비금 잔액이라고 불러도 될까?",
+        "answer": "아직이다. 임차료 등 빠진 비용이 있을 수 있고 남은 돈을 전부 저축했다는 정보도 없다. $12 left after ingredients and packaging처럼 계산 범위를 말하면 정확하다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "scene",
+      "lemma": "Who gets to judge competence?",
+      "sense": "diner-first-shift",
+      "meaning_en": "The experienced coworker evaluates the newcomer.",
+      "meaning_ko": "첫 근무에서 평가할 권한은 누구에게 있는가",
+      "context": "회차 소개에서 맥스가 신입의 능력을 시험한다. 식당에서는 일을 아는 맥스가 우위에 있고, 캐럴라인이 전에 누린 지위는 이 상황에서 통하지 않는다.",
+      "notes": [
+        {
+          "title": "행동과 해석",
+          "body": "근무 경험의 차이는 출처에 있다. 아래 두 말이 피드백과 모욕으로 갈리는지는 학습용 해석이다. 관객 앞에서 고치느냐 조용히 알려주느냐도 체면에 영향을 준다."
+        },
+        {
+          "title": "시청 중 메모",
+          "body": "업무 지식과 사람에 대한 판단을 두 칸으로 나누자. 주문을 잊었다는 관찰에서 능력이 없다는 결론으로 넘어가는 순간에는 해석이 하나 더 들어간다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Let me show you the system.",
+          "ko": "여기서 일 처리하는 방식을 알려 줄게.",
+          "source": "",
+          "locator": ""
+        },
+        {
+          "kind": "original",
+          "en": "Do I have to show you everything?",
+          "ko": "내가 하나하나 다 알려 줘야 해?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot"
+      ],
+      "priority": 1,
+      "pos": "scene",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "Let me show you the system.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "scene",
+      "lemma": "An advance and a credibility problem",
+      "sense": "advance-and-trust",
+      "meaning_en": "An unwanted advance puts a new friendship at risk.",
+      "meaning_ko": "접근을 누가 먼저 했는지가 신뢰를 흔드는 장면",
+      "context": "맥스의 남자친구가 캐럴라인에게 접근하면서 새 우정이 위태로워진다. 이 사건을 설명할 때 문법상의 주어 선택이 책임을 누구에게 돌리는지 살펴본다.",
+      "notes": [
+        {
+          "title": "행위자",
+          "body": "He hit on her는 접근을 시작한 쪽을 특정한다. They flirted는 두 사람의 상호작용처럼 들릴 수 있다. 후자로 요약하면 듣는 사람이 캐럴라인의 동의를 잘못 추론할 수 있다."
+        },
+        {
+          "title": "대화의 위험",
+          "body": "상대에게 접근을 알리는 행동은 도움인 동시에 친구의 연인에 대한 부정적인 평가가 된다. 듣는 사람이 방어적으로 반응할 가능성을 고려해 관찰과 추측을 따로 말해 본다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He made a pass at her. She turned him down.",
+          "ko": "그가 그녀에게 접근했고, 그녀는 거절했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wiki-pilot"
+      ],
+      "priority": 3,
+      "pos": "scene",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "He made a pass at her. She turned him down.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "scene",
+      "lemma": "Turning a skill into a proposal",
+      "sense": "two-kinds-of-expertise",
+      "meaning_en": "The newcomer identifies value in the veteran’s skill.",
+      "meaning_ko": "배우던 사람이 사업 기회를 제안하는 역전",
+      "context": "회차 개요는 두 사람이 사업을 위해 손잡는다고 설명하고 작품 소개는 그 계기를 컵케이크와 연결한다.",
+      "notes": [
+        {
+          "title": "역할 교환",
+          "body": "식당에서는 맥스가 기준을 정한다. 제품의 가능성을 이야기할 때는 캐럴라인이 질문을 바꾼다. “잘 만들 수 있나?”에서 “누가 얼마를 내고 살까?”로 초점이 이동한다."
+        },
+        {
+          "title": "말의 기능",
+          "body": "You could sell these는 능력을 인정하는 칭찬이면서 제안이 될 수 있다. You should sell these는 행동을 권하는 힘이 더 크다. 둘 다 실제 대사로 확인한 문장이 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "You could sell these by the dozen.",
+          "ko": "이거 열두 개씩 묶어서 팔아도 되겠다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot",
+        "series-guide"
+      ],
+      "priority": 4,
+      "pos": "scene",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "You could sell these by the dozen.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "humor",
+      "lemma": "A horse and a roommate",
+      "sense": "incongruity-and-escalation",
+      "meaning_en": "A familiar housing arrangement collides with an unexpected responsibility.",
+      "meaning_ko": "룸메이트를 받아들였는데 말까지 따라오는 부조화",
+      "context": "회차 요약에는 캐럴라인과 말이 맥스의 집으로 옮겨 온다는 내용이 있다. 주거난에 대한 현실적인 기대와 부유했던 시절을 상징하는 동물이 한 사건에 놓인다.",
+      "notes": [
+        {
+          "title": "웃음의 구조",
+          "body": "보통 룸메이트를 맞으면 짐과 생활비를 예상한다. 말은 공간·비용·돌봄의 규모를 갑자기 키운다. 단어 두 뜻에 기대는 pun과 달리 상황의 기대를 깨는 incongruity다."
+        },
+        {
+          "title": "과소진술로 다시 써 보기",
+          "body": "집필 예문의 a little extra room은 말에게 필요한 공간을 지나치게 작게 말한다. 웃음은 little의 사전적 뜻보다 현실과의 간격에서 나온다."
+        },
+        {
+          "title": "실제 대화",
+          "body": "친한 사이에서 공동 부담을 가볍게 인정하는 용도로 쓸 수 있다. 주거 문제로 곤란한 상대에게 계층을 조롱하는 식으로 쓰면 무례하다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My roommate might need a little extra room for her horse.",
+          "ko": "룸메이트가 말을 둘 공간이 조금 더 필요할지도 몰라.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wiki-pilot"
+      ],
+      "priority": 1,
+      "pos": "humor",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "My roommate might need a little extra room for her horse.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "humor",
+      "lemma": "Flirting or putting someone on the spot?",
+      "sense": "overt-flirt-vs-innuendo",
+      "meaning_en": "A double meaning can make an advance deniable.",
+      "meaning_ko": "중의성, 노골적인 접근, 원치 않는 관심을 구별하기",
+      "context": "작품 소개가 요리사 올렉을 지나치게 추파를 던지는 인물로 묘사한다. 아래 예는 식당에서 같은 단어를 사람과 음식에 걸치는 방식을 연습하기 위해 쓴 것이다.",
+      "notes": [
+        {
+          "title": "두 가지 독법",
+          "body": "집필 예문의 hot은 음식에 걸리면 맵거나 뜨겁다는 뜻, 사람에게 걸리면 성적으로 매력적이라는 뜻이 가능하다. 시선과 앞 문장이 없으면 어느 해석인지 확정할 수 없다."
+        },
+        {
+          "title": "누가 웃을 수 있는가",
+          "body": "동료가 응대해야 하는 업무 상황에서는 화자는 음식 이야기였다고 물러설 수 있어도 상대는 대응 부담을 진다. 코미디에서 들린다는 사실이 직장에서의 사용 허락은 아니다."
+        },
+        {
+          "title": "고쳐 말하기",
+          "body": "온도가 문제라면 The pan is hot, 매운맛이라면 The sauce is spicy로 대상을 명시할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Are we talking about the sauce, or the cook?",
+          "ko": "지금 소스 얘기야, 요리사 얘기야?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "humor",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "Are we talking about the sauce, or the cook?",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "put something to the test",
+      "sense": "assess-in-practice",
+      "meaning_en": "To see how well a skill, person or plan holds up under real demands.",
+      "meaning_ko": "능력이나 계획을 실제 상황에서 시험해 보다",
+      "context": "회차 소개에서 시험에 놓이는 것은 새 동료의 skills다. put + 사람·능력·계획 + to the test의 목적어 자리를 알아두자.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "test someone은 평가 행위 자체, put someone to the test는 압박이 걸린 상황에서 능력이 드러나는 과정에 무게가 있다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A full dining room put the new team to the test.",
+          "ko": "꽉 찬 식당이 새 팀의 실력을 시험했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "expression",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "A full dining room put the new team to the test.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "team up",
+      "sense": "form-a-partnership",
+      "meaning_en": "To join forces for a shared purpose.",
+      "meaning_ko": "공동 목표를 위해 손잡다",
+      "context": "처음에 평가자와 초보자였던 두 사람이 협력자가 되는 전환점이다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "team up with + 사람, to + 목표. get along은 사이가 좋다는 말이라 사업 합의를 보장하지 않는다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We teamed up to sell at the weekend market.",
+          "ko": "우리는 주말 시장에서 팔기 위해 손을 잡았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "phrasal-verb",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Episode 4099506 · Overview",
+      "audio_text": "We teamed up to sell at the weekend market.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "in jeopardy",
+      "sense": "at-risk",
+      "meaning_en": "In a situation where something valuable could be lost.",
+      "meaning_ko": "위태로운 상태에",
+      "context": "우정이 위협받는다는 줄거리 서술을 이해하는 표현이다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "in jeopardy는 이미 끝났다는 뜻이 아니다. put X in jeopardy는 위험을 초래한 계기를 추가한다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A rumor put their partnership in jeopardy.",
+          "ko": "소문 하나가 둘의 동업 관계를 위태롭게 했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wiki-pilot"
+      ],
+      "priority": 2,
+      "pos": "expression",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "A rumor put their partnership in jeopardy.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "move in with",
+      "sense": "begin-sharing-a-home",
+      "meaning_en": "To start living in another person’s home.",
+      "meaning_ko": "다른 사람과 함께 살기 시작하다",
+      "context": "캐럴라인의 거주 변화에 쓰는 표현이다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "move in with + 사람, move into + 장소. stay over는 보통 짧은 방문이다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She moved in with a friend while looking for work.",
+          "ko": "그녀는 일자리를 찾는 동안 친구 집에 들어가 함께 살기 시작했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wiki-pilot"
+      ],
+      "priority": 2,
+      "pos": "phrasal-verb",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "Season 1 · Pilot · 줄거리 행",
+      "audio_text": "She moved in with a friend while looking for work.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "get by",
+      "sense": "manage-with-limited-means",
+      "meaning_en": "To manage despite limited resources.",
+      "meaning_ko": "넉넉하지 않은 조건에서 생활을 꾸리다",
+      "context": "작품 소개는 맥스가 두 가지 일을 하는 까닭을 이 표현으로 설명한다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "get by on에는 버티게 해 주는 자원이 온다. get by on tips는 팁으로 생활한다는 뜻이고 get by the counter에서는 by가 공간을 지나간다는 해석도 가능하다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I can get by on tips for a week, but not all month.",
+          "ko": "팁으로 일주일은 버틸 수 있지만 한 달 내내는 어려워.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "phrasal-verb",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "I can get by on tips for a week, but not all month.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "give something a shot",
+      "sense": "try-an-unfamiliar-activity",
+      "meaning_en": "To try an activity despite uncertainty.",
+      "meaning_ko": "일단 한 번 시도해 보다",
+      "context": "작품 소개에서 캐럴라인이 일을 시도하는 문맥이다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "give it a shot은 결과를 보장하지 않는 제안이다. have a shot at winning은 이길 가능성이 있다는 말이다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I’ve never worked the counter, but I’ll give it a shot.",
+          "ko": "카운터 일을 해 본 적은 없지만 한번 해 볼게.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "expression",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "series",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "I’ve never worked the counter, but I’ll give it a shot.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "raise the money",
+      "sense": "secure-funding",
+      "meaning_en": "To obtain the funds needed for a purpose.",
+      "meaning_ko": "목표에 필요한 자금을 마련하다",
+      "context": "사업비를 마련하는 길은 저축뿐 아니라 투자 모집 등 여러 방식일 수 있다.",
+      "notes": [
+        {
+          "title": "구문과 대조",
+          "body": "save up은 본인이 차곡차곡 모으는 과정, raise는 자금을 확보한 결과를 부각한다."
+        },
+        {
+          "title": "응용",
+          "body": "예문의 주어나 조건을 자신의 일이나 주거 상황에 맞게 바꿔 소리 내어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We raised the money, but we still need a location.",
+          "ko": "돈은 마련했지만 아직 장소가 필요하다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide"
+      ],
+      "priority": 2,
+      "pos": "expression",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "shows[ID 124] · 작품 소개",
+      "audio_text": "We raised the money, but we still need a location.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Leave someone with + noun",
+      "sense": "result-state",
+      "meaning_en": "A complement can describe the state that remains after an event.",
+      "meaning_ko": "무엇이 남게 되었는지 말하는 결과 구문",
+      "context": "가족의 재산 변화에 대한 줄거리를 설명할 때, 일어난 일과 그 결과를 한 구조로 묶을 수 있다.",
+      "notes": [
+        {
+          "title": "구조",
+          "body": "The loss left her with little cash에서 주어는 손실, 목적어는 영향받은 사람, with 이하가 결과 상태다. leave를 장소에서 떠나다로 읽으면 문장이 풀리지 않는다."
+        },
+        {
+          "title": "태 전환",
+          "body": "She was left with little cash에서는 결과를 겪은 사람이 앞에 온다. 행위자를 모르는 상황이나 사람의 현재 사정이 화제일 때 자연스럽다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The deposit left us with just enough for supplies.",
+          "ko": "보증금을 내고 나니 재료를 살 돈만 간신히 남았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "wiki-pilot"
+      ],
+      "priority": 2,
+      "pos": "grammar",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "The deposit left us with just enough for supplies.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Pitch a partnership without talking down",
+      "sense": "pitch-and-repair",
+      "meaning_en": "Propose a small trial while leaving room for refusal.",
+      "meaning_ko": "상대의 솜씨를 존중하며 소규모 판매를 제안하기",
+      "context": "맥스가 이미 가진 기술을 인정하는 동료 역할이다. 손님이 살 것 같다는 추측을 확실한 매출처럼 말하지 않는다.",
+      "notes": [
+        {
+          "title": "1 · 관찰",
+          "body": "실제로 관찰한 강점 하나를 말한다. 제품이 팔릴 거라는 예측은 분리한다."
+        },
+        {
+          "title": "2 · 선택권",
+          "body": "Would you be open to …?로 작은 실험을 제안한다. 반대하면 비용이나 시간을 줄인 대안을 제시한다."
+        },
+        {
+          "title": "3 · 자기 점검",
+          "body": "What would you change if your partner could spare only one evening? 영어로 두 문장을 녹음해 추측 표현과 거절할 여지가 모두 들리는지 확인한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Would you be open to testing one batch before we rent a space?",
+          "ko": "공간을 빌리기 전에 한 판만 시험 삼아 팔아 보는 건 어때?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide",
+        "tvdb-pilot"
+      ],
+      "priority": 2,
+      "pos": "speaking",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "Would you be open to testing one batch before we rent a space?",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "I asked for the check",
+      "sense": "contrastive-focus",
+      "meaning_en": "A general American practice contrast for listening and shadowing.",
+      "meaning_ko": "강세와 구절 경계를 이용한 의미 판별",
+      "context": "같은 문장을 주문 착오와 화자 착오라는 두 상황에서 읽는다.",
+      "notes": [
+        {
+          "title": "표준 표기",
+          "body": "I asked for the check."
+        },
+        {
+          "title": "가능한 발음과 지각 단서",
+          "body": "CHECK를 강조하면 다른 물건 대신 계산서를 요청했다는 정정이 된다. I를 강조하면 다른 사람이 아닌 내가 말했다는 대조가 두드러진다. 강세의 단서에는 높낮이 변화, 길이, 모음의 뚜렷함이 있다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "I / asked for / the check를 모두 같은 세기로 읽은 뒤, 계산서와 메뉴 중 무엇을 청했는지 고칠 때는 CHECK 한 곳을 두드러지게 말한다. 누가 청했는지를 고칠 때는 I를 강조한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I asked for the bill, not the menu.",
+          "ko": "메뉴판이 아니라 계산서를 부탁했어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [],
+      "priority": 1,
+      "pos": "pronunciation",
+      "ipa": "/aɪ æskt fɚ ðə ˈtʃɛk/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "I asked for the check.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Can cover / can’t cover",
+      "sense": "positive-negative-contrast",
+      "meaning_en": "A general American practice contrast for listening and shadowing.",
+      "meaning_ko": "강세와 구절 경계를 이용한 의미 판별",
+      "context": "교대를 부탁받은 사람이 금요일에 되는지 안 되는지 파악하는 듣기 과제다.",
+      "notes": [
+        {
+          "title": "표준 표기",
+          "body": "I can cover Friday. / I can’t cover Friday."
+        },
+        {
+          "title": "가능한 발음과 지각 단서",
+          "body": "긍정 can이 약형일 때 부정 can’t의 비교적 또렷한 모음이 단서가 된다. 바로 뒤 /k/ 앞에서는 마지막 /t/가 뚜렷이 터지지 않을 수 있다. 강하게 긍정할 때 CAN도 /kæn/이 되므로 모음 하나만으로 판정하면 위험하다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "두 문장을 번갈아 녹음한다. can의 강세와 뒤의 이유를 함께 듣고 불분명하면 Did you say you could or couldn’t?로 확인해 본다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I can cover Friday, but Saturday is full.",
+          "ko": "금요일은 대신할 수 있지만 토요일은 일정이 꽉 찼어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [],
+      "priority": 1,
+      "pos": "pronunciation",
+      "ipa": "/aɪ kən ˈkʌvɚ ˈfɹaɪdeɪ/ · /aɪ kænt ˈkʌvɚ ˈfɹaɪdeɪ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "I can cover Friday.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "If we sell out, then what?",
+      "sense": "conditional-thought-groups",
+      "meaning_en": "A general American practice contrast for listening and shadowing.",
+      "meaning_ko": "강세와 구절 경계를 이용한 의미 판별",
+      "context": "사업 제안에서 확정된 결과와 조건부 결과를 나누어 듣는다.",
+      "notes": [
+        {
+          "title": "표준 표기",
+          "body": "If we sell out, we can buy another tray."
+        },
+        {
+          "title": "가능한 발음과 지각 단서",
+          "body": "sell out은 /l/에서 다음 모음으로 이어질 수 있다. 조건절 끝은 길이나 음높이로 경계를 표시할 수 있다. 경계가 꼭 침묵인 것은 아니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "두 번째 덩어리를 가리고 if만 듣고 결론을 유보해 본다. OUT과 TRAY를 중심으로 두 덩어리를 연결하고 다른 조건으로 바꿔 말해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "If the batch sells out, we’ll bake another.",
+          "ko": "이번 분량이 다 팔리면 한 번 더 굽자.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [],
+      "priority": 1,
+      "pos": "pronunciation",
+      "ipa": "/ɪf wi sɛl ˈaʊt | wi kən baɪ əˈnʌðɚ ˈtɹeɪ/",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "If we sell out, we can buy another tray.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "A compliment with a low ceiling",
+      "sense": "qualified-praise",
+      "meaning_en": "How praise can signal a low expectation.",
+      "meaning_ko": "칭찬이 낮은 기대를 드러내는 순간",
+      "ipa": "",
+      "pos": "pragmatics",
+      "register": "Neutral",
+      "context": "맥스는 식당에 익숙하고 캐럴라인은 초보다. 같은 작업을 칭찬해도 누구를 어떤 기준으로 평가하느냐에 따라 격려나 비아냥으로 들릴 수 있다.",
+      "notes": [
+        {
+          "title": "비교해서 듣기",
+          "body": "You handled that rush well은 어려웠던 상황과 행동을 특정한다. You did well for someone like you에서 for 이하가 비교 집단을 낮춰 잡으면, 앞의 칭찬까지 모욕처럼 들릴 수 있다. 둘 다 장면 해석을 위한 집필 예문이다."
+        },
+        {
+          "title": "판별 과제",
+          "body": "농담인지 판단할 때 말 자체와 관계를 나누어 보자. 관리자 앞에서 신입에게 한 말이라면, 친한 동료끼리 한 말보다 평가의 압박이 크다. 듣는 사람이 웃었다는 사실만으로 편안했다고 단정하지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "You kept both orders straight during the rush.",
+          "ko": "손님이 몰릴 때 두 주문을 헷갈리지 않고 잘 처리했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot"
+      ],
+      "priority": 1,
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "You kept both orders straight during the rush.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Used to have / be used to having",
+      "sense": "past-habit-vs-familiarity",
+      "meaning_en": "Past habits and present familiarity have distinct complements.",
+      "meaning_ko": "예전 형편과 몸에 밴 습관을 문법으로 구분하기",
+      "ipa": "",
+      "pos": "grammar",
+      "register": "Neutral",
+      "context": "돈이 있었던 시절은 끝나도 대접받던 습관이 동시에 사라지지는 않는다. 이 차이를 한 문장씩 말해 보자.",
+      "notes": [
+        {
+          "title": "보는 순서",
+          "body": "She used to have help는 used to + 동사원형으로 과거의 상태를 회고한다. She is used to having help는 be used to + 명사·동명사로 지금 무엇에 익숙한지를 말한다."
+        },
+        {
+          "title": "오해 수정",
+          "body": "첫 문장에서 그 도움은 지금도 계속된다는 보장이 없다. 두 번째 문장에서는 현재 돈이 많다는 보장이 없다. be동사의 유무와 have/having의 형태가 각각 다른 결론으로 이어진다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I used to have help with orders. I’m getting used to taking them myself.",
+          "ko": "예전에는 주문 받을 때 도움을 받았어. 이제는 혼자 받는 데 익숙해지고 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "series-guide"
+      ],
+      "priority": 1,
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "I used to have help with orders. I’m getting used to taking them myself.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Give a precise recap",
+      "sense": "evidence-based-recap",
+      "meaning_en": "Retell the same incident without assigning unsupported blame.",
+      "meaning_ko": "장면을 30초로 요약하고 책임의 주어 확인하기",
+      "ipa": "",
+      "pos": "speaking",
+      "register": "Neutral",
+      "context": "친구가 첫 회를 놓쳤다. 맥스와 캐럴라인이 왜 손잡는지와 관계가 한 번 흔들리는 이유를 영어로 설명해 본다.",
+      "notes": [
+        {
+          "title": "첫 시도",
+          "body": "① 처음 두 사람이 가진 서로 다른 기술 ② 신뢰를 위협한 사건 ③ 함께할 사업을 두세 문장에 넣는다. 말하기 전에는 아래 예문을 가리고 former, advance, venture 중 둘을 골라 본다."
+        },
+        {
+          "title": "자기 교정",
+          "body": "They flirted라고 말했다면 누구의 호응을 가정했는지 돌아본다. They opened a bakery라고 말했다면 제안과 개점을 혼동한 것이다. 두 부분을 수정해 다시 녹음하자."
+        },
+        {
+          "title": "한 가지 모범 답",
+          "body": "Caroline used to be wealthy, but Max knows the restaurant business from the floor. An advance from Max’s boyfriend strains their new friendship. Even so, the two begin to see a future in selling cupcakes. 첫 문장의 but와 마지막의 even so가 서로 다른 종류의 대조를 만든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They are considering a venture together; they haven’t opened a shop yet.",
+          "ko": "둘은 함께 사업을 구상하고 있어. 아직 가게를 연 건 아니야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "sources": [
+        "tvdb-pilot",
+        "wiki-pilot",
+        "series-guide"
+      ],
+      "priority": 1,
+      "attestation": "theme",
+      "evidence": "",
+      "audio_text": "They are considering a venture together; they haven’t opened a shop yet.",
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "suffix",
+      "lemma": "-wise",
+      "sense": "adjective-compound-vs-viewpoint",
+      "meaning_en": "Wise in a compound can describe practical knowledge; -wise can also mark a viewpoint.",
+      "meaning_ko": "streetwise의 wise와 money-wise의 -wise 비교",
+      "context": "작품 소개는 맥스의 실전 판단력을 streetwise로 표현한다. 끝 글자가 같아도 어느 표현에서나 같은 뜻을 더하는 것은 아니다.",
+      "priority": 2,
+      "pos": "word formation",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "구성",
+          "body": "street + wise는 거리 생활의 사정을 아는 성질을 나타내는 형용사다. street를 도로 하나로 읽으면 사람을 판단하는 능력이라는 맥락이 사라진다."
+        },
+        {
+          "title": "바꾸어 보기",
+          "body": "Money-wise, we’re fine이라는 집필 예문에서는 money-wise가 “돈이라는 측면에서는”이라는 관점을 한정한다. 따라서 streetwise를 “거리 측면에서”로 기계적으로 옮기면 어색하다."
+        },
+        {
+          "title": "역사와 구분",
+          "body": "두 현대 표현의 기능을 비교한 설명이다. 철자가 같다는 이유로 동일한 역사적 파생 과정까지 단정할 수 없다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "series-guide",
+        "wordnet"
+      ]
+    },
+    {
+      "kind": "suffix",
+      "lemma": "-ess",
+      "sense": "gender-marked-occupation",
+      "meaning_en": "A suffix marking a female person in certain established occupational nouns.",
+      "meaning_ko": "waitress의 성별 표시와 직함 선택",
+      "context": "Pilot의 회차 소개는 waitress를 쓴다. 현대 대화에서는 누가 어떤 일을 맡았는지를 설명할 때 성별을 특정할 필요가 있는지도 함께 고른다.",
+      "priority": 2,
+      "pos": "word formation",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "구성",
+          "body": "waiter / waitress를 한 쌍으로 익힌다. waitress는 철자상 waiter에 ess를 그대로 이어 붙인 형태가 아니다. 접미사를 아는 것과 철자를 예측하는 일은 다르다."
+        },
+        {
+          "title": "다른 예와 한계",
+          "body": "actor / actress, host / hostess에서도 대응을 볼 수 있다. 모든 직업명에 -ess를 붙여 새 직함을 만들지는 않는다. 서버를 부를 때는 직함을 외치기보다 Excuse me라고 말을 여는 편이 자연스럽다."
+        },
+        {
+          "title": "말하기 선택",
+          "body": "식당 인력을 폭넓게 설명하는 글에서는 server가 성별을 특정하지 않는다. 다른 사람이 쓴 역사적 소개문을 읽을 때에는 원래 단어와 그 문맥을 함께 기록한다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "tvdb-pilot",
+        "wordnet"
+      ]
+    },
+    {
+      "kind": "root",
+      "lemma": "mate",
+      "sense": "companion-in-compounds",
+      "meaning_en": "A free base for a person who shares a place or activity.",
+      "meaning_ko": "roommate에서 공간을 함께 쓰는 사람을 나타내는 어기",
+      "context": "집을 함께 쓰는 제안을 들을 때 roommate와 partner를 같은 관계로 단정하지 않는 데 도움이 된다.",
+      "priority": 2,
+      "pos": "word formation",
+      "ipa": "",
+      "register": "Neutral",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "형성 구조",
+          "body": "room + mate → roommate. 가운데 m 두 개는 room의 끝과 mate의 시작이 만난 흔적이다. 앞 성분은 무엇을 공유하는지, 뒤 성분은 사람이라는 범주를 알려 준다."
+        },
+        {
+          "title": "비교해서 추론",
+          "body": "teammate는 팀을, classmate는 수업이나 학급을 공유한다. 세 경우 모두 mate가 연인이라는 뜻일 필요는 없다. roommate와 business partner는 같은 두 사람 사이에서도 서로 다른 관계를 가리킨다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "wiki-pilot",
+        "wordnet"
+      ]
     }
   ],
   "quiz": [
@@ -1141,6 +3586,126 @@
       "answer": 1,
       "explanation": "Did you tip?에서 tip은 서비스에 팁을 주다는 뜻입니다.",
       "audio": "Did you tip?"
+    },
+    {
+      "kind": "nuance",
+      "prompt": "캐럴라인이 “grew up wealthy”였다는 설명만으로 뒷받침되는 것은?",
+      "choices": [
+        "현재 월급이 높다",
+        "부유한 환경에서 성장했다",
+        "신탁 재산을 언제나 전액 인출할 수 있다"
+      ],
+      "answer": 1,
+      "explanation": "grow up은 성장기를 한정한다. 현재 봉급과 자금에 대한 접근권은 각각 별도의 정보다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "카드 결제는 끝났다. 비용 처리를 위한 영수증을 부탁할 때 가장 정확한 말은?",
+      "choices": [
+        "Could I have the check?",
+        "Could I have the receipt?",
+        "Could I open a tab?"
+      ],
+      "answer": 1,
+      "explanation": "receipt는 결제 증빙이다. check는 보통 결제 전에 받는 계산서이고 open a tab은 비용을 누적해 두겠다는 요청이다.",
+      "audio": ""
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "손님이 “Is the special vegetarian?”이라고 묻는다. 가장 먼저 확인할 것은?",
+      "choices": [
+        "추천 요리에 고기나 생선이 들어가는지",
+        "채식주의자에게 할인되는지",
+        "항상 파는 메뉴인지"
+      ],
+      "answer": 0,
+      "explanation": "명사 special은 특별히 내세우는 요리다. 할인이거나 상시 메뉴라는 정보는 포함하지 않는다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "“They flirted”와 “He hit on her” 중 두 번째 문장만 분명히 드러내는 것은?",
+      "choices": [
+        "그녀도 호감을 보였다",
+        "접근을 시작한 사람이 그라는 점",
+        "그녀가 접근을 거절했다는 점"
+      ],
+      "answer": 1,
+      "explanation": "주어와 동사가 먼저 접근한 쪽을 특정한다. 상대가 받아들였는지 거절했는지는 추가 근거가 필요하다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "We sold twelve cupcakes. That figure is our ___ volume, not our profit.",
+      "choices": [
+        "sales",
+        "capital",
+        "overhead"
+      ],
+      "answer": 0,
+      "explanation": "열두 개는 판 수량이다. 매출은 돈으로, 이익은 비용을 차감한 돈으로 따로 계산한다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "윌리엄스버그 수변의 지역사를 설명할 때 근거에 가장 충실한 문장은?",
+      "choices": [
+        "2005년에 이 식당의 임대료가 두 배가 됐다.",
+        "재개발로 식당 손님 전원이 바뀌었다.",
+        "방영 전 수변의 토지 이용을 둘러싼 계획이 있었다."
+      ],
+      "answer": 2,
+      "explanation": "판결 기록은 계획과 승인 시기를 뒷받침한다. 극 중 사업장의 임대료와 고객 구성은 알려주지 않는다.",
+      "audio": ""
+    },
+    {
+      "kind": "reorder",
+      "prompt": "would / you / be open to / testing one batch를 자연스러운 제안으로 배열하면?",
+      "choices": [
+        "Would you be open to testing one batch?",
+        "Would be you open to testing one batch?",
+        "Would you testing one batch be open to?"
+      ],
+      "answer": 0,
+      "explanation": "Would + 주어 + be …? 어순이다. open to의 to는 전치사이므로 뒤에 testing이 온다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성을 듣고 손님이 앉으려는 자리를 고르세요.",
+      "choices": [
+        "벤치형 부스석",
+        "긴 카운터 앞 스툴",
+        "주방 안쪽"
+      ],
+      "answer": 1,
+      "explanation": "at the counter가 단서다. by the window는 위치 정보이고 좌석의 종류를 바꾸지 않는다.",
+      "audio": "I’d like a seat at the counter by the window."
+    },
+    {
+      "kind": "listening",
+      "prompt": "사업 제안에서 무엇이 조건이고 무엇이 결과일까요?",
+      "choices": [
+        "한 판을 더 구우면 다 팔린다.",
+        "이미 다 팔려 한 판 더 구웠다.",
+        "이번 분량이 다 팔리면 더 굽는다."
+      ],
+      "answer": 2,
+      "explanation": "If가 조건절을 연다. 뒤의 will은 그 조건 아래의 계획이며 이미 완료했다는 보고가 아니다.",
+      "audio": "If this batch sells out, we’ll bake another."
+    },
+    {
+      "kind": "nuance",
+      "prompt": "“You can crash here tonight”라는 말을 들은 사람이 합리적으로 기대할 수 있는 것은?",
+      "choices": [
+        "계약서에 이름을 올리는 것",
+        "오늘 밤 잠시 지낼 곳",
+        "장기간 월세 면제"
+      ],
+      "answer": 1,
+      "explanation": "tonight와 구어체 crash가 일시성을 표시한다. 초대를 장기적인 권리로 확대하면 상대가 주지 않은 약속을 전제하게 된다.",
+      "audio": ""
     }
   ]
 }

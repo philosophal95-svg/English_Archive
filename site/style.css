@@ -754,3 +754,118 @@ footer span {
     padding: 16px 19px;
   }
 }
+.field-figure {
+  margin: 20px 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--tile);
+  overflow: hidden;
+}
+.field-figure figcaption {
+  padding: 16px 20px 10px;
+}
+.field-figure h4 {
+  margin: 0;
+  font-size: 18px;
+}
+.field-figure figcaption p,
+.field-figure li span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.field-figure img {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  background: #efe4d2;
+}
+.field-figure ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 20px 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.field-figure li {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding: 12px;
+  border-left: 2px solid var(--line);
+}
+.field-figure li strong {
+  font-size: 18px;
+}
+.field-figure.ledger ol {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  background: var(--paper);
+}
+.field-figure.ledger li {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  border-left: 0;
+  border-bottom: 1px dashed var(--line);
+}
+.field-figure.ledger li:last-child {
+  border-top: 2px solid var(--ink);
+  border-bottom: 0;
+}
+.field-figure.sequence li {
+  border-top: 2px solid var(--green);
+}
+.field-figure details,
+.study-index {
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.field-figure details {
+  margin: 0 16px 16px;
+  background: var(--paper);
+}
+.field-figure summary,
+.study-index summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+}
+@media (max-width: 620px) {
+  .field-figure ol {
+    display: block;
+  }
+  .field-figure li {
+    padding: 8px 10px;
+  }
+  .field-figure.ledger li {
+    grid-template-columns: 1fr auto;
+  }
+  .field-figure.ledger li span {
+    grid-column: 1/-1;
+  }
+}
+.figure-art {
+  position: relative;
+  max-width: 700px;
+  margin: auto;
+}
+.field-figure .figure-art img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+.figure-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #214832;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  font-weight: 700;
+  box-shadow: 0 1px 5px #18221e70;
+}
