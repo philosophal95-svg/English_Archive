@@ -1,0 +1,855 @@
+"use strict";
+const $ = (s) => document.querySelector(s);
+const esc = (s) =>
+  String(s ?? "").replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
+const attr = esc;
+const paths = {
+  book: "M3 4q5-2 9 1 4-3 9-1v15q-5-2-9 1-4-3-9-1z M12 5v15",
+  home: "M3 11l9-8 9 8 M5 10v10h5v-6h4v6h5V10",
+  tv: "M3 6h18v13H3z M9 22h6 M8 2l4 4 4-4",
+  film: "M3 5h18v15H3z M3 10h18 M7 5l-3 5 M13 5l-3 5 M19 5l-3 5",
+  words: "M3 18l5-13 5 13 M5 14h6 M15 10h6v8 M21 13q-9-1-5 5 3 2 5-2",
+  chat: "M3 4h15v11H9l-5 4v-4H3z M20 9h2v12l-5-3h-5",
+  globe:
+    "M2 12h20 M12 2c-7 5-7 15 0 20 7-5 7-15 0-20 M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0",
+  nuance: "M4 5h16v11H9l-5 4z M8 9h8 M8 12h5",
+  humor: "M3 5q9 3 18-1v8q-1 7-9 10-9-4-9-12z M7 10h2 M15 10h2 M8 14q4 4 8-1",
+  tree: "M10 2h5v5h-5z M12 7v5 M5 12h14 M5 12v4 M19 12v4 M2 16h6v5H2z M16 16h6v5h-6z",
+  phones: "M3 14v-3a9 9 0 0 1 18 0v3 M3 13h4v8H3z M17 13h4v8h-4z",
+  grammar: "M3 4h18v16H3z M7 8h10 M7 12h7 M7 16h9",
+  mic: "M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0z M5 11a7 7 0 0 0 14 0 M12 18v4 M8 22h8",
+  review: "M3 5v6h6 M4 10a8 8 0 1 1 1 8",
+  search: "M16 16l5 5 M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0",
+  sun: "M16 12a4 4 0 1 1-8 0a4 4 0 1 1 8 0 M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2",
+  moon: "M19 16a9 9 0 0 1-11-12A9 9 0 1 0 19 16z",
+  menu: "M3 6h18 M3 12h18 M3 18h18",
+  arrow: "M4 12h15 M13 6l6 6-6 6",
+  next: "M8 5l7 7-7 7",
+  volume: "M3 9h4l5-5v16l-5-5H3z M16 9q3 3 0 6 M19 6q6 6 0 12",
+  star: "M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z",
+  check: "M4 12l5 5L20 6",
+  bookmark: "M6 3h12v18l-6-4-6 4z",
+  layers: "M2 8l10-6 10 6-10 6z M2 13l10 6 10-6 M2 17l10 6 10-6",
+};
+const icon = (n) =>
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' +
+  paths[n] +
+  '"/></svg>';
+const menus = [
+  ["home", "Home", "home"],
+  ["series", "TV Series", "tv"],
+  ["episodes", "Episodes", "film"],
+  ["vocabulary", "Vocabulary", "words", ["vocabulary"]],
+  [
+    "expressions",
+    "Idioms & Expressions",
+    "chat",
+    ["idiom", "expression", "collocation", "phrasal-verb"],
+  ],
+  ["culture", "Cultural Background", "globe", ["culture"]],
+  ["pragmatics", "Nuance & Pragmatics", "nuance", ["pragmatics"]],
+  ["humor", "Humor & Sexual Innuendo", "humor", ["humor"]],
+  [
+    "morphology",
+    "Morphology & Etymology",
+    "tree",
+    ["prefix", "suffix", "root", "morphology"],
+  ],
+  ["listening", "Listening & Phonetics", "phones", ["pronunciation"]],
+  ["grammar", "Grammar & Syntax", "grammar", ["grammar"]],
+  ["speaking", "Speaking Practice", "mic", ["speaking"]],
+  ["review", "Review", "review"],
+];
+let library,
+  episodes,
+  senses,
+  cardNo = 0,
+  flipped = false,
+  reviewFilter = "all",
+  formAnswers = {};
+let state = {
+  done: [],
+  saved: [],
+  review: [],
+  theme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
+};
+try {
+  const saved = JSON.parse(localStorage.getItem("margin-notes-v1")) || {};
+  for (const k of ["done", "saved", "review"])
+    if (Array.isArray(saved[k]))
+      state[k] = saved[k].filter((s) => typeof s === "string");
+  if (["dark", "light"].includes(saved.theme)) state.theme = saved.theme;
+} catch {}
+const save = () => {
+  try {
+    localStorage.setItem("margin-notes-v1", JSON.stringify(state));
+  } catch {
+    notify("이 브라우저에서는 현재 세션에만 저장됩니다.");
+  }
+};
+const url = (...parts) => "#" + parts.map(encodeURIComponent).join("/");
+function route() {
+  try {
+    return (location.hash.slice(1) || "home")
+      .split("/")
+      .map(decodeURIComponent);
+  } catch {
+    return ["home"];
+  }
+}
+const label = (s, e) =>
+  "S" + String(s).padStart(2, "0") + " · E" + String(e).padStart(2, "0");
+const short = (d) => label(d.season, d.episode);
+const seriesName = (d) => library.series.find((s) => s.id === d.series).title;
+const subtitle = (h, p) =>
+  "<h1>" + esc(h) + '</h1><p class="sub">' + esc(p) + "</p>";
+const link = (href, t, cls = "") =>
+  '<a href="' + attr(href) + '" class="' + attr(cls) + '">' + t + "</a>";
+const button = (op, v, t, cls = "btn") =>
+  '<button class="' +
+  cls +
+  '" data-op="' +
+  op +
+  '" data-v="' +
+  attr(v) +
+  '">' +
+  t +
+  "</button>";
+const tts = (t) =>
+  button("audio", t, icon("volume") + "<span>미국식 합성 음성</span>");
+const inCat = (i, cat) => cat?.[3]?.includes(i.kind);
+const catOf = (i) => menus.find((m) => inCat(i, m));
+const scopes = {
+  theme: "주제 연습",
+  episode: "출처 확인 등장",
+  title: "제목 어휘",
+  synopsis: "줄거리 출처 확인",
+};
+const empty = (s) => '<p class="empty">' + esc(s) + "</p>";
+const overviewText = (d) =>
+  [d.overview.ko, d.overview.en, d.overview.situation, d.overview.characters]
+    .filter(Boolean)
+    .join(" ");
+let timer;
+function notify(msg) {
+  $("#notice").textContent = msg;
+  clearTimeout(timer);
+  timer = setTimeout(() => ($("#notice").textContent = ""), 4200);
+}
+function applyTheme() {
+  document.documentElement.dataset.theme = state.theme;
+  $("#theme").innerHTML = icon(state.theme === "dark" ? "sun" : "moon");
+  $("#theme").title = state.theme === "dark" ? "라이트 모드" : "다크 모드";
+}
+function nav(active) {
+  $("#nav").innerHTML = menus
+    .map(
+      ([k, t, ic], i) =>
+        (i === 0
+          ? "<p>Workspace</p>"
+          : i === 3
+            ? "<p>Study library</p>"
+            : i === 11
+              ? "<p>Practice</p>"
+              : "") +
+        '<a href="' +
+        url(k) +
+        '" ' +
+        (k === active ? 'class="active" aria-current="page"' : "") +
+        ">" +
+        icon(ic) +
+        esc(t) +
+        "</a>",
+    )
+    .join("");
+}
+function tiles(entries) {
+  return (
+    '<div class="grid">' +
+    entries
+      .map((m) =>
+        link(
+          url(m[0]),
+          '<div class="topline"><span class="tile-icon">' +
+            icon(m[2]) +
+            "</span>" +
+            icon("next") +
+            "</div><div><h3>" +
+            esc(m[1]) +
+            "</h3><small>" +
+            senses.filter((i) => inCat(i, m)).length +
+            "개 학습 항목</small></div>",
+          "card",
+        ),
+      )
+      .join("") +
+    "</div>"
+  );
+}
+function episodeRow(id, d) {
+  return (
+    '<div class="row"><span class="episode-thumb">' +
+    icon("film") +
+    "</span><div><small>" +
+    esc(seriesName(d)) +
+    " · " +
+    short(d) +
+    "</small><br>" +
+    link(url("episode", id), "<strong>" + esc(d.title) + "</strong>") +
+    "</div>" +
+    link(
+      url("episode", id),
+      '<span aria-label="에피소드 열기">' + icon("next") + "</span>",
+      "last",
+    ) +
+    "</div>"
+  );
+}
+function home() {
+  const [id, d] =
+    episodes.find(([id]) => !state.done.includes(id)) || episodes[0];
+  const pilot =
+    episodes.find(([id]) => id === "2-broke-girls-s01e01") || episodes[0];
+  const focus = senses.find((i) => i.lemma === "broke") || senses[0],
+    done = episodes.filter(([id]) => state.done.includes(id)).length;
+  return (
+    subtitle(
+      "The study desk",
+      "드라마 한 편에서 시작하는 나만의 영어 학습 아카이브.",
+    ) +
+    '<section class="hero"><div class="hero-copy"><span class="eyebrow">' +
+    icon("tv") +
+    " Featured series</span><h2>" +
+    esc(seriesName(pilot[1])) +
+    "</h2><p>시트콤의 언어를 읽고, 듣고, 일상에서 쓸 수 있는 표현으로 익혀 보세요.</p>" +
+    link(
+      url("episode", pilot[0]),
+      "에피소드 학습하기 " + icon("arrow"),
+      "btn primary",
+    ) +
+    '</div><figure><img src="./diner.webp" alt="펜과 잉크로 그린 미국 다이너의 거리 풍경"></figure></section>' +
+    '<div class="pair"><section class="box"><div class="boxhead"><h2>Continue studying</h2>' +
+    icon("book") +
+    "</div>" +
+    episodeRow(id, d) +
+    '<div class="progress"><i style="width:' +
+    (done / episodes.length) * 100 +
+    '%"></i></div><small>' +
+    done +
+    " / " +
+    episodes.length +
+    " 에피소드 학습 완료</small></section>" +
+    '<section class="box"><div class="boxhead"><span class="eyebrow accent">Vocabulary spotlight</span>' +
+    button(
+      "audio",
+      focus.lemma,
+      '<span aria-label="표제어 합성 발음">' + icon("volume") + "</span>",
+      "icon",
+    ) +
+    "</div>" +
+    link(
+      url("item", focus.key),
+      '<span class="word">' + esc(focus.lemma) + "</span>",
+    ) +
+    " <small>" +
+    esc(focus.ipa) +
+    "</small><p>" +
+    esc(focus.meaning_ko) +
+    '</p></section></div><div class="sectionhead"><h2>Study collections</h2><small>학습 분야별 탐색</small></div>' +
+    tiles(menus.filter((m) => m[3]))
+  );
+}
+function filters(sid, season) {
+  const c = library.series.find((s) => s.id === sid);
+  return (
+    '<div class="bar"><label>작품 <select id="series-filter"><option value="">전체 작품</option>' +
+    library.series
+      .map(
+        (s) =>
+          '<option value="' +
+          attr(s.id) +
+          '" ' +
+          (s.id === sid ? "selected" : "") +
+          ">" +
+          esc(s.title) +
+          "</option>",
+      )
+      .join("") +
+    '</select></label><label>시즌 <select id="season-filter"><option value="">전체 시즌</option>' +
+    Array.from(
+      {
+        length:
+          c?.seasons.length ||
+          Math.max(...library.series.map((s) => s.seasons.length)),
+      },
+      (_, i) =>
+        '<option value="' +
+        (i + 1) +
+        '" ' +
+        (String(i + 1) === season ? "selected" : "") +
+        ">Season " +
+        (i + 1) +
+        "</option>",
+    ).join("") +
+    "</select></label></div>"
+  );
+}
+function episodeList(sid, season) {
+  const entries = episodes.filter(
+    ([, d]) =>
+      (!sid || d.series === sid) && (!season || d.season === Number(season)),
+  );
+  return (
+    subtitle("Episodes", "작품과 시즌으로 게시된 학습 페이지를 찾아보세요.") +
+    filters(sid, season) +
+    (entries
+      .map(
+        ([id, d]) =>
+          '<article class="box spaced">' + episodeRow(id, d) + "</article>",
+      )
+      .join("") || empty("이 시즌에 게시된 에피소드가 없습니다."))
+  );
+}
+function seriesPage() {
+  return (
+    subtitle("TV Series", "작품을 선택해 시즌별 에피소드를 살펴보세요.") +
+    library.series
+      .map(
+        (s) =>
+          '<section class="box spaced"><div class="eyebrow">' +
+          esc(s.descriptor) +
+          "</div><h2>" +
+          esc(s.title) +
+          '</h2><div class="tools">' +
+          s.seasons
+            .map((n, i) =>
+              link(
+                url("episodes", s.id, String(i + 1)),
+                "Season " + (i + 1),
+                "chip",
+              ),
+            )
+            .join("") +
+          "</div></section>",
+      )
+      .join("")
+  );
+}
+function sourceList(d, ids) {
+  return ids
+    .map((id) => d.sources.find((s) => s.id === id))
+    .filter(Boolean)
+    .map(
+      (s) =>
+        '<p class="source">' +
+        link(s.url, esc(s.title)) +
+        ' <span class="tag">' +
+        (s.status === "checked" ? "확인" : "접근 제한") +
+        "</span><br><small>" +
+        esc(s.locator) +
+        "</small></p>",
+    )
+    .join("");
+}
+function controls(i) {
+  return (
+    '<div class="tools">' +
+    (i.audio_text ? tts(i.audio_text) : "") +
+    button(
+      "saved",
+      i.key,
+      icon("star") +
+        (state.saved.includes(i.key) ? "즐겨찾기 해제" : "즐겨찾기"),
+    ) +
+    button(
+      "review",
+      i.key,
+      icon("bookmark") +
+        (state.review.includes(i.key) ? "복습 해제" : "복습 대상"),
+    ) +
+    "</div>"
+  );
+}
+function study(i, d, full = false) {
+  return (
+    '<article class="study-item"><div class="eyebrow">' +
+    esc(i.kind) +
+    " · " +
+    esc(scopes[i.attestation]) +
+    "</div><h3>" +
+    esc(i.lemma) +
+    "</h3>" +
+    (i.ipa ? '<p class="ipa">' + esc(i.ipa) + "</p>" : "") +
+    '<div class="tools"><span class="tag">' +
+    esc(i.pos) +
+    '</span><span class="tag">' +
+    esc(i.register) +
+    "</span></div><p><strong>" +
+    esc(i.meaning_ko) +
+    "</strong></p><p>" +
+    esc(i.meaning_en) +
+    "</p><p>" +
+    esc(i.context) +
+    "</p>" +
+    (i.evidence ? "<small>" + esc(i.evidence) + "</small>" : "") +
+    "<dl>" +
+    i.notes
+      .map((n) => "<dt>" + esc(n.title) + "</dt><dd>" + esc(n.body) + "</dd>")
+      .join("") +
+    "</dl>" +
+    i.examples
+      .map(
+        (e) =>
+          "<blockquote><small>" +
+          esc(
+            {
+              original: "자체 작성 예문",
+              episode: "에피소드 인용",
+              dictionary: "사전 인용",
+            }[e.kind],
+          ) +
+          (e.source
+            ? " · " +
+              link(d.sources.find((s) => s.id === e.source).url, esc(e.locator))
+            : "") +
+          "</small><p>" +
+          esc(e.en) +
+          "</p>" +
+          esc(e.ko) +
+          "</blockquote>",
+      )
+      .join("") +
+    (i.kind === "pronunciation"
+      ? '<p class="quiet">' +
+        (i.audio_basis === "general-us"
+          ? "일반 미국식 발음 예측 · 배우 음성 미확인"
+          : "배우 발음 근거는 출처 참조") +
+        "</p>"
+      : "") +
+    controls(i) +
+    sourceList(d, i.sources) +
+    (!full ? link(url("item", i.key), "통합 항목 및 등장 기록 →") : "") +
+    "</article>"
+  );
+}
+function itemPage(k) {
+  const refs = library.index[k];
+  if (!refs) return empty("항목을 찾을 수 없습니다.");
+  return (
+    subtitle("Study entry", "의미별 학습 항목과 에피소드 연결 기록") +
+    refs
+      .map((o) => {
+        const d = library.episodes[o.episode];
+        return (
+          '<div class="sectionhead"><h2>' +
+          link(
+            url(
+              "episode",
+              o.episode,
+              catOf(d.items.find((i) => i.key === k))?.[0] || "scene",
+            ),
+            esc(d.title) + " · " + short(d),
+          ) +
+          "</h2></div>" +
+          study(
+            d.items.find((i) => i.key === k),
+            d,
+            true,
+          )
+        );
+      })
+      .join("")
+  );
+}
+function listItems(items) {
+  return items
+    .map((i) =>
+      link(
+        url("item", i.key),
+        '<div class="eyebrow">' +
+          esc(i.kind) +
+          "</div><h3>" +
+          esc(i.lemma) +
+          "</h3><div>" +
+          esc(i.meaning_ko) +
+          "</div><small>" +
+          esc(i.ipa) +
+          " · " +
+          library.index[i.key].length +
+          "개 에피소드 연결</small>",
+        "card",
+      ),
+    )
+    .join("");
+}
+function category(m, kind) {
+  const all = senses.filter((i) => inCat(i, m));
+  const kinds = [...new Set(all.map((i) => i.kind))];
+  return (
+    subtitle(
+      m[1],
+      "의미별 항목을 열면 예문, 출처, 연결된 에피소드를 볼 수 있습니다.",
+    ) +
+    '<div class="bar">' +
+    [["", "전체"], ...kinds.map((k) => [k, k])]
+      .map(([k, t]) => link(url(m[0], k), esc(t), "chip"))
+      .join("") +
+    '</div><div class="grid">' +
+    (listItems(all.filter((i) => !kind || i.kind === kind)) ||
+      empty("게시된 학습 항목이 없습니다.")) +
+    "</div>"
+  );
+}
+function quiz(d, id) {
+  return d.quiz
+    .map((q, j) => {
+      const value = formAnswers[id + ":" + j];
+      return (
+        '<section class="study-item quiz"><div class="eyebrow">' +
+        esc(q.kind) +
+        "</div><p><b>" +
+        esc(q.prompt) +
+        "</b></p>" +
+        (q.audio ? tts(q.audio) : "") +
+        q.choices
+          .map((c, k) => button("answer", j + "," + k, esc(c)))
+          .join("") +
+        (value === undefined
+          ? ""
+          : '<p class="feedback" role="status">' +
+            (value === q.answer
+              ? "정답입니다."
+              : "다시 확인해 보세요. 정답은 " +
+                esc(q.choices[q.answer]) +
+                ".") +
+            " " +
+            esc(q.explanation) +
+            "</p>") +
+        "</section>"
+      );
+    })
+    .join("");
+}
+function episodePage(id, tab = "overview") {
+  const d = library.episodes[id];
+  if (!d) return empty("에피소드를 찾을 수 없습니다.");
+  const tabs = [
+    ["overview", "Episode Overview"],
+    ["culture", "Background Knowledge"],
+    ["scene", "Scene Context"],
+    ...menus.filter((m) => m[3] && m[0] !== "culture").map((m) => [m[0], m[1]]),
+    ["quiz", "Review & Quiz"],
+    ["sources", "Sources"],
+  ];
+  const m = menus.find((m) => m[0] === tab),
+    items = d.items.filter((i) =>
+      tab === "scene" ? i.kind === "scene" : inCat(i, m),
+    );
+  let panel;
+  if (tab === "overview")
+    panel =
+      '<article class="study-item"><h2>Episode Overview</h2><p class="tag">' +
+      (d.overview.status === "verified"
+        ? "출처 확인"
+        : "Unverified · 줄거리 확인 대기") +
+      "</p>" +
+      ["ko", "en", "characters", "situation"]
+        .map((k) => (d.overview[k] ? "<p>" + esc(d.overview[k]) + "</p>" : ""))
+        .join("") +
+      d.limitations.map((t) => '<p class="note">' + esc(t) + "</p>").join("") +
+      sourceList(d, d.overview.sources) +
+      "</article>";
+  else if (tab === "sources")
+    panel =
+      '<section class="study-item"><h2>Sources</h2>' +
+      sourceList(
+        d,
+        d.sources.map((s) => s.id),
+      ) +
+      "</section>";
+  else if (tab === "quiz") panel = quiz(d, id);
+  else
+    panel =
+      "<h2>" +
+      esc(tabs.find((t) => t[0] === tab)?.[1] || "Study notes") +
+      "</h2>" +
+      (items.map((i) => study(i, d)).join("") ||
+        empty("확인된 자료가 아직 없습니다."));
+  return (
+    '<div class="eyebrow accent">' +
+    esc(seriesName(d)) +
+    " / " +
+    short(d) +
+    "</div>" +
+    subtitle(d.title, "에피소드 학습 노트") +
+    '<div class="tools">' +
+    button(
+      "done",
+      id,
+      icon("check") +
+        (state.done.includes(id) ? "학습 완료 취소" : "학습 완료 표시"),
+    ) +
+    '</div><div class="bar">' +
+    tabs
+      .map(
+        ([k, t]) =>
+          '<a class="chip" aria-current="' +
+          (k === tab) +
+          '" href="' +
+          url("episode", id, k) +
+          '">' +
+          esc(t) +
+          "</a>",
+      )
+      .join("") +
+    "</div>" +
+    panel
+  );
+}
+function reviewPage() {
+  const items = senses.filter(
+    (i) => reviewFilter === "all" || state[reviewFilter].includes(i.key),
+  );
+  cardNo = ((cardNo % items.length) + items.length) % items.length || 0;
+  const i = items[cardNo];
+  return (
+    subtitle("Review", "플래시카드를 넘기며 표현과 뜻을 떠올려 보세요.") +
+    '<div class="bar">' +
+    [
+      ["all", "전체"],
+      ["saved", "즐겨찾기"],
+      ["review", "복습 대상"],
+    ]
+      .map(
+        ([k, t]) =>
+          '<button class="chip" aria-current="' +
+          (k === reviewFilter) +
+          '" data-op="filter" data-v="' +
+          k +
+          '">' +
+          t +
+          "</button>",
+      )
+      .join("") +
+    "</div>" +
+    (i
+      ? '<section class="box flash"><div class="eyebrow">Flashcards · ' +
+        (cardNo + 1) +
+        " / " +
+        items.length +
+        '</div><h2 class="spaced">' +
+        esc(flipped ? i.meaning_ko : i.lemma) +
+        "</h2>" +
+        button("flip", "", flipped ? "표현 보기" : "뜻 보기") +
+        '<div class="tools">' +
+        button("prev", "", "이전") +
+        button("forward", "", "다음") +
+        "</div>" +
+        link(url("item", i.key), "학습 노트 열기") +
+        "</section>"
+      : empty("해당하는 카드가 없습니다. 학습 항목에서 추가할 수 있습니다."))
+  );
+}
+function render() {
+  if (!library) return;
+  const [r, a = "", b = ""] = route();
+  let content,
+    active = r,
+    title;
+  if (r === "home") content = home();
+  else if (r === "series") content = seriesPage();
+  else if (r === "episodes") content = episodeList(a, b);
+  else if (r === "episode") {
+    content = episodePage(a, b || "overview");
+    active = "episodes";
+    title = library.episodes[a]?.title;
+  } else if (r === "item") {
+    content = itemPage(a);
+    const i = senses.find((i) => i.key === a);
+    active = catOf(i || {})?.[0] || "episodes";
+    title = i?.lemma;
+  } else if (r === "review") content = reviewPage();
+  else {
+    const m = menus.find((m) => m[0] === r && m[3]);
+    content = m ? category(m, a) : empty("페이지를 찾을 수 없습니다.");
+  }
+  nav(active);
+  title = title || menus.find((m) => m[0] === active)?.[1] || "Archive";
+  $("#crumb").innerHTML = "Archive &nbsp; / &nbsp; <b>" + esc(title) + "</b>";
+  document.title = title + " · Margin Notes";
+  $("#main").innerHTML = content;
+}
+function search() {
+  const q = $("#query").value.toLocaleLowerCase().trim();
+  if (!q) {
+    $("#results").innerHTML = empty(
+      "찾고 싶은 영어 표현이나 한국어 뜻을 입력하세요.",
+    );
+    return;
+  }
+  const results = [];
+  for (const [id, d] of episodes) {
+    const sections = [
+      [
+        "overview",
+        [
+          d.title,
+          seriesName(d),
+          short(d),
+          "S" +
+            String(d.season).padStart(2, "0") +
+            "E" +
+            String(d.episode).padStart(2, "0"),
+          overviewText(d),
+          ...d.limitations,
+        ],
+      ],
+      ["quiz", d.quiz],
+      ["sources", d.sources],
+    ];
+    for (const [tab, data] of sections)
+      if (JSON.stringify(data).toLowerCase().includes(q))
+        results.push([
+          url("episode", id, tab),
+          d.title,
+          short(d) + " · " + tab,
+        ]);
+    for (const i of d.items)
+      if (
+        JSON.stringify(i).toLowerCase().includes(q) &&
+        !results.some((x) => x[0] === url("item", i.key))
+      )
+        results.push([url("item", i.key), i.lemma, i.meaning_ko]);
+  }
+  $("#results").innerHTML =
+    results
+      .map(([u, t, s]) =>
+        link(u, esc(t) + "<small>" + esc(s) + "</small>", "hit"),
+      )
+      .join("") || empty("검색 결과가 없습니다.");
+}
+function audio(text) {
+  if (!window.speechSynthesis) {
+    notify("이 브라우저에서는 합성 음성을 지원하지 않습니다.");
+    return;
+  }
+  const synth = window.speechSynthesis;
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = "en-US";
+  const voice = synth
+    .getVoices()
+    .find((v) => v.lang.replace("_", "-").toLowerCase() === "en-us");
+  if (voice) utt.voice = voice;
+  utt.rate = 0.88;
+  utt.onerror = (e) => {
+    if (!["interrupted", "canceled"].includes(e.error))
+      notify("합성 음성을 재생할 수 없습니다. 기기의 영어 음성을 확인하세요.");
+  };
+  synth.cancel();
+  synth.speak(utt);
+}
+function openSearch() {
+  $("#search").showModal();
+  $("#query").focus();
+  search();
+}
+$("#logo").innerHTML = icon("book");
+$("#menu").innerHTML = icon("menu");
+$("#search-open").innerHTML =
+  icon("search") + "<span>Search archive</span><kbd>/</kbd>";
+applyTheme();
+$("#theme").onclick = () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  applyTheme();
+  save();
+};
+$("#menu").onclick = () =>
+  $("#menu").setAttribute(
+    "aria-expanded",
+    $("#shell").classList.toggle("open"),
+  );
+$("#search-open").onclick = openSearch;
+$("#query").oninput = search;
+document.addEventListener("keydown", (e) => {
+  if (
+    e.key === "/" &&
+    !e.ctrlKey &&
+    !e.metaKey &&
+    !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName) &&
+    !$("#search").open
+  ) {
+    e.preventDefault();
+    openSearch();
+  }
+});
+document.addEventListener("change", (e) => {
+  if (e.target.id === "series-filter" || e.target.id === "season-filter")
+    location.hash = url(
+      "episodes",
+      $("#series-filter").value,
+      e.target.id === "series-filter" ? "" : $("#season-filter").value,
+    );
+});
+document.addEventListener("click", (e) => {
+  if (e.target.closest(".hit")) $("#search").close();
+  const el = e.target.closest("[data-op]");
+  if (!el) return;
+  const op = el.dataset.op,
+    v = el.dataset.v;
+  if (op === "audio") {
+    audio(v);
+    return;
+  }
+  if (["saved", "review", "done"].includes(op)) {
+    state[op] = state[op].includes(v)
+      ? state[op].filter((x) => x !== v)
+      : [...state[op], v];
+    save();
+  }
+  if (op === "filter") {
+    reviewFilter = v;
+    flipped = false;
+    cardNo = 0;
+  }
+  if (op === "flip") flipped = !flipped;
+  if (op === "prev" || op === "forward") {
+    cardNo += op === "prev" ? -1 : 1;
+    flipped = false;
+  }
+  if (op === "answer") {
+    const [j, k] = v.split(",");
+    formAnswers[route()[1] + ":" + j] = Number(k);
+  }
+  render();
+});
+window.addEventListener("hashchange", () => {
+  $("#shell").classList.remove("open");
+  $("#menu").setAttribute("aria-expanded", "false");
+  render();
+  window.scrollTo(0, 0);
+});
+fetch("./library.json")
+  .then((r) => {
+    if (!r.ok) throw Error();
+    return r.json();
+  })
+  .then((d) => {
+    library = d;
+    episodes = Object.entries(d.episodes);
+    senses = Object.keys(d.index)
+      .map((k) =>
+        d.episodes[d.index[k][0].episode].items.find((i) => i.key === k),
+      )
+      .sort((a, b) => a.priority - b.priority);
+    render();
+  })
+  .catch(() => {
+    $("#main").textContent =
+      "학습 데이터를 열 수 없습니다. 사이트를 다시 빌드한 뒤 HTTP 서버에서 열어 주세요.";
+  });

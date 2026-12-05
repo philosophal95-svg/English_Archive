@@ -1,0 +1,1146 @@
+{
+  "schema_version": 1,
+  "series": "2-broke-girls",
+  "season": 1,
+  "episode": 1,
+  "title": "Pilot",
+  "overview": {
+    "status": "verified",
+    "sources": [
+      "tvdb-pilot",
+      "wiki-pilot",
+      "imdb-id"
+    ],
+    "en": "At a Brooklyn diner, Max knows the job well and Caroline is starting over after losing her family’s wealth. Their working relationship spills into home life when Max offers Caroline a place to stay. Baking gives them a reason to think about a business together.",
+    "ko": "브루클린의 식당에서 베테랑 직원 맥스는 한때 부유했지만 이제 생계를 꾸려야 하는 신입 캐럴라인을 만난다. 맥스가 함께 살 곳을 내주면서 둘의 관계는 일터 밖으로 이어진다. 컵케이크는 함께 사업을 구상하는 계기가 된다.",
+    "characters": "Max Black · 식당 일에 익숙한 직원. Caroline Channing · 부유한 생활을 뒤로하고 일을 시작한 동료.",
+    "situation": "경제적 배경도 식당 경험도 다른 두 사람이 동료, 룸메이트, 잠재적 사업 파트너가 되는 출발점입니다."
+  },
+  "limitations": [
+    "회차 정보와 줄거리는 출처에 표시한 메타데이터 사본을 대조했습니다. TVmaze 원본, 배급사 페이지, Cambridge 및 Merriam-Webster 원본은 현재 환경에서 접근할 수 없었습니다.",
+    "대본·자막·배우 음성은 Unverified입니다. 줄거리 속 사건과 실제로 발화한 표현을 구분합니다. 제목·줄거리 출처·사전 인용 이외의 예문은 집필한 연습문장이며, 재생 버튼은 미국식 합성 음성입니다."
+  ],
+  "sources": [
+    {
+      "id": "wordnet",
+      "title": "Princeton WordNet 3.0 · lexical database",
+      "url": "https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/wordnet.zip",
+      "locator": "data.noun, data.verb, data.adj · 각 표제어의 synset 번호 참조",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "cmu",
+      "title": "Carnegie Mellon Pronouncing Dictionary",
+      "url": "https://github.com/cmusphinx/cmudict/blob/master/cmudict.dict",
+      "locator": "미국식 표제어 발음. ARPAbet을 넓은 IPA로 전사.",
+      "status": "checked",
+      "kind": "pronunciation"
+    },
+    {
+      "id": "tvmaze",
+      "title": "TVmaze · episode catalogue",
+      "url": "https://api.tvmaze.com/singlesearch/shows?q=2%20Broke%20Girls",
+      "locator": "클라우드 네트워크에서 접근 거부. 줄거리·대사 근거로 사용하지 않음.",
+      "status": "unavailable",
+      "kind": "episode"
+    },
+    {
+      "id": "tvdb-pilot",
+      "title": "TheTVDB 에피소드 메타데이터 · 보존 사본",
+      "url": "https://github.com/pipiobjo/mbb-showcase/blob/a6c8968f7c8d398940a857c6274410e5ac44e52c/src/test/resources/248741.xml",
+      "locator": "Series 248741 · episode 4099506 · Season 1 Episode 1 · Overview",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "wiki-pilot",
+      "title": "Wikipedia contributors · List of 2 Broke Girls episodes (보존 사본)",
+      "url": "https://github.com/maximz/Photon/blob/71d2fbc7e85adddefc969375ca95983a61aa0ad4/wikipedia/1396144344/List_of_2_Broke_Girls_episodes.html",
+      "locator": "Season 1 (2011–12) · Pilot · episode summary",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "imdb-id",
+      "title": "IMDb 에피소드 식별 정보 · 데이터 사본",
+      "url": "https://github.com/gusberinger/imdb-viewer/blob/78d6e07c5fd95211b34191e6c9456c30301663f9/public/series/307/tt1845307.json",
+      "locator": "tt1845307 → tt1980319, Season 1 Episode 1, Pilot",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "bake-history",
+      "title": "Open Dictionary · bake (Wiktionary 계열 자료)",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/b/a/k/e/_.json",
+      "locator": "bake · etymologies[0].description · 역사적 형태",
+      "status": "checked",
+      "kind": "dictionary"
+    }
+  ],
+  "items": [
+    {
+      "kind": "vocabulary",
+      "lemma": "broke",
+      "pos": "adjective",
+      "sense": "wn30-02023287-a",
+      "priority": 1,
+      "meaning_en": "Having little or no money available.",
+      "meaning_ko": "지금 쓸 돈이 거의 없는",
+      "ipa": "/broʊk/",
+      "register": "Informal",
+      "context": "작품 제목의 broke는 두 사람의 경제적 처지를 압축합니다.",
+      "attestation": "title",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Usage & contrast",
+          "body": "poor는 비교적 지속적인 경제 사정을, broke는 당장 돈이 없는 상태도 가리킵니다. break의 과거형과 소리는 같습니다."
+        },
+        {
+          "title": "Dictionary sense",
+          "body": "WordNet 3.0 · wn30-02023287-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I’m broke until payday.",
+          "ko": "월급날까지 쓸 돈이 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "broke",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tip",
+      "pos": "verb",
+      "sense": "wn30-02202133-v",
+      "priority": 2,
+      "meaning_en": "To give someone extra money for a service.",
+      "meaning_ko": "서비스를 제공한 사람에게 팁을 주다",
+      "ipa": "/tɪp/",
+      "register": "Neutral",
+      "context": "식당에서 계산하는 상황을 위한 주제 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Usage & contrast",
+          "body": "tip your server처럼 사람을 목적어로 씁니다. pay the bill은 청구된 금액을 내는 행위입니다."
+        },
+        {
+          "title": "Dictionary sense",
+          "body": "WordNet 3.0 · wn30-02202133-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "dictionary",
+          "en": "Remember to tip the waiter",
+          "ko": "웨이터에게 팁 주는 것을 잊지 마세요.",
+          "source": "wordnet",
+          "locator": "data.verb · 02202133"
+        },
+        {
+          "kind": "original",
+          "en": "Can I tip by card?",
+          "ko": "카드로 팁을 줄 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tip",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "shift",
+      "pos": "noun",
+      "sense": "wn30-15291801-n",
+      "priority": 3,
+      "meaning_en": "A scheduled period of work.",
+      "meaning_ko": "한 차례의 근무 시간",
+      "ipa": "/ʃɪft/",
+      "register": "Neutral",
+      "context": "교대 근무 일정을 맞추는 상황에 활용합니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Usage & contrast",
+          "body": "job은 일자리, shift는 근무표에서 맡은 시간대입니다. take a shift는 한 차례 근무를 맡는다는 뜻입니다."
+        },
+        {
+          "title": "Dictionary sense",
+          "body": "WordNet 3.0 · wn30-15291801-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My shift ends at six.",
+          "ko": "내 근무는 여섯 시에 끝나.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "shift",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cupcake",
+      "pos": "noun",
+      "sense": "wn30-07631023-n",
+      "priority": 4,
+      "meaning_en": "A small cake baked in an individual cup.",
+      "meaning_ko": "한 사람 몫의 작은 컵케이크",
+      "ipa": "/ˈkʌpˌkeɪk/",
+      "register": "Neutral",
+      "context": "베이킹과 판매에 관한 주제 어휘입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Usage & contrast",
+          "body": "cake는 큰 케이크도 가리킵니다. cupcake는 낱개로 구운 작은 케이크입니다."
+        },
+        {
+          "title": "Dictionary sense",
+          "body": "WordNet 3.0 · wn30-07631023-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We saved a cupcake for you.",
+          "ko": "네 몫으로 컵케이크 하나를 남겨 뒀어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cupcake",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "chip in",
+      "pos": "verb",
+      "sense": "wn30-02308741-v",
+      "priority": 1,
+      "meaning_en": "To contribute with others.",
+      "meaning_ko": "돈이나 노력을 함께 보태다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "여러 사람이 비용을 나누는 연습 상황입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Similar expressions",
+          "body": "split the bill은 계산을 나누는 방식이고 chip in은 공동 목적에 기여하는 행위입니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We can each chip in five dollars.",
+          "ko": "우리 각자 5달러씩 보태면 돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "chip in",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet"
+      ]
+    },
+    {
+      "kind": "collocation",
+      "lemma": "cover a shift",
+      "pos": "verb phrase",
+      "sense": "work-in-place-of-someone",
+      "priority": 2,
+      "meaning_en": "To work a scheduled period for somebody.",
+      "meaning_ko": "다른 사람의 근무를 대신 맡다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "동료에게 교대를 부탁할 때 씁니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Pattern",
+          "body": "cover + 소유격 + shift. switch shifts는 보통 서로의 근무를 바꾸는 일입니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can you cover my shift tomorrow?",
+          "ko": "내일 내 근무를 대신해 줄 수 있어?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Can you cover my shift tomorrow?",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "culture",
+      "lemma": "Tipping",
+      "pos": "custom",
+      "sense": "payment-for-service",
+      "priority": 1,
+      "meaning_en": "A service tip is an additional payment.",
+      "meaning_ko": "서비스에 대한 추가 지급",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "tip과 bill의 차이를 생각해 보세요.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "한국어 화용 맥락",
+          "body": "영수증의 tip은 조언이라는 뜻이 아닙니다. 서비스에 대한 돈이라는 명사 의미입니다."
+        },
+        {
+          "title": "Reference",
+          "body": "WordNet data.noun · 13298701. 특정 비율이나 법규는 여기서 단정하지 않습니다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "wordnet"
+      ]
+    },
+    {
+      "kind": "scene",
+      "lemma": "Asking a coworker for help",
+      "pos": "practice scene",
+      "sense": "request-at-work",
+      "priority": 1,
+      "meaning_en": "One coworker asks another to take a shift.",
+      "meaning_ko": "동료에게 교대 근무를 부탁하는 연습 상황",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "자체 구성 장면. 한 동료가 부탁하고 상대방은 거절할 수 있습니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Surface & intent",
+          "body": "Can you …?는 능력을 물을 수도 있지만, 근무표를 들고 말하면 대개 도움을 요청합니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could you take my Friday shift?",
+          "ko": "금요일 내 근무를 맡아 줄래?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": []
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "A soft refusal",
+      "pos": "speech act",
+      "sense": "indirect-refusal",
+      "priority": 1,
+      "meaning_en": "A reason can function as a refusal.",
+      "meaning_ko": "이유를 들어 완곡하게 거절하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "동료가 저녁 약속을 제안한 가상 상황입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Literal → implied",
+          "body": "I have an early shift는 근무 일정 진술이지만 초대 직후라면 거절로 해석될 수 있습니다."
+        },
+        {
+          "title": "When to use",
+          "body": "친한 사이에서는 짧은 이유로 충분할 수 있습니다. 확답이 필요한 근무 조율에서는 I can’t tonight을 덧붙이세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I have an early shift tomorrow.",
+          "ko": "내일 아침 일찍 출근해야 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": []
+    },
+    {
+      "kind": "humor",
+      "lemma": "Hot stuff",
+      "pos": "wordplay",
+      "sense": "temperature-or-attraction",
+      "priority": 1,
+      "meaning_en": "Hot can refer to temperature or attraction.",
+      "meaning_ko": "온도와 매력을 겹쳐 읽는 중의적 농담",
+      "ipa": "",
+      "register": "Informal",
+      "context": "자체 작성한 주방 상황. 오븐 옆에서 아래 말을 하면 대상이 쟁반인지 사람인지 순간적으로 모호합니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Surface reading",
+          "body": "방금 나온 음식이 뜨거우니 조심하라는 말입니다."
+        },
+        {
+          "title": "Innuendo",
+          "body": "hot stuff는 매력적인 사람을 가리킬 수도 있습니다. 시선과 억양에 따라 추파로 들릴 수 있습니다."
+        },
+        {
+          "title": "Audience & appropriateness",
+          "body": "상대의 외모를 평가하는 말은 직장에서 부담을 줄 수 있습니다. 경고라면 Hot tray!가 명확합니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Watch out, hot stuff coming through!",
+          "ko": "조심해요, 뜨거운 게 지나가요!",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": []
+    },
+    {
+      "kind": "root",
+      "lemma": "cake",
+      "pos": "base",
+      "sense": "cake-as-base",
+      "priority": 1,
+      "meaning_en": "A free base in compounds.",
+      "meaning_ko": "합성어를 이루는 독립 어기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "cupcake를 구성하는 두 어기 중 하나입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Modern morphology",
+          "body": "cup + cake. 오른쪽 cake가 전체 단어의 종류를 결정합니다. pancake에도 같은 어기가 있습니다."
+        },
+        {
+          "title": "Historical etymology",
+          "body": "이 분석은 현대의 구성 성분을 설명합니다. 최초 사용 시기나 역사적 유래는 확인하지 않았습니다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "wordnet"
+      ]
+    },
+    {
+      "kind": "suffix",
+      "lemma": "-er",
+      "pos": "suffix",
+      "sense": "person-who-does",
+      "priority": 2,
+      "meaning_en": "Forms nouns for people who do an activity.",
+      "meaning_ko": "행위자를 나타내는 접미사",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "bake + -er → baker. bake의 끝 e를 겹쳐 쓰지 않습니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Related forms",
+          "body": "teach → teacher, work → worker. taller의 비교급 -er와는 기능이 다릅니다."
+        },
+        {
+          "title": "Historical etymology",
+          "body": "역사적 어원 자료에는 현대 bake 이전의 중세 영어 baken과 고대 영어 bacan이 기록되어 있습니다. 이들은 어기의 옛 형태입니다. 현대 영어 baker의 구조는 bake와 행위자 접미사 -er로 분석합니다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "bake-history"
+      ]
+    },
+    {
+      "kind": "prefix",
+      "lemma": "re-",
+      "pos": "prefix",
+      "sense": "again",
+      "priority": 3,
+      "meaning_en": "Marks repetition in many verbs.",
+      "meaning_ko": "동작의 반복을 나타내는 접두사",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "식당에서 물을 다시 채우는 연습 상황과 연결합니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Word formation",
+          "body": "re- + fill → refill. 다시 채우다. reheat, rewrite에서도 반복의 뜻이 살아 있습니다."
+        }
+      ],
+      "examples": [],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Can you",
+      "pos": "sound pattern",
+      "sense": "weak-can",
+      "priority": 1,
+      "meaning_en": "Unstressed can often has a reduced vowel.",
+      "meaning_ko": "약형과 슈와",
+      "ipa": "/kən jə/ ~ /kæn ju/",
+      "register": "Neutral",
+      "context": "교대 부탁 문장을 일반 미국식 발음으로 연습합니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "Can you cover my shift? → can yə COVER my SHIFT? can과 you가 약해질 수 있습니다."
+        },
+        {
+          "title": "Why it sounds different",
+          "body": "비강 자음 앞의 짧은 슈와는 철자 a로 예상하는 /æ/보다 덜 또렷하게 들립니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "SHIFT → my SHIFT → COVER my SHIFT 순으로 뒤에서 붙이고 CAN을 강조할 때의 차이를 들어 보세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can you bring the bill?",
+          "ko": "계산서를 가져다주실래요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Can you cover my shift?",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Did you",
+      "pos": "sound pattern",
+      "sense": "coalescent-assimilation",
+      "priority": 2,
+      "meaning_en": "Adjacent sounds can merge in connected speech.",
+      "meaning_ko": "연음에서 /d/와 /j/가 합쳐질 수 있음",
+      "ipa": "/dɪd ju/ → [dɪdʒə]",
+      "register": "Neutral",
+      "context": "배우의 실제 발음은 미확인입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "Did you tip? → Didja tip? didja는 소리를 보여 주는 비공식 표기입니다."
+        },
+        {
+          "title": "Why it sounds different",
+          "body": "/d/와 /j/의 조음이 겹쳐 [dʒ]가 되고 you의 모음이 약해질 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "두 단어를 분명하게 말한 뒤 경계의 혀 움직임을 붙여 보세요. 마지막 TIP에 강세를 둡니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Did you call?",
+          "ko": "전화했어?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Did you tip?",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Could you + verb",
+      "pos": "construction",
+      "sense": "modal-request",
+      "priority": 1,
+      "meaning_en": "Could introduces a request with a bare verb.",
+      "meaning_ko": "Could you 다음에는 동사 원형을 쓴다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "공손하게 동료에게 부탁합니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Structure",
+          "body": "Could + subject + base verb. 여기의 could는 과거 사건을 나타내지 않습니다."
+        },
+        {
+          "title": "Conversational ellipsis",
+          "body": "Need a hand?에서는 Do you가 생략됩니다. 정중한 요청 이메일에는 완전한 문장이 자연스럽습니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could you cover for me?",
+          "ko": "나 대신 맡아 줄래?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": []
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Negotiate a shift",
+      "pos": "role-play",
+      "sense": "ask-and-respond",
+      "priority": 1,
+      "meaning_en": "Ask for help, give a reason, then agree on a time.",
+      "meaning_ko": "도움을 요청하고 시간을 정해 보세요.",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "상대는 같은 식당에서 일하는 동료입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Prompt",
+          "body": "What would you say if you could cover only the first hour? Answer in two sentences."
+        },
+        {
+          "title": "Shadowing",
+          "body": "Could you COVER / my Friday SHIFT? 두 덩어리로 읽고 자신의 요일을 넣습니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I can cover the first hour. Would that help?",
+          "ko": "첫 한 시간은 대신할 수 있어. 도움이 될까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I can cover the first hour. Would that help?",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "scene",
+      "lemma": "From coworkers to roommates",
+      "pos": "scene",
+      "sense": "housing-and-trust",
+      "priority": 1,
+      "meaning_en": "An offer of housing changes a working relationship.",
+      "meaning_ko": "함께 살자는 제안이 동료 관계를 바꾸는 장면",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스가 캐럴라인에게 지낼 곳을 제안합니다. 이 제안이 신뢰의 표시라는 설명은 사건에 대한 학습용 해석입니다.",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot summary · roommate invitation",
+      "notes": [
+        {
+          "title": "Relationship",
+          "body": "일을 가르치는 사람과 배우는 사람의 관계가 생활 공간을 나누는 사이로 바뀝니다."
+        },
+        {
+          "title": "Intent",
+          "body": "아래 연습문장은 가능 여부를 말하는 형식으로 도움을 제안합니다. 주거를 제안할 때 기간까지 말하면 모호함을 줄일 수 있습니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "You can stay at my place tonight.",
+          "ko": "오늘 밤은 우리 집에서 지내도 돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "wiki-pilot"
+      ]
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Hit on someone",
+      "pos": "verb phrase",
+      "sense": "unwelcome-or-overt-flirtation",
+      "priority": 1,
+      "meaning_en": "To make a romantic or sexual advance.",
+      "meaning_ko": "상대에게 이성적·성적인 관심을 드러내며 접근하다",
+      "ipa": "",
+      "register": "Informal",
+      "context": "줄거리에는 맥스의 남자친구가 캐럴라인에게 접근하는 사건이 나옵니다. 이는 줄거리 작성자가 사용한 표현입니다.",
+      "attestation": "synopsis",
+      "evidence": "Season 1 · Pilot summary · boyfriend approaches Caroline",
+      "notes": [
+        {
+          "title": "Intent & contrast",
+          "body": "hit의 물리적 의미와 다릅니다. flirt with는 서로의 장난스러운 관심도 나타내지만 hit on은 먼저 접근한 사람을 부각합니다."
+        },
+        {
+          "title": "Appropriateness",
+          "body": "불편할 수 있는 접근을 설명할 때 쓸 수 있습니다. 상대가 반겼다는 뜻까지 담지는 않습니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Was he hitting on her, or just making conversation?",
+          "ko": "그가 그 사람에게 작업을 건 거야, 아니면 그냥 이야기를 나눈 거야?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "",
+      "audio_basis": "none",
+      "sources": [
+        "wiki-pilot"
+      ]
+    },
+    {
+      "kind": "idiom",
+      "lemma": "make ends meet",
+      "pos": "verb phrase",
+      "sense": "cover-basic-expenses",
+      "priority": 1,
+      "meaning_en": "To have enough money for basic expenses.",
+      "meaning_ko": "수입으로 생활비를 간신히 충당하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "경제적 형편이 달라진 사람을 설명하는 주제 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Usage",
+          "body": "save up은 목표 금액을 모으는 데, make ends meet는 당장 필요한 지출을 감당하는 데 초점을 둡니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Two shifts a week help me make ends meet.",
+          "ko": "일주일에 두 번 일하는 게 생활비를 감당하는 데 도움이 돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "make ends meet",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Going to",
+      "pos": "sound pattern",
+      "sense": "future-reduction",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/ˈɡoʊɪŋ tə/ → [ˈɡʌnə]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "I’m going to bake. → I’m gonna bake."
+        },
+        {
+          "title": "Perception",
+          "body": "미래 계획을 나타낼 때 강세 없는 음절이 합쳐질 수 있습니다. 이동 목적지 앞의 going to에는 그대로 적용하지 않습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "BAKE에 박자를 두고 앞부분을 한 덩어리로 붙이세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We’re going to eat.",
+          "ko": "우리는 먹을 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I’m going to bake",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Want to",
+      "pos": "sound pattern",
+      "sense": "want-to-reduction",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/wɑnt tə/ → [ˈwɑnə]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "I want to help. → I wanna help."
+        },
+        {
+          "title": "Perception",
+          "body": "연달아 오는 치경 자음과 약한 모음이 줄어 to의 경계가 잘 들리지 않을 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "HELP를 길게 두고 want to의 시간을 줄여 보세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Do you want to try?",
+          "ko": "한번 해 볼래?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I want to help",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Got to",
+      "pos": "sound pattern",
+      "sense": "obligation-reduction",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/ɡɑt tə/ → [ˈɡɑɾə]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "I’ve got to go. → I’ve gotta go."
+        },
+        {
+          "title": "Perception",
+          "body": "빠른 미국식 발화에서는 모음 사이의 폐쇄가 아주 짧은 탄음처럼 들릴 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "GO에 강세를 두고 가운데 자음을 가볍게 한 번만 접촉하세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We’ve got to leave.",
+          "ko": "우리 이제 떠나야 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I’ve got to go",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Let me",
+      "pos": "sound pattern",
+      "sense": "cluster-simplification",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/lɛt mi/ → [ˈlɛmi]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "Let me check. → Lemme check."
+        },
+        {
+          "title": "Perception",
+          "body": "자음군의 /t/가 약해지거나 탈락하면 me가 앞 음절에 붙어 들릴 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "CHECK를 먼저 말한 뒤 let me를 짧게 붙이세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Let me see.",
+          "ko": "어디 보자.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Let me check",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Give me",
+      "pos": "sound pattern",
+      "sense": "give-me-reduction",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/ɡɪv mi/ → [ˈɡɪmi]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "Give me a minute. → Gimme a minute."
+        },
+        {
+          "title": "Perception",
+          "body": "/v/와 /m/ 사이의 경계가 약해지면서 /m/만 또렷이 들릴 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "MINute에 강세를 두고 앞부분을 한 박자 안에 넣으세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Give me a second.",
+          "ko": "잠깐만 시간을 줘.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Give me a minute",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Pick it up",
+      "pos": "sound pattern",
+      "sense": "linking-flap",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/pɪk ɪt ʌp/ → [pɪkɪɾʌp]",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "Pick it up. → pick-it-up."
+        },
+        {
+          "title": "Perception",
+          "body": "모음으로 시작하는 다음 단어에 앞 자음이 이어지고 /t/가 탄음으로 실현될 수 있습니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "끝의 UP을 강조하고 단어 사이에서 멈추지 마세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Put it away.",
+          "ko": "그걸 치워 줘.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Pick it up",
+      "audio_basis": "general-us",
+      "sources": []
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "I’ll take it",
+      "pos": "sound pattern",
+      "sense": "contraction-and-focus",
+      "priority": 3,
+      "meaning_en": "A possible general American connected-speech pattern.",
+      "meaning_ko": "일반 미국식 연결 발음 연습",
+      "ipa": "/aɪl ˈteɪk ɪt/",
+      "register": "Neutral",
+      "context": "식당 일과 동료 사이의 대화를 위한 자체 연습입니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "Standard → conversational",
+          "body": "I will take it. → I’ll TAKE it."
+        },
+        {
+          "title": "Perception",
+          "body": "I와 will이 한 음절로 줄어듭니다. 내리막 억양은 제안을 마무리하는 데 어울리고 I를 강조하면 다른 사람과 대조됩니다."
+        },
+        {
+          "title": "Shadowing",
+          "body": "If you need help / I’ll TAKE it처럼 의미 단위로 나눈 뒤 강세와 억양을 바꾸어 보세요."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I’ll cover Friday.",
+          "ko": "금요일은 내가 맡을게.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I will take it",
+      "audio_basis": "general-us",
+      "sources": []
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "vocabulary",
+      "prompt": "월급 전이라 지금 쓸 돈이 없다는 뜻에 가장 가까운 말은?",
+      "choices": [
+        "I’m broke.",
+        "I’m broken.",
+        "I’m on a break."
+      ],
+      "answer": 0,
+      "explanation": "broke는 돈이 없는 상태를 나타내는 비격식 형용사입니다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "Could you ___ my shift?",
+      "choices": [
+        "covering",
+        "cover",
+        "covered"
+      ],
+      "answer": 1,
+      "explanation": "조동사 could 다음의 본동사는 원형입니다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "초대에 “I have an early shift”라고 답했다면 가능한 의도는?",
+      "choices": [
+        "급여 인상 요청",
+        "근무 교환 확정",
+        "완곡한 거절"
+      ],
+      "answer": 2,
+      "explanation": "일찍 일해야 한다는 이유를 제시해 초대를 거절할 수 있습니다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "선물값을 함께 보태자고 할 때는?",
+      "choices": [
+        "Let’s chip in.",
+        "Let’s call in sick."
+      ],
+      "answer": 0,
+      "explanation": "chip in은 공동의 목적을 위해 돈이나 노력을 보태는 표현입니다.",
+      "audio": ""
+    },
+    {
+      "kind": "reorder",
+      "prompt": "you / could / cover / my shift를 요청문으로 배열하세요.",
+      "choices": [
+        "Could cover you my shift?",
+        "Could you cover my shift?"
+      ],
+      "answer": 1,
+      "explanation": "조동사, 주어, 동사 원형, 목적어 순서입니다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성을 듣고 화자가 무엇을 묻는지 고르세요.",
+      "choices": [
+        "계산서를 요청했는지",
+        "팁을 주었는지",
+        "교대 가능한지"
+      ],
+      "answer": 1,
+      "explanation": "Did you tip?에서 tip은 서비스에 팁을 주다는 뜻입니다.",
+      "audio": "Did you tip?"
+    }
+  ]
+}

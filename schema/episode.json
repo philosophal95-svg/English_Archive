@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "series": {
+      "type": "string"
+    },
+    "season": {
+      "type": "integer"
+    },
+    "episode": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "string"
+    },
+    "overview": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "ko": {
+          "type": "string"
+        },
+        "characters": {
+          "type": "string"
+        },
+        "situation": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "unverified"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "en",
+        "ko",
+        "characters",
+        "situation",
+        "status",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "checked",
+              "unavailable"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "episode",
+              "dictionary",
+              "pronunciation",
+              "culture",
+              "linguistics"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "locator",
+          "status",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "vocabulary",
+              "idiom",
+              "phrasal-verb",
+              "expression",
+              "collocation",
+              "prefix",
+              "suffix",
+              "root",
+              "morphology",
+              "pronunciation",
+              "culture",
+              "scene",
+              "pragmatics",
+              "humor",
+              "grammar",
+              "speaking"
+            ]
+          },
+          "lemma": {
+            "type": "string"
+          },
+          "pos": {
+            "type": "string"
+          },
+          "sense": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "integer"
+          },
+          "meaning_en": {
+            "type": "string"
+          },
+          "meaning_ko": {
+            "type": "string"
+          },
+          "ipa": {
+            "type": "string"
+          },
+          "register": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "attestation": {
+            "type": "string",
+            "enum": [
+              "episode",
+              "theme",
+              "title",
+              "synopsis"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "original",
+                    "dictionary",
+                    "episode"
+                  ]
+                },
+                "en": {
+                  "type": "string"
+                },
+                "ko": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "kind",
+                "en",
+                "ko",
+                "source",
+                "locator"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "audio_text": {
+            "type": "string"
+          },
+          "audio_basis": {
+            "type": "string",
+            "enum": [
+              "general-us",
+              "actor-verified",
+              "none"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "lemma",
+          "pos",
+          "sense",
+          "priority",
+          "meaning_en",
+          "meaning_ko",
+          "ipa",
+          "register",
+          "context",
+          "attestation",
+          "evidence",
+          "notes",
+          "examples",
+          "audio_text",
+          "audio_basis",
+          "sources"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "vocabulary",
+              "cloze",
+              "nuance",
+              "choice",
+              "reorder",
+              "listening"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "audio": {
+            "type": "string"
+          },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "answer": {
+            "type": "integer"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "prompt",
+          "audio",
+          "choices",
+          "answer",
+          "explanation"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "series",
+    "season",
+    "episode",
+    "title",
+    "overview",
+    "limitations",
+    "sources",
+    "items",
+    "quiz"
+  ],
+  "additionalProperties": false
+}

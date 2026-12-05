@@ -1,0 +1,190 @@
+import copy
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from archive import library, research
+from archive.__main__ import episode
+from types import SimpleNamespace
+
+# Synthetic unit-test inputs never enter the deployable data directory.
+ENTRY = dict(
+    kind="vocabulary",
+    lemma="test",
+    pos="noun",
+    sense="assessment",
+    priority=1,
+    meaning_en="An assessment.",
+    meaning_ko="시험",
+    ipa="/tɛst/",
+    register="Neutral",
+    context="Synthetic test fixture",
+    attestation="theme",
+    evidence="",
+    notes=[],
+    examples=[
+        dict(
+            kind="dictionary",
+            en="A short test.",
+            ko="짧은 시험.",
+            source="dict",
+            locator="test · noun",
+        )
+    ],
+    audio_text="test",
+    audio_basis="general-us",
+    sources=["dict"],
+)
+PILOT = dict(
+    schema_version=1,
+    series="2-broke-girls",
+    season=1,
+    episode=1,
+    title="Fixture",
+    overview=dict(
+        en="", ko="", characters="", situation="", status="unverified", sources=[]
+    ),
+    limitations=["Test fixture only"],
+    sources=[
+        dict(
+            id="dict",
+            title="Fixture",
+            url="https://example.org/test",
+            locator="test",
+            status="checked",
+            kind="dictionary",
+        )
+    ],
+    items=[ENTRY],
+    quiz=[
+        dict(
+            kind=k,
+            prompt="Fixture question",
+            audio="test" if k == "listening" else "",
+            choices=["a", "b"],
+            answer=0,
+            explanation="Fixture explanation",
+        )
+        for k in ["vocabulary", "cloze", "nuance", "choice", "reorder", "listening"]
+    ],
+)
+
+
+class ArchiveTests(unittest.TestCase):
+    def test_index_preserves_each_occurrence(self):
+        other = copy.deepcopy(PILOT)
+        other["episode"] = 2
+        with tempfile.TemporaryDirectory() as base:
+            data = Path(base)
+            (data / "series.json").write_text(json.dumps(library.series_list()))
+            library.atomic_json(data / "episodes/2-broke-girls-s01e01.json", PILOT)
+            with patch.object(library, "DATA", data):
+                lib = library.compile_library(other)
+        key = library.key(other["items"][0])
+        self.assertEqual(len(lib["index"][key]), 2)
+        self.assertEqual(len(set(x["episode"] for x in lib["index"][key])), 2)
+
+    def test_attestation_requires_evidence(self):
+        d = copy.deepcopy(PILOT)
+        d["items"][0]["attestation"] = "episode"
+        with self.assertRaisesRegex(ValueError, "locator"):
+            library.validate(d)
+
+    def test_actor_audio_requires_evidence(self):
+        d = copy.deepcopy(PILOT)
+        d["items"][0]["audio_basis"] = "actor-verified"
+        with self.assertRaises(ValueError):
+            library.validate(d)
+
+    def test_malformed_examples_and_quiz(self):
+        for mutate in (
+            lambda d: d["items"][0]["examples"][0].update(source="bad"),
+            lambda d: d["quiz"][0].update(answer=42),
+            lambda d: d["items"].append(d["items"][0]),
+            lambda d: d["sources"][0].update(url="javascript:alert(1)"),
+        ):
+            d = copy.deepcopy(PILOT)
+            mutate(d)
+            with self.assertRaises(ValueError):
+                library.validate(d)
+
+    def test_import_skip_force_and_rollback(self):
+        with tempfile.TemporaryDirectory() as base:
+            data = Path(base)
+            (data / "series.json").write_text(json.dumps(library.series_list()))
+            (data / "episodes").mkdir()
+            args = SimpleNamespace(
+                series=PILOT["series"], file=data / "input.json", force=False
+            )
+            library.atomic_json(args.file, PILOT)
+            with patch.object(library, "DATA", data), patch(
+                "archive.__main__.DATA", data
+            ):
+                episode(args, 1, 1, [])
+                dest = next((data / "episodes").glob("*"))
+                before = dest.read_bytes()
+                bad = copy.deepcopy(PILOT)
+                bad["sources"] = []
+                library.atomic_json(args.file, bad)
+                episode(args, 1, 1, [])
+                args.force = True
+                with self.assertRaises(ValueError):
+                    episode(args, 1, 1, [])
+                self.assertEqual(before, dest.read_bytes())
+                with self.assertRaises(ValueError):
+                    episode(args, 1, 25, [])
+
+    def test_budget_preflight_stops_network(self):
+        with patch.dict(
+            os.environ, {"GITHUB_ACTIONS": "true", "OPENAI_API_KEY": "test"}
+        ), patch.object(research, "fetch") as fetch:
+            with self.assertRaisesRegex(ValueError, "Budget"):
+                research.generate(PILOT["series"], 1, 1, 0.01, [])
+            fetch.assert_not_called()
+
+    def test_paid_flow_contract_with_fixtures(self):
+        d = copy.deepcopy(PILOT)
+        epurl = "https://www.tvmaze.com/episodes/1/example"
+        du = "https://dictionary.cambridge.org/dictionary/english/tip"
+        for s in d["sources"]:
+            s["url"] = epurl if s["id"] == "tvmaze" else du
+
+        def response(text, extra=()):
+            return {
+                "status": "completed",
+                "usage": {"input_tokens": 15, "output_tokens": 20},
+                "output": [
+                    *extra,
+                    {
+                        "type": "message",
+                        "content": [{"type": "output_text", "text": text}],
+                    },
+                ],
+            }
+
+        lookup = response(
+            du + " A short test.",
+            [
+                {
+                    "type": "web_search_call",
+                    "action": {"sources": [{"type": "url", "url": du}]},
+                }
+            ],
+        )
+        with patch(
+            "archive.evidence.page_text", return_value="a short test."
+        ), patch.dict(
+            os.environ, {"GITHUB_ACTIONS": "true", "OPENAI_API_KEY": "test"}
+        ), patch.object(
+            research, "metadata", return_value={"url": epurl, "name": "Fixture"}
+        ), patch.object(
+            research, "fetch", side_effect=[lookup, response(json.dumps(d))]
+        ) as fetch:
+            usage = []
+            doc = research.generate(d["series"], 1, 1, 1, usage)
+            self.assertEqual(library.validate(doc), library.validate(PILOT))
+            self.assertEqual(len(usage), 2)
+            self.assertTrue(fetch.call_args.args[1]["text"]["format"]["strict"])

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#faf9f5" />
+    <title>Margin Notes · English Learning Archive</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로</a>
+    <div id="shell">
+      <aside id="rail">
+        <a href="#home" class="brand"
+          ><span id="logo"></span
+          ><span>Margin Notes<small>English Learning Archive</small></span></a
+        >
+        <nav id="nav" aria-label="학습 탐색"></nav>
+      </aside>
+      <div class="workspace">
+        <header>
+          <button
+            id="menu"
+            class="icon mobile"
+            aria-label="메뉴 열기"
+            aria-expanded="false"
+          ></button>
+          <div id="crumb"></div>
+          <div class="actions">
+            <button id="search-open" class="search-top"></button
+            ><button
+              id="theme"
+              class="icon"
+              aria-label="색상 모드 전환"
+            ></button>
+          </div>
+        </header>
+        <main id="main" tabindex="-1">
+          <p>학습 자료를 불러오는 중입니다…</p>
+        </main>
+        <footer>
+          Margin Notes <span>Personal English Learning Archive</span>
+        </footer>
+      </div>
+    </div>
+    <dialog id="search">
+      <form method="dialog">
+        <label for="query">Search the archive</label
+        ><button class="icon" aria-label="검색 닫기">×</button>
+      </form>
+      <input
+        id="query"
+        type="search"
+        placeholder="단어, 표현, 에피소드 또는 한국어 뜻 검색"
+      />
+      <div id="results" aria-live="polite"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

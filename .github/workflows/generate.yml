@@ -1,0 +1,113 @@
+name: Generate episode
+on:
+  workflow_dispatch:
+    inputs:
+      season:
+        description: Season number
+        type: number
+        required: true
+        default: 1
+      episode:
+        description: Episode number
+        type: number
+        required: true
+        default: 2
+      series:
+        description: Series catalogue ID
+        type: string
+        default: 2-broke-girls
+      regenerate:
+        description: Replace the existing lesson after validation
+        type: boolean
+        default: false
+      mode:
+        description: Generation mode (batch requires ENABLE_BATCH)
+        type: choice
+        options: [on-demand, batch]
+      last_episode:
+        description: Batch end (0 = end of season)
+        type: number
+        default: 0
+      budget:
+        description: Maximum estimated USD per run
+        type: string
+        default: '1.00'
+  schedule:
+    - cron: '15 21 * * 0'
+permissions:
+  contents: read
+concurrency:
+  group: archive-generation
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: >-
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      ((github.event_name == 'schedule' && vars.ENABLE_NEXT == '1') ||
+      (github.event_name == 'workflow_dispatch' && (inputs.mode != 'batch' || vars.ENABLE_BATCH == '1')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.publish.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Generate and validate
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SERIES: ${{ inputs.series || '2-broke-girls' }}
+          SEASON: ${{ inputs.season }}
+          EPISODE: ${{ inputs.episode }}
+          LAST: ${{ inputs.last_episode }}
+          REGENERATE: ${{ inputs.regenerate }}
+          MODE: ${{ inputs.mode }}
+          BUDGET: ${{ inputs.budget || '1.00' }}
+          ENABLE_BATCH: ${{ vars.ENABLE_BATCH }}
+          ENABLE_NEXT: ${{ vars.ENABLE_NEXT }}
+        shell: bash
+        run: |
+          args=(--series "$SERIES" --budget "$BUDGET")
+          if [[ "$REGENERATE" == true && "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then args+=(--force); fi
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            python -m archive next "${args[@]}"
+          elif [[ "$MODE" == batch ]]; then
+            if [[ "$LAST" != 0 ]]; then args+=(--last "$LAST"); fi
+            python -m archive batch "${args[@]}" --season "$SEASON" --first "$EPISODE"
+          else
+            python -m archive generate "${args[@]}" --season "$SEASON" --episode "$EPISODE"
+          fi
+      - run: python -m archive build
+      - id: publish
+        run: |
+          git add -- data/episodes
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publish validated episode notes"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: generation-log
+          path: logs/
+          if-no-files-found: ignore
+          retention-days: 7
+  deploy:
+    needs: generate
+    uses: ./.github/workflows/pages.yml
+    with:
+      revision: ${{ needs.generate.outputs.commit }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

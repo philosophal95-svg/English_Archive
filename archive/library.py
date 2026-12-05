@@ -1,0 +1,210 @@
+"""One canonical JSON per episode. Compile the sense index from those documents."""
+
+import json
+import os
+import tempfile
+import unicodedata
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+SCHEMA = json.loads((ROOT / "schema/episode.json").read_text())
+VALIDATOR = Draft202012Validator(SCHEMA)
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def series_list():
+    return read(DATA / "series.json")
+
+
+def identity(series, season, episode):
+    catalog = next((s for s in series_list() if s["id"] == series), None)
+    if (
+        not catalog
+        or not 1 <= season <= len(catalog["seasons"])
+        or not 1 <= episode <= catalog["seasons"][season - 1]
+    ):
+        raise ValueError("Unknown series, season or episode")
+    return f"{series}-s{season:02d}e{episode:02d}"
+
+
+def key(item):
+    def norm(value):
+        return " ".join(unicodedata.normalize("NFKC", value).casefold().split())
+
+    return "|".join(norm(item[k]) for k in ("kind", "lemma", "pos", "sense"))
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def validate(doc):
+    VALIDATOR.validate(doc)
+    eid = identity(doc["series"], doc["season"], doc["episode"])
+    require(doc["title"].strip(), "Missing episode title")
+    sources = {s["id"]: s for s in doc["sources"]}
+    require(len(sources) == len(doc["sources"]), "Duplicate source ID")
+    for s in sources.values():
+        u = urlsplit(s["url"])
+        require(
+            s["id"]
+            and s["title"]
+            and u.scheme == "https"
+            and u.hostname
+            and not u.username
+            and not u.password,
+            "Invalid source",
+        )
+
+    def checked(ids, kind=None):
+        return any(
+            sources[k]["status"] == "checked"
+            and (not kind or sources[k]["kind"] == kind)
+            for k in ids
+        )
+
+    overview = doc["overview"]
+    require(set(overview["sources"]) <= sources.keys(), "Unknown overview source")
+    if overview["status"] == "verified":
+        require(
+            checked(overview["sources"], "episode")
+            and all(
+                overview[k].strip() for k in ("ko", "en", "situation", "characters")
+            ),
+            "Overview lacks episode evidence",
+        )
+    else:
+        require(any(doc["limitations"]), "Explain missing overview evidence")
+    seen = set()
+    quote_total = 0
+    for i in doc["items"]:
+        ids = i["sources"]
+        require(set(ids) <= sources.keys(), "Unknown item source")
+        require(
+            all(
+                i[k].strip()
+                for k in ("lemma", "sense", "meaning_en", "meaning_ko", "context")
+            ),
+            "Incomplete learning item",
+        )
+        require(
+            1 <= i["priority"] <= 100 and key(i) not in seen,
+            "Duplicate sense or invalid priority",
+        )
+        seen.add(key(i))
+        if i["kind"] == "vocabulary":
+            require(
+                i["ipa"]
+                and i["pos"]
+                and i["register"]
+                and i["examples"]
+                and checked(ids, "dictionary"),
+                "Vocabulary needs dictionary evidence, POS and IPA",
+            )
+        if (
+            i["attestation"] in ("episode", "synopsis")
+            or i["audio_basis"] == "actor-verified"
+        ):
+            require(
+                i["evidence"].strip() and checked(ids, "episode"),
+                "Missing episode locator",
+            )
+        if i["kind"] == "pronunciation":
+            require(
+                i["ipa"] and i["audio_text"] and i["audio_basis"] != "none",
+                "Missing pronunciation analysis",
+            )
+        require(
+            all(n["title"].strip() and n["body"].strip() for n in i["notes"]),
+            "Empty study note",
+        )
+        for e in i["examples"]:
+            require(e["en"].strip() and e["ko"].strip(), "Empty example")
+            if e["kind"] == "original":
+                require(
+                    not e["source"] and not e["locator"],
+                    "Original example cannot cite a quotation",
+                )
+            else:
+                require(
+                    e["source"] in ids
+                    and checked([e["source"]], e["kind"])
+                    and e["locator"].strip(),
+                    "Untraceable quotation",
+                )
+                require(len(e["en"].split()) <= 18, "Excerpt too long")
+                quote_total += len(e["en"].split())
+    require(quote_total <= 55, "Excerpt budget exceeded")
+    for q in doc["quiz"]:
+        require(
+            2 <= len(q["choices"]) == len(set(q["choices"]))
+            and 0 <= q["answer"] < len(q["choices"]),
+            "Invalid quiz answers",
+        )
+        require(
+            q["prompt"]
+            and q["explanation"]
+            and (q["kind"] != "listening" or q["audio"]),
+            "Incomplete quiz",
+        )
+    require(doc["items"] and doc["quiz"], "Empty lesson")
+    require(
+        {q["kind"] for q in doc["quiz"]}
+        == {"vocabulary", "cloze", "nuance", "choice", "reorder", "listening"},
+        "Lesson requires all six quiz types",
+    )
+    return eid
+
+
+def compile_library(candidate=None):
+    episodes, index = {}, {}
+    paths = sorted((DATA / "episodes").glob("*.json"))
+    for path in paths:
+        doc = read(path)
+        eid = validate(doc)
+        require(eid == path.stem, "Episode filename mismatch")
+        episodes[eid] = doc
+    if candidate:
+        episodes[validate(candidate)] = candidate
+    for eid, d in sorted(episodes.items()):
+        d["items"].sort(key=lambda i: i["priority"])
+        for i in d["items"]:
+            k = key(i)
+            i["key"] = k
+            index.setdefault(k, []).append(
+                {
+                    "episode": eid,
+                    "context": i["context"],
+                    "sources": i["sources"],
+                    "attestation": i["attestation"],
+                }
+            )
+    return {"series": series_list(), "episodes": episodes, "index": index}
+
+
+def atomic_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        mode="w", dir=path.parent, delete=False, encoding="utf-8"
+    ) as f:
+        temp = Path(f.name)
+        try:
+            json.dump(value, f, ensure_ascii=False, indent=2, allow_nan=False)
+            f.write("\n")
+            f.flush()
+            os.fsync(f.fileno())
+        except BaseException:
+            temp.unlink(missing_ok=True)
+            raise
+    try:
+        os.replace(temp, path)
+    finally:
+        temp.unlink(missing_ok=True)

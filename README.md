@@ -1,2 +1,95 @@
-# English_Archive
-Personal English Learning Archive
+# Margin Notes — Personal English Learning Archive
+
+미국 드라마에서 읽기·듣기·말하기·어휘·화용을 공부하는 개인용 한영 아카이브입니다. 첫 학습 페이지는 **2 Broke Girls, S01E01, Pilot**입니다. 사이트를 읽거나 Codex로 자료를 추가하는 데 OpenAI API 결제가 필요하지 않습니다.
+
+## 바로 사용하기
+
+1. Python 3.11 이상에서 저장소 루트로 이동합니다.
+2. 아래 명령으로 검증기와 사이트를 준비합니다.
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python -m archive build
+.venv/bin/python -m http.server 3000 --bind 127.0.0.1 --directory dist
+```
+
+개인 컴퓨터에서는 브라우저 주소창에 `http://localhost:3000`을 입력합니다. 관리형 클라우드에서 프록시를 통해 보려면 바인딩을 `0.0.0.0`으로 지정합니다. 사이트는 배포 경로를 기준으로 JSON과 이미지 파일을 읽습니다. 수정 후 빌드 명령을 다시 실행하세요. 아래의 `python` 명령은 가상환경을 활성화한 상태를 기준으로 합니다.
+
+**학습 방법.** 첫 화면의 ‘에피소드 학습하기’로 Pilot을 엽니다. 탭을 선택해 한·영 개요, 장면, 분야별 자료, 퀴즈, 출처를 볼 수 있습니다. ‘통합 항목 및 등장 기록’은 같은 의미의 다른 회차로 연결됩니다. TV Series와 Episodes에서 시즌을 고르거나 상단 검색 버튼 또는 / 키로 예문·한국어 해설·퀴즈까지 검색할 수 있습니다. 어휘는 우선순위가 높은 것부터 나옵니다.
+
+단어를 즐겨찾기에 넣거나 복습 대상으로 지정하면 Review에서 해당 플래시카드만 볼 수 있습니다. 카드를 뒤집기 전에 뜻을 떠올려 보세요. 학습 완료, 즐겨찾기, 복습 목록, 화면 테마는 브라우저의 localStorage에 저장됩니다. 다른 브라우저에는 각각 별도의 기록이 생기며 사이트 데이터를 지우면 기록도 삭제됩니다. 합성 음성은 기기의 영어 음성에 의존합니다. 버튼은 미국식 음성을 요청하며 실제 배우 음원을 재생하지 않습니다.
+
+## GitHub Pages 첫 배포
+
+- 저장소의 기본 브랜치는 `main`입니다. **Settings → Pages → Build and deployment → Source**에서 **GitHub Actions**를 선택하세요. 비공개 저장소의 Pages 사용 가능 여부는 계정 요금제와 조직 정책에 따릅니다. 공개 범위는 GitHub에서 확인하세요.
+- `main`에 변경이 올라가면 **Publish archive**가 테스트와 빌드를 거쳐 `dist/`만 배포합니다. Pages를 나중에 켰다면 **Actions → Publish archive → Run workflow**로 다시 실행하세요. 실제 주소는 성공한 실행의 **github-pages** 환경 또는 Settings → Pages에 표시됩니다.
+- 생성 워크플로는 기본 브랜치에 에피소드 JSON을 커밋할 수 있어야 합니다. 브랜치 보호 규칙과 조직 Actions 정책에서 이 쓰기를 허용해야 합니다. 토큰으로 생긴 커밋이 다른 push 워크플로를 시작하지 않는 경우를 위해 생성 완료 후 동일한 배포 워크플로를 직접 호출합니다.
+
+## 에피소드 번호로 자동 생성 (Mode A)
+
+1. **Settings → Secrets and variables → Actions → Secrets**에 `OPENAI_API_KEY`를 등록합니다. OpenAI API 결제가 설정된 프로젝트 키를 사용합니다. 키는 생성 단계에만 주입합니다. 로컬 파일이나 브라우저에 입력할 필요가 없습니다.
+2. **Actions → Generate episode → Run workflow**에서 기본 브랜치와 `on-demand`를 고르고 시즌과 에피소드를 입력합니다. 기본 작품은 `2-broke-girls`입니다.
+3. 기존 회차는 건너뜁니다. 명시적으로 다시 조사할 때만 `regenerate`를 선택합니다. 검증된 파일이 커밋되고 배포되면 같은 주소에 새 회차가 나타납니다.
+
+TVmaze에서 작품·회차·제목을 대조하고, OpenAI Responses의 웹 검색으로 허용된 출처에서 합법적으로 접근 가능한 요약·대사 근거·사전·문화 자료를 조사합니다. 두 번째 호출은 같은 연구 결과를 JSON Schema 기반 Structured Outputs로 변환합니다. 인용 출처는 실제 검색 응답의 URL과 맞아야 합니다. 자동 생성 사전 인용은 원문을 다시 읽어 일치 여부를 검사합니다. 사이트 접근 정책, 리디렉션, 응답 크기 제한으로 원문을 검증하지 못하면 인용을 승인하지 않습니다. 작품 대사 인용이나 배우 발음 판정은 수동 검토한 JSON 가져오기로 처리합니다. 검색 성공은 모든 의미 해설의 정확성을 보증하지 않으므로 페이지별 출처를 확인할 수 있게 했습니다.
+
+**비용과 실패.** 고정 모델은 `gpt-4.1-mini`이며 한 편당 유료 POST 최대 2회, 웹 도구 최대 2회, 각 호출의 출력 상한은 3,500 / 14,500토큰입니다. 유료 요청은 자동 재시도하지 않습니다. 무료 메타데이터 조회만 일시 오류 시 최초 시도 포함 최대 3회 시도합니다. 실행 예산 기본값은 US$1.00입니다. 호출 전에 모델 전체 입력 한도, 최대 출력, 검색 호출 및 검색 콘텐츠를 기준으로 보수적인 예약액을 계산합니다. 잔액이 부족하면 유료 호출 전에 정지합니다. 단가 가정은 입력/출력 100만 토큰당 US$0.40/1.60, 검색 1회 US$0.01 및 검색당 8,000 입력 토큰입니다. 공급자의 단가가 바뀌면 `archive/research.py`를 먼저 갱신하세요. 이 제한은 해당 가정에 따른 프로그램 상한이며 공급자 청구서와 차이가 날 수 있습니다.
+
+수신한 사용량은 `logs/usage.jsonl`, 오류는 `logs/errors.log`에 남깁니다. Actions의 `generation-log` 아티팩트는 7일간 보관합니다. 응답을 받기 전에 연결이 끊기면 실제 사용량은 공급자 측 기록에서 확인하세요. 비밀값이나 원시 모델 응답은 로그 대상에서 제외합니다. 검증 실패 시 기존 파일은 유지되며 GitHub 커밋과 배포를 진행하지 않습니다. 로컬 생성은 파일 잠금과 검증 후 원자적 교체를 사용합니다. Actions는 생성 작업을 직렬화하고, 원격에 다른 변경이 먼저 올라간 경우 강제 푸시하지 않습니다.
+
+## API 결제 없이 Codex로 추가하기
+
+Codex에 “2 Broke Girls 시즌 1 에피소드 2를 조사해 아카이브에 추가해 줘”처럼 요청할 수 있습니다. Codex는 `AGENTS.md`, `prompts/episode.md`, `schema/episode.json`을 읽고 접근 가능한 근거를 확인한 뒤 임시 파일에 JSON을 작성합니다. 아래 명령이 자동 생성과 같은 검증 및 색인 경로를 사용합니다.
+
+```bash
+python -m archive generate --season 1 --episode 2 --file /tmp/reviewed-episode.json
+python -m archive validate
+python -m archive build
+```
+
+회차를 교체하려면 `--force`를 추가합니다. 새 파일의 작품·시즌·회차와 인수가 일치해야 합니다. 검토한 JSON 변경을 `main`에 반영하면 Pages가 갱신됩니다. 시험용 데이터는 임시 디렉터리나 테스트 픽스처에만 두세요.
+
+## 추후 자동화 활성화
+
+| 방식 | 활성화 및 동작 |
+| --- | --- |
+| A · On-demand | 기본 활성화. 워크플로 화면에서 원하는 에피소드 한 편을 지정합니다. |
+| B · Scheduled | Actions **Variables**에서 `ENABLE_NEXT=1`을 설정합니다. 기본 브랜치의 예약 작업이 매주 월요일 오전 6시 15분(한국 시간, 일요일 21:15 UTC)에 첫 미생성 회차를 찾습니다. GitHub의 스케줄은 지연될 수 있습니다. 일정을 바꾸려면 generate.yml의 cron을 수정합니다. |
+| C · Batch | `ENABLE_BATCH=1`을 설정하고 Generate episode의 `batch`를 선택합니다. episode가 시작 회차이고 last_episode가 마지막입니다. 0이면 시즌 끝입니다. 실행 전체 예산을 공유하며 검증·예산 오류가 나면 해당 실행의 변경을 원격에 게시하지 않습니다. |
+
+## 데이터 구조와 확장
+
+| 경로 | 역할 |
+| --- | --- |
+| `data/series.json` | 작품 ID, 제목, 매체, 언어, 시즌별 회차 수. 영화 단편은 한 시즌·한 회차로 등록할 수 있으며 자동 검색 공급자는 매체에 맞게 추가해야 합니다. |
+| `data/episodes/*.json` | 회차별 정본. 입력 예시는 검증된 Pilot 파일을 참조하세요. |
+| `schema/episode.json` | JSON Schema Draft 2020-12. overview, sources, limitations, items, quiz 구조입니다. |
+| `archive/library.py` | 구조·인용·참조·예산(인용 길이)·퀴즈 검증과 통합 색인 구성 |
+| `archive/research.py`, `archive/evidence.py` | 회차 검색, 유료 요청, 비용 예약, 출처 및 인용 확인 |
+| `archive/__main__.py` | 회차 생성·가져오기·일정·범위 처리·정적 빌드 |
+| `site/` | 반응형 웹 UI와 자체 제작 다이너 삽화. API 키나 원시 검색 결과가 필요 없습니다. |
+| `dist/library.json` | 검증된 회차와 의미별 통합 색인. 빌드에서 재생성됩니다. |
+| `prompts/`, `AGENTS.md` | 수동·자동 공통 집필 및 근거 기준 |
+| `.github/workflows/`, `tests/` | 생성·배포 워크플로와 회귀 테스트 |
+
+항목의 `kind + lemma + pos + sense`를 정규화한 키로 묶습니다. 같은 철자의 명사·동사나 다른 의미는 따로 보관하며 기존 의미에는 회차·맥락·근거를 추가합니다. 본문은 회차 JSON을 근거로 보존합니다. 단어의 의미 ID는 가능한 한 사전 식별자를 재사용하고 자유 형식 ID는 기존 색인을 먼저 대조합니다. 지식 범주는 vocabulary, idiom, phrasal-verb, prefix, suffix, root, pronunciation, culture 등을 포함합니다. priority가 작을수록 먼저 표시됩니다.
+
+출처 ID는 회차 내부에서만 유효합니다. `attestation`은 실제 장면 근거(episode), 줄거리에서 확인한 서술(synopsis), 제목(title), 주제 연습(theme)을 구분합니다. 예문은 자체 작성(original), 사전(dictionary), 검토된 짧은 작품 인용(episode)을 구분합니다. episode 인용과 실제 배우 발음에는 구체적인 근거가 필요합니다. 출처 접근 실패는 unavailable, 미확인 개요는 unverified로 기록합니다.
+
+## Pilot의 근거와 제한
+
+TheTVDB 메타데이터 보존본과 회차 목록 보존본을 대조해 한·영 줄거리를 작성하고 IMDb 식별 정보도 확인했습니다. WordNet 3.0의 의미와 짧은 사전 예문, CMUdict의 미국식 발음, bake의 역사적 형태를 확인했습니다. Cambridge·Merriam-Webster·TVmaze 원본 사이트에 대한 클라우드 접근은 제한됐습니다. 전체 대본이나 배우 음성은 확인하지 못해 실제 대사·발음으로 귀속한 자료는 없습니다. 모든 페이지의 Sources에서 사용한 자료와 위치를 볼 수 있습니다. WordNet 및 CMUdict의 고지는 사이트의 wordnet-license.txt와 cmudict-license.txt에 포함합니다.
+
+## 브라우저 회귀 테스트
+
+사이트를 로컬에서 실행한 뒤 별도의 개발용 Python 환경에 Playwright를 설치하고 Chromium으로 점검할 수 있습니다. 첫 명령은 테스트용 의존성만 설치합니다.
+
+```bash
+python -m pip install playwright
+python -m playwright install chromium
+python tests/browser_smoke.py
+```
+
+기존 Chromium을 쓰려면 CHROMIUM_BIN에 실행 파일 경로를, 다른 서버를 검사하려면 ARCHIVE_TEST_URL에 기본 URL을 지정합니다. 이 테스트는 Pilot이 포함된 아카이브에서 데스크톱·모바일 탐색, 양방향 링크, 학습 완료, 퀴즈, 검색, 플래시카드, 테마와 저장 상태를 확인합니다.
