@@ -18,7 +18,7 @@
   },
   "limitations": [
     "회차 정보와 줄거리는 출처에 표시한 메타데이터 사본을 대조했습니다. TVmaze 원본, 배급사 페이지, Cambridge 및 Merriam-Webster 원본은 현재 환경에서 접근할 수 없었습니다.",
-    "실제 대본·자막과 배우 음성은 Unverified입니다. ‘줄거리 출처 확인’은 회차 소개에서 대조한 사건이나 어휘입니다. 다른 어휘에는 작품 소개와 연결한 독해·회화 연습도 포함됩니다. 그림·계산 예시·자체 예문은 수업용입니다."
+    "Pilot을 명시한 沪江英语 듣기 교재 ③·④의 영어 발췌문에서 어휘 표기와 문맥을 대조했습니다. 전체 방송 자막 및 배우 음성은 Unverified입니다. 항목마다 확인한 발췌문·줄거리·작품 소개 또는 주제 연습을 표시하며 재생 버튼은 합성 음성입니다."
   ],
   "sources": [
     {
@@ -116,6 +116,22 @@
       "locator": "420 B.R. 108 · Madoff 회사의 외견상 수익과 폰지 사기에 대한 사실관계",
       "kind": "culture",
       "status": "checked"
+    },
+    {
+      "id": "hj-uniform",
+      "kind": "episode",
+      "status": "checked",
+      "title": "沪江英语 · 2 Broke Girls S01E01 (3) · 듣기 교재 보존본",
+      "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2013/06/12/22-14.json",
+      "locator": "기사 p484674 · 제목의 S01E01(3) → 原文(영문 발췌) 단락. 방송사 공식 자막 및 배우 음성과의 대조는 미확인."
+    },
+    {
+      "id": "hj-diner",
+      "kind": "episode",
+      "status": "checked",
+      "title": "沪江英语 · 2 Broke Girls S01E01 (4) · 듣기 교재 보존본",
+      "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2013/06/13/22-13.json",
+      "locator": "기사 p486064 · 제목의 S01E01(4) → 原文(영문 발췌) 단락. 방송사 공식 자막 및 배우 음성과의 대조는 미확인."
     }
   ],
   "items": [
@@ -3513,6 +3529,1806 @@
       "sources": [
         "wiki-pilot",
         "wordnet"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "moist",
+      "sense": "wn30-02548820-a",
+      "priority": 1,
+      "pos": "adjective",
+      "ipa": "/mɔɪst/",
+      "register": "Neutral",
+      "meaning_en": "Slightly wet to the touch.",
+      "meaning_ko": "축축한, 촉촉한",
+      "context": "새로 받은 유니폼에 물기가 남아 있다는 불쾌감을 완곡하게 전한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 moist",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "케이크에는 칭찬이지만 남이 입은 옷에는 불평이 된다. soaked처럼 흠뻑 젖었다는 뜻은 아니다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 02548820"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cake should be moist, but the apron should be dry.",
+          "ko": "케이크는 촉촉해야 하지만 앞치마는 말라 있어야 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "moist",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stain",
+      "sense": "wn30-04695176-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/steɪn/",
+      "register": "Neutral",
+      "meaning_en": "A discolored mark left by a substance.",
+      "meaning_ko": "잘 지워지지 않는 얼룩",
+      "context": "옷의 원래 색을 지적하다가 실제 음식 자국으로 화제가 넘어간다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 stains",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a stain on a shirt와 stain a shirt를 비교하자. 복수 stains의 끝소리는 /z/다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 04695176"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Is that part of the pattern or a coffee stain?",
+          "ko": "그건 원래 무늬야, 아니면 커피 얼룩이야?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stain",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "mustard",
+      "sense": "wn30-07819480-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˈmʌstɚd/",
+      "register": "Neutral",
+      "meaning_en": "A sharp-tasting condiment made from mustard seeds.",
+      "meaning_ko": "겨자 소스, 머스터드",
+      "context": "옷 색을 설명할 때는 겨자색, 얼룩의 원인을 설명할 때는 실제 양념을 떠올리게 한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 mustard",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "같은 명사가 뒤의 color와 stains 중 무엇을 꾸미는지 들어야 농담의 전환이 들린다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 07819480"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The mustard bottle matches my mustard-yellow shirt.",
+          "ko": "겨자 소스 병과 내 겨자색 셔츠가 어울린다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "mustard",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "clam chowder",
+      "sense": "wn30-07587700-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˈklæm ˌtʃaʊdɚ/",
+      "register": "Neutral",
+      "meaning_en": "A thick soup that contains clams.",
+      "meaning_ko": "조개를 넣은 걸쭉한 수프",
+      "context": "옷에 묻은 것의 정체를 추측하며 구체적인 음식 이름을 댄다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 clam chowder",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "chowder의 첫 모음은 how의 모음이다. clam을 빼면 조개가 들어갔다는 정보도 사라진다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 07587700"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A splash of clam chowder landed on my sleeve.",
+          "ko": "클램 차우더가 내 소매에 조금 튀었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "clam chowder",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "apron",
+      "sense": "wn30-02730930-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˈeɪprən/",
+      "register": "Neutral",
+      "meaning_en": "A garment worn over clothes to protect them while working.",
+      "meaning_ko": "앞치마",
+      "context": "오염이 걱정되는 유니폼과 자신이 입고 있는 옷을 대비시키는 상황이다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 apron",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "put on an apron은 착용 동작, wear an apron은 입고 있는 상태다. 첫 모음은 /æ/가 아니라 /eɪ/다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 02730930"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I put an apron on over my clean shirt.",
+          "ko": "깨끗한 셔츠 위에 앞치마를 둘렀다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "apron",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "complain",
+      "sense": "wn30-00907147-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/kəmˈpleɪn/",
+      "register": "Neutral",
+      "meaning_en": "To express dissatisfaction about something.",
+      "meaning_ko": "불만을 말하다",
+      "context": "불평처럼 들리지 않게 말을 꺼낸 직후 불편한 점을 여러 가지 열거한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 complain",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "complain to는 듣는 사람, complain about은 문제를 이끈다. 부정으로 시작하는 완충 표현이 실제 불평을 없애지는 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 00907147"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She complained to the manager about the damp uniform.",
+          "ko": "그녀는 축축한 유니폼에 대해 매니저에게 불만을 말했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "complain",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "uniform",
+      "sense": "wn30-04509592-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˈjunəˌfɔrm/",
+      "register": "Neutral",
+      "meaning_en": "Clothing whose design identifies members of a group.",
+      "meaning_ko": "제복, 근무복",
+      "context": "캐럴라인이 식당에서 입도록 받은 옷을 가리킨다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 uniform",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "an outfit은 자유롭게 조합한 차림일 수 있지만 uniform에는 같은 조직의 복장이라는 단서가 있다. 첫소리가 /j/라 a uniform이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 04509592"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Do I change into my uniform before I clock in?",
+          "ko": "출근 시간을 기록하기 전에 유니폼으로 갈아입나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "uniform",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "wear",
+      "sense": "wn30-00052374-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/wɛr/",
+      "register": "Neutral",
+      "meaning_en": "To have clothing on one's body.",
+      "meaning_ko": "옷을 입고 있다",
+      "context": "wore가 들리면 현재 자신이 옷을 입는 동작보다 앞서 누군가 입었던 상태를 해석한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 wore",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "wear–wore–worn의 모음 변화에 주의한다. put on은 입는 순간, try on은 시험 삼아 입는 행동이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 00052374"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Who wore this jacket on the previous shift?",
+          "ko": "직전 근무 때 이 재킷을 누가 입었죠?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "wear",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "right",
+      "sense": "wn30-00105162-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/raɪt/",
+      "register": "Neutral",
+      "meaning_en": "Immediately, with almost no intervening time.",
+      "meaning_ko": "시간상 바로, 직전에",
+      "context": "누군가 자기보다 얼마나 최근에 유니폼을 입었는지를 강조한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 right",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "right before는 단순한 before보다 간격이 짧다. 이 위치의 right를 방향이나 정답으로 옮기면 어색하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00105162"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She handed me the keys right before lunch.",
+          "ko": "그녀가 점심 바로 전에 열쇠를 건넸다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "right",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tone",
+      "sense": "wn30-04959230-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/toʊn/",
+      "register": "Neutral",
+      "meaning_en": "A particular shade or quality of color.",
+      "meaning_ko": "색조, 빛깔",
+      "context": "skin 뒤에서 목소리나 말투가 아닌 피부 빛깔을 가리킨다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 tone",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "tone of voice와 skin tone은 앞뒤 명사가 뜻을 결정한다. listen for the tone과 match a tone의 목적도 다르다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 04959230"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "This blue looks different against each skin tone.",
+          "ko": "이 파란색은 피부색에 따라 다르게 보인다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tone",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "go with",
+      "sense": "wn30-02660819-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ɡoʊ wɪð/",
+      "register": "Neutral",
+      "meaning_en": "To be a suitable visual match for something.",
+      "meaning_ko": "색이나 옷이 어울리다",
+      "context": "유니폼 색과 자신의 피부색이 잘 맞는지 평가한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 go with",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "사람과 함께 간다는 뜻과 구별한다. 주어가 색이나 옷이라면 조화가 자연스럽다. match는 색이 정확히 같다는 뜻도 가능하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02660819"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does this tie go with the shirt?",
+          "ko": "이 넥타이가 셔츠에 어울려요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "go with",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "various",
+      "sense": "wn30-02507772-a",
+      "priority": 1,
+      "pos": "adjective",
+      "ipa": "/ˈvɛriəs/",
+      "register": "Neutral",
+      "meaning_en": "Of several different kinds.",
+      "meaning_ko": "여러 가지의, 각양각색의",
+      "context": "한 종류의 얼룩만이 아니라 다른 종류도 여럿 보인다는 식으로 불평을 늘린다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 various",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "several은 개수에, various는 종류의 차이에 초점을 둔다. 첫 음절 뒤의 약한 모음 때문에 끝부분이 짧게 들린다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 02507772"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Several plates had various kinds of stains.",
+          "ko": "접시 여러 장에 갖가지 얼룩이 있었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "various",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "smell",
+      "sense": "wn30-04980008-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/smɛl/",
+      "register": "Neutral",
+      "meaning_en": "A quality perceived through the nose.",
+      "meaning_ko": "냄새",
+      "context": "옷을 눈으로 살핀 뒤 냄새까지 문제 삼는다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 smells",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a smell 자체는 중립적이다. an odd smell은 이상하다는 판단을, a stink는 훨씬 강한 불쾌감을 담는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 04980008"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The smell stayed even after the stain came out.",
+          "ko": "얼룩이 빠진 뒤에도 냄새는 남았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "smell",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "immune system",
+      "sense": "wn30-05460870-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ɪˈmjun ˌsɪstəm/",
+      "register": "Neutral",
+      "meaning_en": "The body's system for defending against disease.",
+      "meaning_ko": "면역 체계",
+      "context": "복장 교체 요청에 자기 면역 체계까지 언급하면서 지저분함이 건강 문제라는 인상을 준다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 immune system",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "immune의 강세는 두 번째 음절이다. 의학적 단어가 사소해 보이는 근무복 대화에 튀어나오는 격식 차이도 들을 단서다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 05460870"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My immune system has enough to deal with this winter.",
+          "ko": "이번 겨울엔 내 면역 체계가 감당할 일도 충분해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "immune system",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "less",
+      "sense": "wn30-00099527-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/lɛs/",
+      "register": "Neutral",
+      "meaning_en": "To a smaller degree.",
+      "meaning_ko": "덜, 더 적은 정도로",
+      "context": "옷이 덜 축축하면 좋겠다는 말은 사실상 마른 옷을 달라는 요구를 부드럽게 만든다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 less",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "less moist는 비교 정도를 낮춘다. not moist처럼 물기가 전혀 없다고 단언하지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00099527"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could I have one that’s a little less salty?",
+          "ko": "조금 덜 짠 걸로 받을 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "less",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "possible",
+      "sense": "wn30-01821266-a",
+      "priority": 1,
+      "pos": "adjective",
+      "ipa": "/ˈpɑsəbəl/",
+      "register": "Neutral",
+      "meaning_en": "Able to happen or be done.",
+      "meaning_ko": "가능한",
+      "context": "옷을 바꿔 달라는 요청을 가능 여부 질문의 모양으로 포장한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 possible",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "Is it possible to …?에 대한 답은 yes 한 마디보다 다음 행동일 수 있다. probable은 가능성의 크기까지 평가한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 01821266"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Would it be possible to switch sizes?",
+          "ko": "사이즈를 바꾸는 게 가능할까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "possible",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "include",
+      "sense": "wn30-00684838-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ɪnˈklud/",
+      "register": "Neutral",
+      "meaning_en": "To count something as part of a wider group.",
+      "meaning_ko": "포함하다, 범위에 넣다",
+      "context": "모두에게 좋은 해결책이라고 말한 뒤 자신의 면역 체계까지 포함시킨다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 including",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "including 다음에 덧붙이는 말은 전체 중 한 예다. especially는 포함 자체보다 중요도를 강조한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 00684838"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Everyone stayed late, including the new cook.",
+          "ko": "새로 온 요리사까지 모두 늦게 남았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "include",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "belong",
+      "sense": "wn30-02737876-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/bɪˈlɔŋ/",
+      "register": "Neutral",
+      "meaning_en": "To be in the place or setting that suits something.",
+      "meaning_ko": "있을 자리가 맞다, 어울리다",
+      "context": "복장이 식당에 어울리는지, 다른 무대에 어울리는지를 비교한다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 belong",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "belong in + 장소는 적합성, belong to + 사람은 소유일 수 있다. 마지막 전치사가 뜻을 가른다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02737876"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Those shoes belong on a stage, not in a kitchen.",
+          "ko": "저 신발은 주방보다 무대에 어울린다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "belong",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "waitress",
+      "sense": "wn30-02413290-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ˈweɪtrəs/",
+      "register": "Neutral",
+      "meaning_en": "To work serving customers at tables.",
+      "meaning_ko": "식당에서 손님을 응대하다",
+      "context": "교재에 실린 말에서는 직업을 뜻하는 명사가 동사 자리에 들어간다.",
+      "attestation": "episode",
+      "evidence": "③ · 유니폼을 바꾸려는 장면 · 확인 표기 waitress",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "let’s 뒤에는 동사 원형이 온다는 점이 단서다. 같은 소리로 직함과 행동을 오가는 전환이 우스움을 만든다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02413290"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She waitressed on weekends while studying design.",
+          "ko": "그녀는 디자인을 공부하면서 주말에 식당에서 서빙했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "waitress",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "clientele",
+      "sense": "wn30-08401554-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˌklaɪənˈtɛl/",
+      "register": "Neutral / business",
+      "meaning_en": "The customers of a business considered as a group.",
+      "meaning_ko": "고객층, 단골 집단",
+      "context": "맥스는 손님 한 사람이 아니라 가게를 주로 찾던 집단을 설명한다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 clientele",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a client는 개인, clientele은 집합이다. 끝 음절에 강세가 와서 앞부분만 듣고 client로 잘못 끊기 쉽다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 08401554"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The late shift brings in a different clientele.",
+          "ko": "늦은 근무 시간에는 다른 고객층이 찾아온다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "clientele",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "mob",
+      "sense": "wn30-08246302-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/mɑb/",
+      "register": "Informal",
+      "meaning_en": "An organized criminal network.",
+      "meaning_ko": "조직범죄 집단",
+      "context": "옛 소유주를 묘사하는 설명이다. 발화자의 이야기이지 실제 가게의 역사 자료는 아니다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 mob",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a mob outside는 흔히 군중이고 the mob이나 국적 수식어 뒤의 mob은 범죄 조직일 수 있다. 문맥으로 갈린다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 08246302"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The novel follows a reporter investigating the mob.",
+          "ko": "그 소설은 조직범죄를 취재하는 기자를 따라간다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "mob",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "bloc",
+      "sense": "wn30-08171094-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/blɑk/",
+      "register": "Neutral",
+      "meaning_en": "A group of countries aligned for a shared purpose.",
+      "meaning_ko": "공통 이해로 묶인 국가들의 진영",
+      "context": "옛 손님을 언급할 때 Eastern Bloc이라는 역사적 집단 명칭이 나온다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 bloc",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "block과 미국식 발음이 같다. 도로 한 블록인지 정치 진영인지 앞의 Eastern과 사람을 가리키는 뒷말이 알려 준다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 08171094"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The countries voted together as a bloc.",
+          "ko": "그 나라들은 하나의 진영으로 함께 투표했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "bloc",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "attached",
+      "sense": "wn30-01465468-a",
+      "priority": 1,
+      "pos": "adjective",
+      "ipa": "/əˈtætʃt/",
+      "register": "Neutral",
+      "meaning_en": "Feeling affection or an emotional tie.",
+      "meaning_ko": "정이 든, 애착을 느끼는",
+      "context": "이름을 주고받는 친근한 시도에 맥스가 정을 붙이지 말라는 식으로 거리를 둔다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 attached",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "attached to an email은 첨부된 상태다. get attached to a person은 감정이 점점 생기는 변화다. 끝의 /tʃt/를 한 음절 더 붙여 읽지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 01465468"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I got attached to the people on my first shift.",
+          "ko": "첫 근무 때 만난 사람들에게 정이 들었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "attached",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "seriously",
+      "sense": "wn30-00165018-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/ˈsɪriəsli/",
+      "register": "Neutral",
+      "meaning_en": "With genuine consideration or respect.",
+      "meaning_ko": "진지하게, 가볍게 넘기지 않고",
+      "context": "새 이름 때문에 남들이 사장을 어떻게 받아들일지를 빈정댄다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 seriously",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "take someone seriously는 그 사람의 말을 무게 있게 듣는다는 뜻이다. Seriously? 한 단어만 떼면 놀람이나 불신이 될 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00165018"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "People took her seriously after she explained the numbers.",
+          "ko": "그녀가 수치를 설명하자 사람들이 진지하게 듣기 시작했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "seriously",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "ruin",
+      "sense": "wn30-02558951-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ˈruɪn/",
+      "register": "Neutral",
+      "meaning_en": "To spoil something or cause it to fail.",
+      "meaning_ko": "망치다, 엉망으로 만들다",
+      "context": "예전 고객층을 험하게 묘사해 놓고 새 주인이 가게를 망쳤다고 평하는 역설이 생긴다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 ruined",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "spoil my lunch부터 ruin a business까지 피해의 무게가 다르다. 맥스의 평을 객관적 영업 실적으로 옮기지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02558951"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One broken fridge could ruin the whole batch.",
+          "ko": "냉장고 하나가 고장 나면 한 번에 만든 것을 전부 망칠 수 있다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "ruin",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "take over",
+      "sense": "wn30-02274299-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/teɪk ˈoʊvɚ/",
+      "register": "Neutral",
+      "meaning_en": "To gain ownership or control of an operation.",
+      "meaning_ko": "인수하다, 운영권을 넘겨받다",
+      "context": "매입 뒤 소유·운영 주체가 바뀐 일을 화자가 요약한다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 took it over",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "대상이 it이면 took it over처럼 사이에 들어간다. take over a shift는 소유가 아닌 업무 인수다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02274299"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her sister took the café over last spring.",
+          "ko": "그녀의 자매가 지난봄에 카페를 인수했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "take over",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "attention",
+      "sense": "wn30-05702275-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/əˈtɛnʃən/",
+      "register": "Neutral",
+      "meaning_en": "Mental focus directed toward a particular thing.",
+      "meaning_ko": "주의, 집중",
+      "context": "맥스는 설명을 반복하지 않겠다는 말로 먼저 신입의 주의를 확보한다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 attention",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "pay attention to 뒤에 집중할 대상이 온다. pay가 들려도 돈을 내는 장면으로 해석할 필요가 없다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 05702275"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Pay attention to the table number before you pick up the tray.",
+          "ko": "쟁반을 들기 전에 테이블 번호를 잘 봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "attention",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "by the way",
+      "sense": "wn30-00156222-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/baɪ ðə ˈweɪ/",
+      "register": "Neutral",
+      "meaning_en": "A phrase used to introduce a different point.",
+      "meaning_ko": "그런데, 참",
+      "context": "업무 설명으로 들어가려는 사이에 이름 소개를 끼워 넣는 말머리다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 by the way",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "on the way는 이동 중, by the way는 대화 전환이다. 뒤에 짧은 쉼이 있으면 새 화제를 예상해 보자."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00156222"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "By the way, who opens the diner tomorrow?",
+          "ko": "참, 내일은 누가 식당 문을 열어요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "by the way",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "once",
+      "sense": "wn30-00118869-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/wʌns/",
+      "register": "Neutral",
+      "meaning_en": "On one occasion.",
+      "meaning_ko": "한 번, 단 한 차례",
+      "context": "같은 설명을 몇 번이나 해 줄지를 제한한다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 once",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "once가 절을 이끌면 “일단 ~하면”일 수도 있다. say it once에서 앞의 행동을 몇 번 하는지 센다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00118869"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Watch closely; I’ll demonstrate it once.",
+          "ko": "잘 봐. 한 번 시범을 보일게.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "once",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "own",
+      "sense": "wn30-02204692-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/oʊn/",
+      "register": "Neutral",
+      "meaning_en": "To possess something as its owner.",
+      "meaning_ko": "소유하다",
+      "context": "식당이 누구 소유인지 소개하는 수동형 owned by가 나온다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 owned",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "run a diner는 운영한다는 뜻이라 소유를 보장하지 않는다. owned by 뒤에는 소유자가 온다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02204692"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The bakery is owned by two former servers.",
+          "ko": "그 빵집은 전에 서빙하던 두 사람 소유다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "own",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "guess",
+      "sense": "wn30-00631737-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ɡɛs/",
+      "register": "Neutral",
+      "meaning_en": "To suppose something without claiming certainty.",
+      "meaning_ko": "아마 그렇다고 생각하다",
+      "context": "이름을 바꾼 동기를 추측하는 척하면서 사장에 대한 평가를 끼워 넣는다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 guess",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "I guess는 퀴즈 답을 찍는다는 말에 한정되지 않는다. 억양과 뒤의 내용에 따라 의견의 책임을 가볍게 만든다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 00631737"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I guess the new sign was meant to look modern.",
+          "ko": "새 간판은 현대적으로 보이게 하려던 것 같아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "guess",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "even",
+      "sense": "wn30-00017639-a",
+      "priority": 1,
+      "pos": "adverb",
+      "ipa": "/ˈivən/",
+      "register": "Neutral",
+      "meaning_en": "To a still greater degree.",
+      "meaning_ko": "비교를 더 강조하는 ‘한층 더’",
+      "context": "남들이 사장을 덜 진지하게 볼 것이라는 비교를 더 밀어붙인다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 even",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "even less는 원래도 정도가 낮았다는 전제를 보탠다. less만 들었을 때보다 빈정거림이 세진다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00017639"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The second explanation made even less sense.",
+          "ko": "두 번째 설명은 한층 더 말이 안 됐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "even",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "criminal",
+      "sense": "wn30-09977660-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/ˈkrɪmənəl/",
+      "register": "Neutral",
+      "meaning_en": "A person who has committed a crime.",
+      "meaning_ko": "범죄자",
+      "context": "예전 손님을 뭉뚱그려 공격적으로 묘사하는 명사다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 criminals",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "criminal behavior의 criminal은 형용사다. 손님에게 이 명사를 사실처럼 붙이면 매우 강한 혐의 제기가 된다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 09977660"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The article distinguishes suspects from convicted criminals.",
+          "ko": "그 기사는 용의자와 유죄가 확정된 범죄자를 구분한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "criminal",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "crack",
+      "sense": "wn30-03125184-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/kræk/",
+      "register": "Neutral",
+      "meaning_en": "A potent form of cocaine.",
+      "meaning_ko": "크랙 코카인",
+      "context": "막말 속에서 다음 사람 명사를 수식한다. 금이나 갈라진 틈이라는 흔한 뜻으로는 연결되지 않는다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 crack",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a crack in the wall과 뜻이 다르다. 극 중 멸칭을 타인에게 되풀이하지 않도록 알아듣기 중심으로 익힌다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 03125184"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The counselor works with people affected by crack addiction.",
+          "ko": "그 상담사는 크랙 중독으로 어려움을 겪는 사람들을 돕는다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "crack",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "whore",
+      "sense": "wn30-10485440-n",
+      "priority": 1,
+      "pos": "noun",
+      "ipa": "/hɔr/",
+      "register": "Vulgar · derogatory",
+      "meaning_en": "An insulting term for a person described as selling sex.",
+      "meaning_ko": "성매매 종사자를 비하하는 말",
+      "context": "과거 고객층을 낙인찍는 표현에 들어간다. 화자의 적대적 태도까지 전달하는 단어다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 whores",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "누군가를 이 말로 부르면 모욕이 된다. 직업을 중립적으로 지칭할 맥락에서는 sex worker가 쓰인다. 복수형 끝은 /z/다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 10485440"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The editor replaced the slur with neutral wording.",
+          "ko": "편집자는 그 멸칭을 중립적인 표현으로 바꿨다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "whore",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "get",
+      "sense": "wn30-00149583-v",
+      "priority": 1,
+      "pos": "verb",
+      "ipa": "/ɡɛt/",
+      "register": "Neutral",
+      "meaning_en": "To enter a new state or condition.",
+      "meaning_ko": "어떤 상태가 되다",
+      "context": "정이 드는 상태로의 변화를 표현한다. 무언가를 얻는 뜻으로 번역하면 말이 이어지지 않는다.",
+      "attestation": "episode",
+      "evidence": "④ · 식당을 소개하는 장면 · 확인 표기 get",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "get + 형용사는 변화, be + 형용사는 상태다. get attached와 be attached의 차이를 들어 보자."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 00149583"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "It gets noisy near the counter at noon.",
+          "ko": "정오가 되면 카운터 근처가 시끄러워진다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "inept",
+      "sense": "wn30-00511526-a",
+      "priority": 3,
+      "pos": "adjective",
+      "ipa": "/ɪˈnɛpt/",
+      "register": "Disapproving",
+      "meaning_en": "Lacking the skill needed to do a task well.",
+      "meaning_ko": "일 처리에 서툰, 무능한",
+      "context": "작품 소개에서 맥스가 신입 직원을 처음 바라보는 판단이다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 inept",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "inexperienced는 아직 경험이 적다는 사실에 가깝다. inept는 수행 능력을 낮게 평가하므로 당사자 앞에서는 모욕적으로 들릴 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 00511526"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Being new doesn’t make someone inept.",
+          "ko": "새로 왔다는 이유로 일을 못하는 건 아니야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "inept",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "lucrative",
+      "sense": "wn30-01871774-a",
+      "priority": 3,
+      "pos": "adjective",
+      "ipa": "/ˈlukrətɪv/",
+      "register": "Neutral",
+      "meaning_en": "Likely to yield substantial profit.",
+      "meaning_ko": "수익성이 높은",
+      "context": "캐럴라인이 제빵 솜씨에서 사업 가능성을 읽는 대목에 쓰인 소개 어휘다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 lucrative",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "popular는 인기, lucrative는 금전적 수익에 초점을 둔다. 주문이 많아도 원가가 높으면 lucrative하지 않을 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 01871774"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Wedding orders became a lucrative part of the business.",
+          "ko": "웨딩 주문이 사업에서 수익성 높은 부분이 됐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "lucrative",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "sassy",
+      "sense": "wn30-00205295-a",
+      "priority": 3,
+      "pos": "adjective",
+      "ipa": "/ˈsæsi/",
+      "register": "Informal",
+      "meaning_en": "Bold in a way that may sound cheeky.",
+      "meaning_ko": "당돌하고 톡 쏘는",
+      "context": "작품 소개가 맥스의 말투와 태도를 짧게 묘사한다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 sassy",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "confident와 달리 버릇없다는 평가도 담길 수 있다. 친한 사람의 농담과 직장 상사의 평가에서 어감이 달라진다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 00205295"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The same sassy reply made one customer laugh and another frown.",
+          "ko": "똑같이 당돌한 대답에 한 손님은 웃고 다른 손님은 인상을 썼다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "sassy",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "sophisticated",
+      "sense": "wn30-02270342-a",
+      "priority": 3,
+      "pos": "adjective",
+      "ipa": "/səˈfɪstəˌkeɪtɪd/",
+      "register": "Neutral",
+      "meaning_en": "Showing worldly experience and refined taste.",
+      "meaning_ko": "세련된, 세상 물정과 취향에 밝은",
+      "context": "캐럴라인의 이전 생활 방식을 나타낸다. 식당 일에도 능숙하다는 뜻까지 포함하지는 않는다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 sophisticated",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "a sophisticated person은 세련된 사람, sophisticated software는 정교한 소프트웨어다. 수식하는 명사가 해석을 바꾼다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 02270342"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She has sophisticated taste but likes simple food.",
+          "ko": "그녀는 취향이 세련됐지만 소박한 음식을 좋아한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "sophisticated",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "reluctantly",
+      "sense": "wn30-00091259-a",
+      "priority": 3,
+      "pos": "adverb",
+      "ipa": "/rɪˈlʌktəntli/",
+      "register": "Neutral",
+      "meaning_en": "With hesitation or unwillingness.",
+      "meaning_ko": "내키지 않지만 마지못해",
+      "context": "캐럴라인이 서빙에 도전하게 된 사정을 설명한다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 reluctantly",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "reluctantly agreed는 동의하기는 했다는 뜻이다. refused와 달리 거절로 끝나지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adv · 00091259"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She reluctantly agreed to take the late shift.",
+          "ko": "그녀는 내키지 않았지만 늦은 근무를 맡기로 했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "reluctantly",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "flirtatious",
+      "sense": "wn30-02131958-a",
+      "priority": 3,
+      "pos": "adjective",
+      "ipa": "/flɝˈteɪʃəs/",
+      "register": "Neutral",
+      "meaning_en": "Showing playful romantic or sexual interest.",
+      "meaning_ko": "추파를 던지는 듯한",
+      "context": "요리사 올렉을 소개하는 문맥에서 관심을 드러내는 방식에 붙은 평가다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 flirtatious",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "friendly는 친근함이고 flirtatious는 호감을 내비치는 듯한 인상이다. 상대가 반겼다는 뜻은 아니다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.adj · 02131958"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "His flirtatious remark made the conversation awkward.",
+          "ko": "그의 추파 섞인 말에 대화가 어색해졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "flirtatious",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cashier",
+      "sense": "wn30-09899289-n",
+      "priority": 3,
+      "pos": "noun",
+      "ipa": "/kæˈʃɪr/",
+      "register": "Neutral",
+      "meaning_en": "Someone whose job is to take customers’ payments.",
+      "meaning_ko": "계산 담당 직원",
+      "context": "작품 소개에서 얼의 식당 내 역할을 특정한다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 cashier",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "cash는 돈이고 cashier는 사람이다. 미국식 발음은 두 번째 음절에 강세가 와 cash만 알아듣고 흘리기 쉽다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 09899289"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cashier checked the receipt before issuing a refund.",
+          "ko": "계산 담당 직원이 환불 전에 영수증을 확인했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cashier",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "launch",
+      "sense": "wn30-02427103-v",
+      "priority": 3,
+      "pos": "verb",
+      "ipa": "/lɔntʃ/",
+      "register": "Neutral",
+      "meaning_en": "To establish and start a new undertaking.",
+      "meaning_ko": "사업을 시작하다, 출범시키다",
+      "context": "두 사람이 사업을 시작하려는 목표를 나타내는 동사다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 launching",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "plan은 계획 단계, launch는 실제 개시에 초점이 있다. rocket처럼 실제 물체를 발사하는 경우에만 쓰이지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.verb · 02427103"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They tested three recipes before launching the bakery.",
+          "ko": "그들은 빵집을 열기 전에 레시피 세 가지를 시험했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "launch",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "break",
+      "sense": "wn30-07316856-n",
+      "priority": 3,
+      "pos": "noun",
+      "ipa": "/breɪk/",
+      "register": "Neutral",
+      "meaning_en": "An opportunity or stroke of luck that improves one's prospects.",
+      "meaning_ko": "도약의 기회, 행운",
+      "context": "작품 소개의 마지막에서 둘에게 찾아올 수도 있는 기회를 말한다.",
+      "attestation": "series",
+      "evidence": "작품 소개문 · 확인 표기 break",
+      "notes": [
+        {
+          "title": "듣기와 쓰임",
+          "body": "take a break는 휴식이고 get a big break는 성공의 발판을 얻는 것이다. 동사와 형용사가 뜻을 가른다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · data.noun · 07316856"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A small catering order turned into her big break.",
+          "ko": "작은 출장 음식 주문이 그녀에게 큰 기회가 됐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "break",
+      "audio_basis": "general-us",
+      "sources": [
+        "series-guide",
+        "wordnet",
+        "cmu"
       ]
     }
   ],

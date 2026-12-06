@@ -21,12 +21,32 @@ with sync_playwright() as p:
     expect(guide.locator("details[open] p")).to_be_visible()
     page.get_by_role("button", name="학습 완료 표시").click()
     page.get_by_role("link", name="Vocabulary", exact=True).last.click()
-    page.locator(".study-index summary").click()
-    page.get_by_role("button", name="patronize", exact=True).click()
-    expect(page.locator(":focus h3")).to_have_text("patronize")
-    page.get_by_role("button", name="즐겨찾기", exact=True).first.click()
-    page.get_by_role("button", name="복습 대상", exact=True).first.click()
-    page.get_by_role("link", name="통합 항목 및 등장 기록").first.click()
+    rows = page.locator(".vocab-row")
+    expect(rows.first.locator(".word-detail")).to_be_empty()
+    expect(page.locator(".vocab-row[open]")).to_have_count(0)
+    current_url = page.url
+    page.locator(".word-query").fill("wore")
+    expect(
+        page.locator(".vocab-row:visible").first.locator("summary strong")
+    ).to_have_text("wear")
+    page.locator(".word-query").fill("")
+    page.locator(".word-scope").select_option("episode")
+    expect(page.locator(".vocab-row:visible").first.locator("summary")).to_contain_text(
+        "moist"
+    )
+    page.locator(".word-scope").select_option("")
+    row = (
+        page.locator(".vocab-row")
+        .filter(has=page.get_by_text("broke", exact=True))
+        .first
+    )
+    row.locator("summary").focus()
+    page.keyboard.press("Enter")
+    row.get_by_role("button", name="즐겨찾기", exact=True).click()
+    row.get_by_role("button", name="복습 대상", exact=True).click()
+    expect(row).to_have_attribute("open", "")
+    assert page.url == current_url
+    row.get_by_role("link", name="통합 항목 및 등장 기록").click()
     expect(page.get_by_role("heading", name="Study entry")).to_be_visible()
     page.get_by_role("link", name="Pilot · S01 · E01").click()
     page.get_by_role("link", name="Review & Quiz").click()
@@ -58,6 +78,17 @@ with sync_playwright() as p:
     page.get_by_role("link", name="Morphology & Etymology", exact=True).click()
     page.get_by_role("link", name="suffix", exact=True).click()
     expect(page.get_by_role("heading", name="-er", exact=True)).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.goto(base + "/#vocabulary")
+    page.locator(".word-query").fill("clientele")
+    row = page.locator(".vocab-row:visible")
+    expect(row).to_have_count(1)
+    row.locator("summary").click()
+    expect(row.locator(".word-origin")).to_contain_text("Pilot")
+    expect(row.get_by_text("자체 작성 예문")).to_be_visible()
+    assert page.url.endswith("#vocabulary")
+    row.locator("summary").click()
+    expect(row.locator(".word-detail")).not_to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert not errors, errors
     print(

@@ -200,8 +200,8 @@ def validate_coverage(doc):
         if i["kind"] == "scene" and i["attestation"] in ("synopsis", "episode")
     ]
     require(
-        len({i["lemma"].strip().casefold() for i in vocab}) >= 20,
-        "Expand vocabulary to 20 distinct headwords",
+        len({i["lemma"].strip().casefold() for i in vocab}) >= 40,
+        "Expand vocabulary to 40 distinct headwords",
     )
     require(
         all(len(i["notes"]) >= 1 and i["examples"] for i in vocab),
@@ -251,6 +251,7 @@ def compile_library(candidate=None):
                     "context": i["context"],
                     "sources": i["sources"],
                     "attestation": i["attestation"],
+                    "evidence": i["evidence"],
                 }
             )
     return {"series": series_list(), "episodes": episodes, "index": index}

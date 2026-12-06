@@ -138,7 +138,7 @@ class ArchiveTests(unittest.TestCase):
                     episode(args, 1, 1, [])
                 self.assertEqual(before, dest.read_bytes())
                 library.atomic_json(args.file, PILOT)
-                with self.assertRaisesRegex(ValueError, "20 distinct headwords"):
+                with self.assertRaisesRegex(ValueError, "40 distinct headwords"):
                     episode(args, 1, 1, [])
                 self.assertEqual(before, dest.read_bytes())
                 with self.assertRaises(ValueError):

@@ -127,7 +127,7 @@ const inCat = (i, cat) => cat?.[3]?.includes(i.kind);
 const catOf = (i) => menus.find((m) => inCat(i, m));
 const scopes = {
   theme: "주제 연습",
-  episode: "출처 확인 등장",
+  episode: "회차 본문·발췌문",
   title: "제목 어휘",
   synopsis: "줄거리 출처 확인",
   series: "작품 소개 어휘",
@@ -145,6 +145,8 @@ function notify(msg) {
 }
 function applyTheme() {
   document.documentElement.dataset.theme = state.theme;
+  document.querySelector('meta[name="theme-color"]').content =
+    state.theme === "dark" ? "#101c30" : "#f8fbff";
   $("#theme").innerHTML = icon(state.theme === "dark" ? "sun" : "moon");
   $("#theme").title = state.theme === "dark" ? "라이트 모드" : "다크 모드";
 }
@@ -358,22 +360,18 @@ function sourceList(d, ids) {
     )
     .join("");
 }
+function markLabel(op, key) {
+  const marked = state[op].includes(key);
+  return op === "saved"
+    ? icon("star") + (marked ? "즐겨찾기 해제" : "즐겨찾기")
+    : icon("bookmark") + (marked ? "복습 해제" : "복습 대상");
+}
 function controls(i) {
   return (
     '<div class="tools">' +
     (i.audio_text ? tts(i.audio_text) : "") +
-    button(
-      "saved",
-      i.key,
-      icon("star") +
-        (state.saved.includes(i.key) ? "즐겨찾기 해제" : "즐겨찾기"),
-    ) +
-    button(
-      "review",
-      i.key,
-      icon("bookmark") +
-        (state.review.includes(i.key) ? "복습 해제" : "복습 대상"),
-    ) +
+    button("saved", i.key, markLabel("saved", i.key)) +
+    button("review", i.key, markLabel("review", i.key)) +
     "</div>"
   );
 }
@@ -456,25 +454,28 @@ function studyIndex(items) {
     "</div></details>"
   );
 }
-function study(i, d, full = false) {
+function study(i, d, full = false, inline = false) {
   return (
     '<article class="study-item" tabindex="-1"' +
-    (full ? "" : ' id="study-' + attr(i.key) + '"') +
+    (full || inline ? "" : ' id="study-' + attr(i.key) + '"') +
     '> <div class="eyebrow">' +
     esc(i.kind) +
     " · " +
     esc(scopes[i.attestation]) +
-    "</div><h3>" +
-    esc(i.lemma) +
-    "</h3>" +
-    (i.ipa ? '<p class="ipa">' + esc(i.ipa) + "</p>" : "") +
+    "</div>" +
+    (inline
+      ? ""
+      : "<h3>" +
+        esc(i.lemma) +
+        "</h3>" +
+        (i.ipa ? '<p class="ipa">' + esc(i.ipa) + "</p>" : "")) +
     '<div class="tools"><span class="tag">' +
     esc(i.pos) +
     '</span><span class="tag">' +
     esc(i.register) +
-    "</span></div><p><strong>" +
-    esc(i.meaning_ko) +
-    "</strong></p><p>" +
+    "</span></div>" +
+    (inline ? "" : "<p><strong>" + esc(i.meaning_ko) + "</strong></p>") +
+    "<p>" +
     esc(i.meaning_en) +
     "</p><p>" +
     esc(i.context) +
@@ -571,8 +572,114 @@ function listItems(items) {
     )
     .join("");
 }
+function vocabularyList(entries, episodeId = "") {
+  if (!entries.length) return empty("게시된 어휘가 없습니다.");
+  const rows = entries.map((i) => {
+    const records = library.index[i.key];
+    const recordScopes = episodeId
+      ? [i.attestation]
+      : records.map((o) => o.attestation);
+    const evidence = episodeId
+      ? i.evidence
+      : records.map((o) => o.evidence || "").join(" ");
+    const searchText = [i.lemma, i.ipa, i.meaning_ko, evidence]
+      .join(" ")
+      .toLocaleLowerCase();
+    return (
+      '<details class="vocab-row" data-key="' +
+      attr(i.key) +
+      '" data-scopes="' +
+      attr(recordScopes.join(" ")) +
+      '" data-search="' +
+      attr(searchText) +
+      '">' +
+      "<summary><strong>" +
+      esc(i.lemma) +
+      '</strong><span class="word-ipa">' +
+      esc(i.ipa) +
+      '</span><span class="word-gloss">' +
+      esc(i.meaning_ko) +
+      "</span>" +
+      icon("next") +
+      '</summary><div class="word-detail"></div></details>'
+    );
+  });
+  return (
+    '<section class="word-list" data-episode="' +
+    attr(episodeId) +
+    '"><div class="word-toolbar">' +
+    '<input type="search" class="word-query" aria-label="목록에서 단어 또는 뜻 찾기" placeholder="단어 또는 뜻 찾기">' +
+    '<select class="word-scope" aria-label="등장 근거"><option value="">모든 근거</option>' +
+    Object.entries(scopes)
+      .map(
+        ([k, v]) => '<option value="' + attr(k) + '">' + esc(v) + "</option>",
+      )
+      .join("") +
+    '</select><small aria-live="polite" class="word-count">' +
+    entries.length +
+    "개 항목</small></div>" +
+    '<div class="word-rows">' +
+    rows.join("") +
+    '</div><p class="word-empty" hidden>일치하는 어휘가 없습니다.</p></section>'
+  );
+}
+function filterVocabulary(list) {
+  const query = list
+    .querySelector(".word-query")
+    .value.trim()
+    .toLocaleLowerCase();
+  const scope = list.querySelector(".word-scope").value;
+  let count = 0;
+  for (const row of list.querySelectorAll(".vocab-row")) {
+    row.hidden =
+      !row.dataset.search.includes(query) ||
+      (scope !== "" && !row.dataset.scopes.split(" ").includes(scope));
+    if (!row.hidden) count++;
+  }
+  list.querySelector(".word-count").textContent = count + "개 항목";
+  list.querySelector(".word-empty").hidden = count > 0;
+}
+document.addEventListener("input", (e) => {
+  if (e.target.matches(".word-query, .word-scope"))
+    filterVocabulary(e.target.closest(".word-list"));
+});
+document.addEventListener(
+  "toggle",
+  (e) => {
+    const row = e.target;
+    if (!row.matches?.(".vocab-row[open]")) return;
+    const detail = row.querySelector(".word-detail");
+    if (detail.childElementCount) return;
+    const episodeId = row.closest(".word-list").dataset.episode;
+    const occurrences = episodeId
+      ? [{ episode: episodeId }]
+      : library.index[row.dataset.key];
+    detail.innerHTML = occurrences
+      .map((o) => {
+        const d = library.episodes[o.episode];
+        const i = d.items.find((i) => i.key === row.dataset.key);
+        const backlink = episodeId
+          ? ""
+          : link(
+              url("episode", o.episode, "vocabulary"),
+              esc(seriesName(d)) + " · " + short(d) + " · " + esc(d.title),
+              "word-origin",
+            );
+        return backlink + study(i, d, !episodeId, true);
+      })
+      .join("");
+  },
+  true,
+);
 function category(m, kind) {
   const all = senses.filter((i) => inCat(i, m));
+  if (m[0] === "vocabulary")
+    return (
+      subtitle(
+        m[1],
+        "단어를 펼치면 예문과 쓰임, 연결된 회차를 확인할 수 있습니다.",
+      ) + vocabularyList(all)
+    );
   const kinds = [...new Set(all.map((i) => i.kind))];
   return (
     subtitle(
@@ -658,6 +765,8 @@ function episodePage(id, tab = "overview") {
       ) +
       "</section>";
   else if (tab === "quiz") panel = quiz(d, id);
+  else if (tab === "vocabulary")
+    panel = "<h2>Vocabulary</h2>" + vocabularyList(items, id);
   else
     panel =
       "<h2>" +
@@ -902,6 +1011,14 @@ document.addEventListener("click", (e) => {
       ? state[op].filter((x) => x !== v)
       : [...state[op], v];
     save();
+    if (el.closest(".vocab-row") && (op === "saved" || op === "review")) {
+      for (const control of document.querySelectorAll(
+        '.vocab-row button[data-op="' + op + '"]',
+      )) {
+        if (control.dataset.v === v) control.innerHTML = markLabel(op, v);
+      }
+      return;
+    }
   }
   if (op === "filter") {
     reviewFilter = v;
