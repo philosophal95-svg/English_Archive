@@ -360,6 +360,15 @@ function sourceList(d, ids) {
     )
     .join("");
 }
+function readingRow(label, content) {
+  return (
+    '<details class="reading-row"><summary>' +
+    esc(label) +
+    "</summary><div>" +
+    content +
+    "</div></details>"
+  );
+}
 function markLabel(op, key) {
   const marked = state[op].includes(key);
   return op === "saved"
@@ -412,6 +421,23 @@ function studyFigure(f) {
         "</span></li>",
     )
     .join("");
+  const table = f.layout === "comparison" || f.layout === "ledger";
+  const diagram = table
+    ? '<table class="figure-table"><thead><tr><th>항목</th><th>핵심</th><th>해석</th></tr></thead><tbody>' +
+      f.panels
+        .map(
+          (p) =>
+            "<tr><th scope='row'>" +
+            esc(p.label) +
+            "</th><td>" +
+            esc(p.value) +
+            "</td><td>" +
+            esc(p.detail) +
+            "</td></tr>",
+        )
+        .join("") +
+      "</tbody></table>"
+    : "<ol>" + panels + "</ol>";
   return (
     '<figure class="field-figure ' +
     attr(f.layout) +
@@ -421,9 +447,8 @@ function studyFigure(f) {
     esc(f.caption) +
     "</p></figcaption>" +
     image +
-    "<ol>" +
-    panels +
-    "</ol><details><summary>" +
+    diagram +
+    "<details><summary>" +
     esc(f.question) +
     "</summary><p>" +
     esc(f.answer) +
@@ -442,16 +467,6 @@ function viewingGuide(id, d) {
     link(url("episode", id, "scene"), "시청하며 장면 비교하기 →", "btn") +
     link(url("episode", id, "quiz"), "시청 후 이해 점검 →", "btn") +
     "</div></section>"
-  );
-}
-function studyIndex(items) {
-  if (items.length < 6) return "";
-  return (
-    '<details class="study-index"><summary>이 섹션의 학습 항목 ' +
-    items.length +
-    '개</summary><div class="tools">' +
-    items.map((i) => button("jump", i.key, esc(i.lemma), "chip")).join("") +
-    "</div></details>"
   );
 }
 function study(i, d, full = false, inline = false) {
@@ -551,29 +566,8 @@ function itemPage(k) {
       .join("")
   );
 }
-function listItems(items) {
-  return items
-    .map((i) =>
-      link(
-        url("item", i.key),
-        '<div class="eyebrow">' +
-          esc(i.kind) +
-          "</div><h3>" +
-          esc(i.lemma) +
-          "</h3><div>" +
-          esc(i.meaning_ko) +
-          "</div><small>" +
-          esc(i.ipa) +
-          " · " +
-          library.index[i.key].length +
-          "개 에피소드 연결</small>",
-        "card",
-      ),
-    )
-    .join("");
-}
-function vocabularyList(entries, episodeId = "") {
-  if (!entries.length) return empty("게시된 어휘가 없습니다.");
+function entryList(entries, episodeId = "") {
+  if (!entries.length) return empty("게시된 학습 항목이 없습니다.");
   const rows = entries.map((i) => {
     const records = library.index[i.key];
     const recordScopes = episodeId
@@ -585,17 +579,36 @@ function vocabularyList(entries, episodeId = "") {
     const searchText = [i.lemma, i.ipa, i.meaning_ko, evidence]
       .join(" ")
       .toLocaleLowerCase();
+    const illustration = i.figure?.image
+      ? '<img class="entry-thumb" loading="lazy" alt="" src="./' +
+        attr(i.figure.image) +
+        '">'
+      : "";
+    const visualLabel = i.figure
+      ? {
+          sequence: "순서도",
+          comparison: "비교표",
+          ledger: "계산표",
+          scene: "삽화",
+        }[i.figure.layout]
+      : "";
     return (
-      '<details class="vocab-row" data-key="' +
+      '<details class="vocab-row' +
+      (i.ipa ? "" : " no-ipa") +
+      '" data-key="' +
       attr(i.key) +
       '" data-scopes="' +
       attr(recordScopes.join(" ")) +
       '" data-search="' +
       attr(searchText) +
       '">' +
-      "<summary><strong>" +
+      '<summary><span class="entry-title">' +
+      illustration +
+      "<strong>" +
       esc(i.lemma) +
-      '</strong><span class="word-ipa">' +
+      "</strong>" +
+      (visualLabel ? "<small>" + esc(visualLabel) + "</small>" : "") +
+      '</span><span class="word-ipa">' +
       esc(i.ipa) +
       '</span><span class="word-gloss">' +
       esc(i.meaning_ko) +
@@ -608,7 +621,7 @@ function vocabularyList(entries, episodeId = "") {
     '<section class="word-list" data-episode="' +
     attr(episodeId) +
     '"><div class="word-toolbar">' +
-    '<input type="search" class="word-query" aria-label="목록에서 단어 또는 뜻 찾기" placeholder="단어 또는 뜻 찾기">' +
+    '<input type="search" class="word-query" aria-label="목록에서 표현 또는 뜻 찾기" placeholder="표현 또는 뜻 찾기">' +
     '<select class="word-scope" aria-label="등장 근거"><option value="">모든 근거</option>' +
     Object.entries(scopes)
       .map(
@@ -620,10 +633,10 @@ function vocabularyList(entries, episodeId = "") {
     "개 항목</small></div>" +
     '<div class="word-rows">' +
     rows.join("") +
-    '</div><p class="word-empty" hidden>일치하는 어휘가 없습니다.</p></section>'
+    '</div><p class="word-empty" hidden>일치하는 항목이 없습니다.</p></section>'
   );
 }
-function filterVocabulary(list) {
+function filterEntries(list) {
   const query = list
     .querySelector(".word-query")
     .value.trim()
@@ -641,7 +654,7 @@ function filterVocabulary(list) {
 }
 document.addEventListener("input", (e) => {
   if (e.target.matches(".word-query, .word-scope"))
-    filterVocabulary(e.target.closest(".word-list"));
+    filterEntries(e.target.closest(".word-list"));
 });
 document.addEventListener(
   "toggle",
@@ -661,7 +674,7 @@ document.addEventListener(
         const backlink = episodeId
           ? ""
           : link(
-              url("episode", o.episode, "vocabulary"),
+              url("episode", o.episode, catOf(i)?.[0] || "scene"),
               esc(seriesName(d)) + " · " + short(d) + " · " + esc(d.title),
               "word-origin",
             );
@@ -673,58 +686,56 @@ document.addEventListener(
 );
 function category(m, kind) {
   const all = senses.filter((i) => inCat(i, m));
-  if (m[0] === "vocabulary")
-    return (
-      subtitle(
-        m[1],
-        "단어를 펼치면 예문과 쓰임, 연결된 회차를 확인할 수 있습니다.",
-      ) + vocabularyList(all)
-    );
   const kinds = [...new Set(all.map((i) => i.kind))];
   return (
     subtitle(
       m[1],
       "의미별 항목을 열면 예문, 출처, 연결된 에피소드를 볼 수 있습니다.",
     ) +
-    '<div class="bar">' +
-    [["", "전체"], ...kinds.map((k) => [k, k])]
-      .map(([k, t]) => link(url(m[0], k), esc(t), "chip"))
-      .join("") +
-    '</div><div class="grid">' +
-    (listItems(all.filter((i) => !kind || i.kind === kind)) ||
-      empty("게시된 학습 항목이 없습니다.")) +
-    "</div>"
+    (kinds.length > 1
+      ? '<div class="bar">' +
+        [["", "전체"], ...kinds.map((k) => [k, k])]
+          .map(([k, t]) => link(url(m[0], k), esc(t), "chip"))
+          .join("") +
+        "</div>"
+      : "") +
+    entryList(all.filter((i) => !kind || i.kind === kind))
+  );
+}
+function quizFeedback(q, value) {
+  if (value === undefined) return "";
+  return (
+    (value === q.answer
+      ? "정답입니다. "
+      : "정답은 " + q.choices[q.answer] + ". ") + q.explanation
   );
 }
 function quiz(d, id) {
-  return d.quiz
-    .map((q, j) => {
-      const value = formAnswers[id + ":" + j];
-      return (
-        '<section class="study-item quiz"><div class="eyebrow">' +
-        esc(q.kind) +
-        "</div><p><b>" +
-        esc(q.prompt) +
-        "</b></p>" +
-        (q.audio ? tts(q.audio) : "") +
-        q.choices
-          .map((c, k) => button("answer", j + "," + k, esc(c)))
-          .join("") +
-        (value === undefined
-          ? ""
-          : '<p class="feedback" role="status">' +
-            (value === q.answer
-              ? "정답입니다."
-              : "다시 확인해 보세요. 정답은 " +
-                esc(q.choices[q.answer]) +
-                ".") +
-            " " +
-            esc(q.explanation) +
-            "</p>") +
-        "</section>"
-      );
-    })
-    .join("");
+  return (
+    '<div class="word-rows quiz-list">' +
+    d.quiz
+      .map((q, j) => {
+        const value = formAnswers[id + ":" + j];
+        return (
+          '<details class="quiz-row"><summary><small>' +
+          String(j + 1).padStart(2, "0") +
+          "</small><strong>" +
+          esc(q.prompt) +
+          "</strong>" +
+          icon("next") +
+          '</summary><div class="word-detail quiz">' +
+          (q.audio ? tts(q.audio) : "") +
+          q.choices
+            .map((c, k) => button("answer", j + "," + k, esc(c)))
+            .join("") +
+          '<p class="feedback" role="status">' +
+          esc(quizFeedback(q, value)) +
+          "</p></div></details>"
+        );
+      })
+      .join("") +
+    "</div>"
+  );
 }
 function episodePage(id, tab = "overview") {
   const d = library.episodes[id];
@@ -749,32 +760,44 @@ function episodePage(id, tab = "overview") {
         ? "출처 확인"
         : "Unverified · 줄거리 확인 대기") +
       "</p>" +
-      ["ko", "en", "characters", "situation"]
-        .map((k) => (d.overview[k] ? "<p>" + esc(d.overview[k]) + "</p>" : ""))
+      (d.overview.ko ? "<p>" + esc(d.overview.ko) + "</p>" : "") +
+      [
+        ["en", "English summary"],
+        ["characters", "주요 인물"],
+        ["situation", "장면을 볼 때"],
+      ]
+        .filter(([k]) => d.overview[k])
+        .map(([k, label]) =>
+          readingRow(label, "<p>" + esc(d.overview[k]) + "</p>"),
+        )
         .join("") +
-      d.limitations.map((t) => '<p class="note">' + esc(t) + "</p>").join("") +
-      sourceList(d, d.overview.sources) +
+      readingRow(
+        "근거와 확인 범위",
+        d.limitations
+          .map((t) => '<p class="note">' + esc(t) + "</p>")
+          .join("") + sourceList(d, d.overview.sources),
+      ) +
       "</article>" +
       viewingGuide(id, d);
   else if (tab === "sources")
     panel =
       '<section class="study-item"><h2>Sources</h2>' +
-      sourceList(
-        d,
-        d.sources.map((s) => s.id),
-      ) +
+      d.sources
+        .map((s) =>
+          readingRow(
+            s.title + (s.status === "checked" ? " · 확인" : " · 접근 제한"),
+            "<p>" + esc(s.locator) + "</p>" + link(s.url, "출처 열기 ↗"),
+          ),
+        )
+        .join("") +
       "</section>";
   else if (tab === "quiz") panel = quiz(d, id);
-  else if (tab === "vocabulary")
-    panel = "<h2>Vocabulary</h2>" + vocabularyList(items, id);
   else
     panel =
       "<h2>" +
       esc(tabs.find((t) => t[0] === tab)?.[1] || "Study notes") +
       "</h2>" +
-      studyIndex(items) +
-      (items.map((i) => study(i, d)).join("") ||
-        empty("확인된 자료가 아직 없습니다."));
+      entryList(items, id);
   return (
     '<div class="eyebrow accent">' +
     esc(seriesName(d)) +
@@ -996,12 +1019,6 @@ document.addEventListener("click", (e) => {
   if (!el) return;
   const op = el.dataset.op,
     v = el.dataset.v;
-  if (op === "jump") {
-    const target = document.getElementById("study-" + v);
-    target?.focus({ preventScroll: true });
-    target?.scrollIntoView({ block: "start" });
-    return;
-  }
   if (op === "audio") {
     audio(v);
     return;
@@ -1032,7 +1049,13 @@ document.addEventListener("click", (e) => {
   }
   if (op === "answer") {
     const [j, k] = v.split(",");
-    formAnswers[route()[1] + ":" + j] = Number(k);
+    const episodeId = route()[1];
+    formAnswers[episodeId + ":" + j] = Number(k);
+    el.closest(".quiz").querySelector(".feedback").textContent = quizFeedback(
+      library.episodes[episodeId].quiz[Number(j)],
+      Number(k),
+    );
+    return;
   }
   render();
 });

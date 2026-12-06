@@ -224,6 +224,19 @@ def validate_coverage(doc):
         sum(bool(i.get("figure")) for i in culture) >= 2,
         "Add two visual background exercises",
     )
+    for label, kinds, minimum in (
+        ("expressions", {"idiom", "expression", "phrasal-verb", "collocation"}, 5),
+        ("pragmatics", {"pragmatics"}, 3),
+        ("humor", {"humor"}, 2),
+        ("word formation", {"prefix", "suffix", "root", "morphology"}, 3),
+        ("pronunciation", {"pronunciation"}, 5),
+        ("grammar", {"grammar"}, 3),
+        ("speaking", {"speaking"}, 3),
+    ):
+        require(
+            sum(i["kind"] in kinds and bool(i["notes"]) for i in items) >= minimum,
+            f"Develop {minimum} {label} entries with explanatory notes",
+        )
     require(
         len({q["prompt"].strip() for q in doc["quiz"]}) >= 10,
         "Add ten distinct retrieval questions",

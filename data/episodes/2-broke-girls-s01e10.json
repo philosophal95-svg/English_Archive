@@ -1,0 +1,3691 @@
+{
+  "schema_version": 1,
+  "series": "2-broke-girls",
+  "season": 1,
+  "episode": 10,
+  "title": "And the Very Christmas Thanksgiving",
+  "overview": {
+    "status": "verified",
+    "sources": [
+      "tvdb",
+      "wiki",
+      "opening",
+      "mixer"
+    ],
+    "ko": "추수감사절이 다가오자 맥스와 캐럴라인은 제빵에 쓸 믹서를 보러 간다. 백화점 가격표는 두 사람이 살 수 있는 것과 사고 싶은 것의 차이를 드러낸다. 두 사람은 돈을 더 벌기 위해 매장의 산타 행사에서 일한다. 아버지를 만나고 싶은 캐럴라인의 기대와 새 역할을 맡은 맥스의 반응은 연말에 대한 두 사람의 처음 태도를 흔든다.",
+    "en": "As Thanksgiving approaches, a shopping trip puts a mixer out of the roommates’ reach. They take department-store holiday jobs to make extra money. The work brings Max an unexpected role, while Caroline has to face a holiday that feels very different from the ones she remembers.",
+    "characters": "맥스와 캐럴라인은 같은 물건을 사고 싶어 하지만 가격표를 읽는 습관과 연말의 기억이 다르다. 캐럴라인에게는 아버지를 만날 수 있을지가, 맥스에게는 매장에서 어떤 역할을 맡게 되는지가 중요해진다.",
+    "situation": "대화를 들을 때 손님으로 쓰는 돈과 직원으로 버는 돈을 나눠 보자. 같은 백화점이 두 역할을 연결한다."
+  },
+  "limitations": [
+    "영어 대조는 공개 듣기 교재 두 발췌문과 회차 줄거리까지다. 장면의 시간 코드와 배우의 발음·억양은 확인하지 못했다. 예문과 상황별 연습은 자체 작성했고 재생 버튼은 합성 음성이다."
+  ],
+  "sources": [
+    {
+      "id": "wordnet",
+      "title": "Princeton WordNet 3.0 · lexical database",
+      "url": "https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/wordnet.zip",
+      "locator": "data.noun, data.verb, data.adj · 각 표제어의 synset 번호 참조",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "cmu",
+      "title": "Carnegie Mellon Pronouncing Dictionary",
+      "url": "https://github.com/cmusphinx/cmudict/blob/master/cmudict.dict",
+      "locator": "미국식 표제어 발음. ARPAbet을 넓은 IPA로 전사.",
+      "status": "checked",
+      "kind": "pronunciation"
+    },
+    {
+      "id": "tvdb",
+      "title": "TheTVDB 회차 자료 · 보존본",
+      "url": "https://github.com/pipiobjo/mbb-showcase/blob/a6c8968f7c8d398940a857c6274410e5ac44e52c/src/test/resources/248741.xml",
+      "locator": "Series 248741 · episode 4202750 · first aired 2011-11-21 · Overview",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "wiki",
+      "title": "Wikipedia contributors · List of 2 Broke Girls episodes (보존본)",
+      "url": "https://github.com/maximz/Photon/blob/71d2fbc7e85adddefc969375ca95983a61aa0ad4/wikipedia/1396144344/List_of_2_Broke_Girls_episodes.html",
+      "locator": "Season 1 · 10 · And the Very Christmas Thanksgiving · episode summary",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "opening",
+      "title": "沪江英语 · 2 Broke Girls S01E10 · 연말 지출과 계절의 기억",
+      "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2013/12/31/22-03.json",
+      "locator": "기사 p557259 · S01E10 영어 발췌 단락 · 방송사 공식 자막과 대조하지 않음",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "mixer",
+      "title": "沪江英语 · 2 Broke Girls S01E10 · 백화점 믹서 가격 대화",
+      "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2015/08/19/16-50.json",
+      "locator": "기사 p596441 · S01E10 영어 발췌 단락 · 방송사 공식 자막과 대조하지 않음",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "holidays",
+      "title": "5 U.S.C. § 6103 · 미국 연방 공휴일",
+      "url": "https://github.com/lexifina/united-states-law/blob/532120c0425bbfcb70b8233dc0a05da626f3741f/title-5/6103.md",
+      "locator": "(a) Thanksgiving Day, Christmas Day · 날짜 기준",
+      "status": "checked",
+      "kind": "culture"
+    },
+    {
+      "id": "layaway",
+      "title": "Open Dictionary · layaway",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/l/a/y/a/w/a/y/_.json",
+      "locator": "etymologies[0] · description 및 nouns[0], 미국·캐나다 소매 거래 의미",
+      "status": "checked",
+      "kind": "dictionary"
+    }
+  ],
+  "items": [
+    {
+      "kind": "vocabulary",
+      "lemma": "afford",
+      "pos": "verb",
+      "sense": "wn30-02744451-v",
+      "priority": 1,
+      "meaning_en": "To have enough money for something.",
+      "meaning_ko": "살 형편이 되다",
+      "ipa": "/əˈfɔrd/",
+      "register": "Neutral",
+      "context": "믹서가 마음에 드는지보다 두 사람의 구매 여력이 문제다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · afford",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "can afford 뒤에 물건이나 to부정사가 온다. expensive는 물건의 가격 평가다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02744451-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can we afford to replace the oven now?",
+          "ko": "우리가 지금 오븐을 교체할 형편이 될까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "afford",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "mixer",
+      "pos": "noun",
+      "sense": "wn30-03775199-n",
+      "priority": 1,
+      "meaning_en": "A kitchen tool for combining ingredients.",
+      "meaning_ko": "반죽 등을 섞는 조리 기구",
+      "ipa": "/ˈmɪksɚ/",
+      "register": "Neutral",
+      "context": "컵케이크를 만드는 두 사람에게 필요한 장비다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · mixers",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "blender는 주로 칼날로 재료를 간다. 복수 어미 /z/를 들어 보자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03775199-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "This mixer can handle a double batch.",
+          "ko": "이 믹서는 두 배 분량도 반죽할 수 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "mixer",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "pout",
+      "pos": "verb",
+      "sense": "wn30-00034758-v",
+      "priority": 1,
+      "meaning_en": "To push out the lower lip in displeasure.",
+      "meaning_ko": "입술을 삐죽 내밀다",
+      "ipa": "/paʊt/",
+      "register": "Neutral",
+      "context": "캐럴라인은 원하는 물건을 얻던 과거를 말 대신 몸짓으로 설명한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · pout",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "frown은 보통 이마나 눈썹에, pout는 입에 초점이 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00034758-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She pouted when the shop closed early.",
+          "ko": "가게가 일찍 문을 닫자 그녀는 입을 삐죽였다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "pout",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "purchase",
+      "pos": "verb",
+      "sense": "wn30-02207206-v",
+      "priority": 1,
+      "meaning_en": "To acquire something by paying for it.",
+      "meaning_ko": "구매하다",
+      "ipa": "/ˈpɝtʃəs/",
+      "register": "Neutral",
+      "context": "과거의 소비 습관을 말하는 수동태가 누가 돈을 냈는지 흐린다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · purchased",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "buy보다 거래나 결과를 강조하는 격식 있는 말이다. purchased 끝은 /st/로 이어진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02207206-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The tickets were purchased online.",
+          "ko": "표는 온라인으로 구매했어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "purchase",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stuff",
+      "pos": "verb",
+      "sense": "wn30-01524871-v",
+      "priority": 1,
+      "meaning_en": "To push something firmly into a space.",
+      "meaning_ko": "좁은 곳에 쑤셔 넣다",
+      "ipa": "/stʌf/",
+      "register": "Neutral",
+      "context": "맥스의 과장된 응수에서 물건을 바지 안에 밀어 넣는 동작이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · stuff",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "put보다 공간이 좁고 동작이 거칠다. 뒤에 목적어와 방향이 오는지 듣자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01524871-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I stuffed the receipts into my pocket.",
+          "ko": "영수증들을 주머니에 쑤셔 넣었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stuff",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stuff",
+      "pos": "noun",
+      "sense": "wn30-13251154-n",
+      "priority": 1,
+      "meaning_en": "Personal things considered together.",
+      "meaning_ko": "소지품, 가지고 있는 것들",
+      "ipa": "/stʌf/",
+      "register": "Neutral",
+      "context": "끝부분의 your stuff는 동작에서 소유물 이야기로 바뀌는 단서다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · stuff",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "불가산이므로 물건 여러 개여도 your stuffs라고 하지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13251154-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Keep your stuff under the table.",
+          "ko": "네 물건은 테이블 밑에 두렴.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stuff",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "department store",
+      "pos": "noun",
+      "sense": "wn30-03176763-n",
+      "priority": 1,
+      "meaning_en": "A large retailer with separate sections for different goods.",
+      "meaning_ko": "부문별 매장이 있는 백화점",
+      "ipa": "/dɪˈpɑrtmənt stɔr/",
+      "register": "Neutral",
+      "context": "캐럴라인은 큰 매장이면 선택 폭이 넓고 가격도 나을 거라고 기대했다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · department store",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "mall은 여러 점포가 모인 시설이고 department store는 그 안에 들어갈 수도 있는 한 소매점이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03176763-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The department store has a kitchenware floor.",
+          "ko": "그 백화점에는 주방용품 층이 있어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "department store",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "price",
+      "pos": "noun",
+      "sense": "wn30-13303315-n",
+      "priority": 1,
+      "meaning_en": "The amount a buyer must pay.",
+      "meaning_ko": "물건을 사는 데 필요한 금액",
+      "ipa": "/praɪs/",
+      "register": "Neutral",
+      "context": "가격을 일일이 확인하는 행동 자체가 캐럴라인에게 낯설다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · prices",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "prize는 상이다. prices에서는 /sɪz/가 들린다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13303315-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Compare the prices before you choose a size.",
+          "ko": "크기를 고르기 전에 가격을 비교해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "price",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "point",
+      "pos": "verb",
+      "sense": "wn30-00923793-v",
+      "priority": 1,
+      "meaning_en": "To identify something by directing a finger toward it.",
+      "meaning_ko": "손가락으로 가리키다",
+      "ipa": "/pɔɪnt/",
+      "register": "Neutral",
+      "context": "물건을 가리키는 행동이 과거에는 구매를 시작하는 신호였다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · point",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "point at은 대상을, point out은 상대가 모르던 사실을 알려 주는 행동을 강조한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00923793-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Point to the model you want to try.",
+          "ko": "써 보고 싶은 모델을 가리켜 주세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "point",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "version",
+      "pos": "noun",
+      "sense": "wn30-05840650-n",
+      "priority": 1,
+      "meaning_en": "A variant of something with a recognizable resemblance.",
+      "meaning_ko": "조금 다른 판, 변형",
+      "ipa": "/ˈvɝʒən/",
+      "register": "Neutral",
+      "context": "맥스는 비슷한 구매 경험을 말할 듯 시작했다가 완전히 다른 처지를 드러낸다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · version",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "my version은 같은 사건에 대한 내 설명일 수도, 내 환경에서의 대응물일 수도 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-05840650-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Our version of a vacation was a day at the lake.",
+          "ko": "우리 식 휴가는 호수에서 하루 보내는 거였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "version",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "steak",
+      "pos": "noun",
+      "sense": "wn30-07657903-n",
+      "priority": 1,
+      "meaning_en": "A thick cut of meat.",
+      "meaning_ko": "두툼하게 자른 고기, 스테이크",
+      "ipa": "/steɪk/",
+      "register": "Neutral",
+      "context": "값비싼 고기를 예로 들어 과장된 쇼핑담을 만든다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · steaks",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "stake와 소리가 같다. 식료품을 가리키는 상황이 뜻을 가른다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07657903-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We shared a steak and ordered two salads.",
+          "ko": "우리는 스테이크를 나눠 먹고 샐러드를 두 개 시켰어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "steak",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "spoon",
+      "pos": "noun",
+      "sense": "wn30-04284002-n",
+      "priority": 1,
+      "meaning_en": "A utensil with a small bowl at the end of a handle.",
+      "meaning_ko": "숟가락",
+      "ipa": "/spun/",
+      "register": "Neutral",
+      "context": "믹서를 찾다가 가장 단순한 도구가 등장해 기대가 꺾인다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · spoon",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "a spoon은 도구이고 a spoonful은 한 숟갈 분량이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04284002-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The spoon costs less than the mixing bowl.",
+          "ko": "숟가락이 믹싱 볼보다 싸.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "spoon",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "better",
+      "pos": "adjective",
+      "sense": "wn30-00230335-a",
+      "priority": 1,
+      "meaning_en": "More favorable than something else.",
+      "meaning_ko": "더 나은, 더 유리한",
+      "ipa": "/ˈbɛtɚ/",
+      "register": "Neutral",
+      "context": "prices가 주어일 때 구매자가 기대하는 방향은 대개 더 낮은 쪽이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · better",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "better pay라면 일하는 사람에게 더 높은 보수가 유리하다. 숫자가 움직이는 방향을 따져 보자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00230335-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can you offer a better price for two?",
+          "ko": "두 개 사면 가격을 좀 더 좋게 해 주실 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "better",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "usually",
+      "pos": "adverb",
+      "sense": "wn30-00106921-a",
+      "priority": 1,
+      "meaning_en": "Under ordinary circumstances.",
+      "meaning_ko": "대개, 보통은",
+      "ipa": "/ˈjuʒuəli/",
+      "register": "Neutral",
+      "context": "한 번의 구매를 이야기하다가 반복되던 습관으로 시점이 바뀐다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · usually",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "always보다 예외를 허용한다. 여러 음절이 짧게 이어질 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00106921-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I usually wait for the winter sale.",
+          "ko": "나는 보통 겨울 세일까지 기다려.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "usually",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "guess",
+      "pos": "verb",
+      "sense": "wn30-00631737-v",
+      "priority": 1,
+      "meaning_en": "To suppose something without full certainty.",
+      "meaning_ko": "아마 …인 것 같다",
+      "ipa": "/ɡɛs/",
+      "register": "Neutral",
+      "context": "자기 습관을 설명하면서 주장을 한 발 물린다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · guess",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "Guess what은 맞혀 보라는 유도이고 I guess는 진술의 확신을 낮춘다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00631737-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I guess I never checked the total.",
+          "ko": "내가 총액을 한 번도 안 봤던 것 같아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "guess",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "look",
+      "pos": "verb",
+      "sense": "wn30-02130524-v",
+      "priority": 1,
+      "meaning_en": "To direct one's attention with the eyes.",
+      "meaning_ko": "의식해서 보다, 살피다",
+      "ipa": "/lʊk/",
+      "register": "Neutral",
+      "context": "가격표를 보는 습관이 있는지가 두 사람을 가른다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · looking",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "look at 뒤에는 대상이 필요하지만 see는 전치사 없이 지각 결과를 말한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02130524-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Look at the price per ounce.",
+          "ko": "온스당 가격을 봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "look",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "clear",
+      "pos": "verb",
+      "sense": "wn30-02289134-v",
+      "priority": 1,
+      "meaning_en": "For a payment to pass through the banking process.",
+      "meaning_ko": "수표 결제가 처리되다",
+      "ipa": "/klɪr/",
+      "register": "Neutral",
+      "context": "결혼식 관련 돈을 빗대는 농담에서 cleared가 사건의 시점을 정한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · cleared",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "clear가 맑다는 형용사일 때와 달리 여기서는 수표가 주어인 동사다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02289134-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We waited until the check cleared.",
+          "ko": "우리는 수표 결제가 처리될 때까지 기다렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "clear",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "check",
+      "pos": "noun",
+      "sense": "wn30-13381734-n",
+      "priority": 1,
+      "meaning_en": "A written instruction to a bank to pay money.",
+      "meaning_ko": "은행에 지급을 지시하는 수표",
+      "ipa": "/tʃɛk/",
+      "register": "Neutral",
+      "context": "식당 계산서라는 익숙한 뜻을 고르면 뒤의 cleared와 연결이 끊긴다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · check",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "미국식 check는 영국식 cheque에 해당한다. 식당에서는 계산서를 가리키기도 한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13381734-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Mail the check to the office.",
+          "ko": "수표를 사무실로 보내 주세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "check",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "snap",
+      "pos": "verb",
+      "sense": "wn30-00355670-v",
+      "priority": 1,
+      "meaning_en": "To shut suddenly with a short sharp movement.",
+      "meaning_ko": "딱 소리 나게 닫히다",
+      "ipa": "/snæp/",
+      "register": "Neutral",
+      "context": "지갑이 닫히는 모습이 소비를 줄이는 행동을 눈앞에 그리게 한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · snap",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "close보다 빠르고 단호하다. snap at a person은 벌컥 쏘아붙인다는 다른 뜻이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00355670-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The case snapped shut in my hand.",
+          "ko": "케이스가 내 손에서 딱 닫혔다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "snap",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "wallet",
+      "pos": "noun",
+      "sense": "wn30-04548362-n",
+      "priority": 1,
+      "meaning_en": "A small case for money and cards.",
+      "meaning_ko": "지갑",
+      "ipa": "/ˈwɑlət/",
+      "register": "Neutral",
+      "context": "사람들이 지출을 조심한다는 의미를 지갑의 움직임으로 표현한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · wallets",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "wallet은 물건이고 budget은 쓸 수 있는 돈의 계획이나 한도다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04548362-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My wallet is in my other coat.",
+          "ko": "지갑이 다른 코트 안에 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "wallet",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "fur",
+      "pos": "noun",
+      "sense": "wn30-03404149-n",
+      "priority": 1,
+      "meaning_en": "A garment made from animal fur.",
+      "meaning_ko": "모피 옷",
+      "ipa": "/fɝ/",
+      "register": "Neutral",
+      "context": "복수형이 겨울에 꺼내 입는 옷들을 가리킨다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · furs",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "재료인 fur는 흔히 불가산이다. her furs는 옷으로 셀 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03404149-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The costume shop keeps its furs upstairs.",
+          "ko": "의상 가게는 모피 옷을 위층에 보관해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "fur",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "spice",
+      "pos": "verb",
+      "sense": "wn30-02192570-v",
+      "priority": 1,
+      "meaning_en": "To flavor food or drink with spices.",
+      "meaning_ko": "향신료를 넣다",
+      "ipa": "/spaɪs/",
+      "register": "Neutral",
+      "context": "음료에서 spiced가 어떤 향이 나는지 꾸며 준다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · spiced",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "spicy는 매운맛으로도 해석된다. spiced는 향신료를 넣었다는 조리 방식에 가깝다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02192570-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We spiced the cider with cinnamon.",
+          "ko": "사과 음료에 계피를 넣어 향을 냈어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "spice",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "pumpkin",
+      "pos": "noun",
+      "sense": "wn30-07735510-n",
+      "priority": 1,
+      "meaning_en": "A large round squash often used as food.",
+      "meaning_ko": "호박",
+      "ipa": "/ˈpʌmpkɪn/",
+      "register": "Neutral",
+      "context": "호박 음료를 떠올리는 장면은 가을을 특정 소비 습관과 연결한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · pumpkin",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "pumpkin이 메뉴 이름에 있다고 실제 재료의 비율까지 알 수는 없다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07735510-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The bakery sells pumpkin bread in October.",
+          "ko": "그 빵집은 10월에 호박빵을 팔아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "pumpkin",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "latte",
+      "pos": "noun",
+      "sense": "wn30-07920222-n",
+      "priority": 1,
+      "meaning_en": "A drink made with espresso and milk.",
+      "meaning_ko": "우유를 넣은 에스프레소 음료",
+      "ipa": "/ˈlɑteɪ/",
+      "register": "Neutral",
+      "context": "가을 음료의 이름을 빠르게 나열하는 대목이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · lattes",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "영어에서 첫 음절에 강세가 있다. 복수형 끝은 /z/다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07920222-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I ordered a small latte with no syrup.",
+          "ko": "시럽 없는 작은 라테를 주문했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "latte",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "paint",
+      "pos": "noun",
+      "sense": "wn30-03875218-n",
+      "priority": 1,
+      "meaning_en": "A colored substance applied to a surface.",
+      "meaning_ko": "페인트, 물감",
+      "ipa": "/peɪnt/",
+      "register": "Neutral",
+      "context": "모피 옷을 세탁소로 가져가는 이유를 설명하는 구체적인 얼룩이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · paint",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "paint는 물질이고 stain은 그 물질이 남긴 자국이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03875218-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can you get blue paint out of wool?",
+          "ko": "울에 묻은 파란 페인트를 뺄 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "paint",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "pile",
+      "pos": "noun",
+      "sense": "wn30-07961480-n",
+      "priority": 1,
+      "meaning_en": "A heap of things lying together.",
+      "meaning_ko": "쌓여 있는 더미",
+      "ipa": "/paɪl/",
+      "register": "Neutral",
+      "context": "낙엽 더미는 풍성한 가을 풍경을 떠올리게 해 뒤의 반전을 준비한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · pile",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "a pile of leaves는 한 무더기다. piles of work는 많은 양을 비유한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07961480-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "There was a pile of scarves by the door.",
+          "ko": "문 옆에 목도리가 한 무더기 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "pile",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "leaf",
+      "pos": "noun",
+      "sense": "wn30-13152742-n",
+      "priority": 1,
+      "meaning_en": "A flat plant part that typically grows from a stem.",
+      "meaning_ko": "나뭇잎",
+      "ipa": "/lif/",
+      "register": "Neutral",
+      "context": "발췌문에는 복수 leaves가 등장한다. 동사 leave로 들으면 더미의 내용물이 사라진다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · leaves",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "leaf의 /f/가 복수 leaves에서는 /v/가 된다. a pile of가 명사를 예고한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13152742-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One leaf stuck to my shoe.",
+          "ko": "나뭇잎 하나가 신발에 붙었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "leaf",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "used",
+      "pos": "adjective",
+      "sense": "wn30-01640482-a",
+      "priority": 1,
+      "meaning_en": "Having already been used by someone.",
+      "meaning_ko": "이미 사용한",
+      "ipa": "/juzd/",
+      "register": "Neutral",
+      "context": "발견한 물건 앞에서 단순한 소품을 불쾌한 대상으로 바꾼다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · used",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "used + 명사의 끝은 /zd/다. 과거 습관 used to는 흔히 /justə/로 들린다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01640482-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I put the used cups on a tray.",
+          "ko": "사용한 컵을 쟁반에 올렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "used",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "condom",
+      "pos": "noun",
+      "sense": "wn30-03088164-n",
+      "priority": 1,
+      "meaning_en": "A protective sheath used as a contraceptive or barrier.",
+      "meaning_ko": "콘돔",
+      "ipa": "/ˈkɑndəm/",
+      "register": "Neutral",
+      "context": "낭만적인 가을 추억 대신 예상 밖의 물건을 제시하는 어두운 농담이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · condom",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "단어 자체는 표준 명칭이다. 사용하던 물건을 떠올리게 하는 맥락이 불쾌감을 만든다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03088164-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The health class discussed how condoms work.",
+          "ko": "보건 수업에서 콘돔의 원리를 다뤘어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "condom",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "realize",
+      "pos": "verb",
+      "sense": "wn30-00591115-v",
+      "priority": 1,
+      "meaning_en": "To recognize a fact or situation mentally.",
+      "meaning_ko": "상황을 깨닫다",
+      "ipa": "/ˈriəˌlaɪz/",
+      "register": "Neutral",
+      "context": "선물 비용을 깨닫는 순간부터 지출 태도가 바뀐다는 예측이다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · realize",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "realize a dream은 꿈을 실현하다라는 별도 뜻이다. 뒤에 간접의문문이 오면 무엇을 깨달았는지 듣자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00591115-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I didn't realize how much shipping would cost.",
+          "ko": "배송비가 얼마나 들지 몰랐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "realize",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "spend",
+      "pos": "verb",
+      "sense": "wn30-02267060-v",
+      "priority": 1,
+      "meaning_en": "To pay money for something.",
+      "meaning_ko": "돈을 쓰다",
+      "ipa": "/spɛnd/",
+      "register": "Neutral",
+      "context": "선물에 들어갈 비용이 두 사람의 소득 전망과 이어진다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · spend",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "spend money on gifts와 spend time wrapping gifts를 구별하자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02267060-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We spent less on gifts this year.",
+          "ko": "우리는 올해 선물에 돈을 덜 썼어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "spend",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "gift",
+      "pos": "noun",
+      "sense": "wn30-13265011-n",
+      "priority": 1,
+      "meaning_en": "Something given without a payment in return.",
+      "meaning_ko": "선물",
+      "ipa": "/ɡɪft/",
+      "register": "Neutral",
+      "context": "각 가정의 선물 지출을 설명한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · gifts",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "gift receipt는 받는 사람이 교환할 때 쓸 영수증이다. gifted는 재능 있다는 뜻도 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13265011-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Keep the gift receipt in the box.",
+          "ko": "교환용 영수증을 상자 안에 두세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "gift",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "wedding",
+      "pos": "noun",
+      "sense": "wn30-07452074-n",
+      "priority": 1,
+      "meaning_en": "The event at which a couple gets married.",
+      "meaning_ko": "결혼식",
+      "ipa": "/ˈwɛdɪŋ/",
+      "register": "Neutral",
+      "context": "결혼식과 수표를 나란히 언급하는 것이 유명인에 대한 농담의 방향을 정한다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · wedding",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "wedding은 행사, marriage는 결혼 관계다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07452074-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The wedding was small, but the reception was crowded.",
+          "ko": "결혼식은 작았지만 피로연은 붐볐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "wedding",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "Thanksgiving",
+      "pos": "noun",
+      "sense": "wn30-15201116-n",
+      "priority": 1,
+      "meaning_en": "The US holiday on the fourth Thursday of November.",
+      "meaning_ko": "미국 추수감사절",
+      "ipa": "/ˌθæŋksˈɡɪvɪŋ/",
+      "register": "Neutral",
+      "context": "추수감사절이 다가올 때 이미 크리스마스 일이 시작되는 시간 차를 잡아 준다.",
+      "attestation": "episode",
+      "evidence": "듣기 교재 영어 단락 · thanksgiving",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "give thanks는 감사를 표하는 행위다. 명절 이름은 대문자로 시작한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-15201116-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Are you working on Thanksgiving?",
+          "ko": "추수감사절 당일에도 일해?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "thanksgiving",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "earn",
+      "pos": "verb",
+      "sense": "wn30-02289295-v",
+      "priority": 3,
+      "meaning_en": "To receive money for work.",
+      "meaning_ko": "일해서 돈을 벌다",
+      "ipa": "/ɝn/",
+      "register": "Neutral",
+      "context": "두 사람이 백화점에서 추가로 일하는 목적을 소개한다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · earn",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "win은 대회나 운에 따른 획득, earn은 투입한 노동을 강조한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02289295-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She earns extra cash wrapping gifts.",
+          "ko": "그녀는 선물 포장을 하며 돈을 더 벌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "earn",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "extra",
+      "pos": "adjective",
+      "sense": "wn30-00048858-a",
+      "priority": 3,
+      "meaning_en": "Added to what is already available.",
+      "meaning_ko": "추가의",
+      "ipa": "/ˈɛkstrə/",
+      "register": "Neutral",
+      "context": "원래 수입에 보태는 돈이 필요하다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · extra",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "extra money는 추가 수입이나 여윳돈, extra charge는 추가로 내야 할 돈이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00048858-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One extra shift will cover the deposit.",
+          "ko": "한 번 더 근무하면 예약금을 낼 수 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "extra",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "enthusiastic",
+      "pos": "adjective",
+      "sense": "wn30-00885695-a",
+      "priority": 3,
+      "meaning_en": "Showing strong interest and excitement.",
+      "meaning_ko": "열성적인, 기대에 찬",
+      "ipa": "/ɪnˌθuziˈæstɪk/",
+      "register": "Neutral",
+      "context": "캐럴라인이 초반에 명절을 반기는 태도다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · enthusiastic",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "enthusiastic about 뒤에 기대하는 대상을 밝힌다. optimistic은 결과를 좋게 예상한다는 뜻이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00885695-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He's enthusiastic about the holiday display.",
+          "ko": "그는 명절 매장 장식에 무척 열성적이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "enthusiastic",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cynical",
+      "pos": "adjective",
+      "sense": "wn30-02463582-a",
+      "priority": 3,
+      "meaning_en": "Inclined to distrust people's motives or dismiss their ideals.",
+      "meaning_ko": "냉소적인",
+      "ipa": "/ˈsɪnɪkəl/",
+      "register": "Neutral",
+      "context": "줄거리에서 맥스의 처음 태도를 요약하는 말이다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · cynical",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "skeptical은 증거가 부족해 의심하는 태도다. cynical에는 동기나 이상을 낮춰 보는 기색이 더해진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02463582-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I'm skeptical about the cost, not cynical about the idea.",
+          "ko": "비용을 의심하는 거지 그 생각 자체를 냉소적으로 보진 않아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cynical",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "promote",
+      "pos": "verb",
+      "sense": "wn30-02397637-v",
+      "priority": 3,
+      "meaning_en": "To assign someone a higher position.",
+      "meaning_ko": "더 높은 역할로 올리다",
+      "ipa": "/prəˈmoʊt/",
+      "register": "Neutral",
+      "context": "맥스가 매장에서 산타 부인 역할을 받는 전환점이다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · promoted",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "promote an event는 홍보하다, promote a worker는 승진시키다. 목적어를 듣자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02397637-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They promoted her to team leader.",
+          "ko": "그들은 그녀를 팀장으로 승진시켰어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "promote",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "childhood",
+      "pos": "noun",
+      "sense": "wn30-15147097-n",
+      "priority": 3,
+      "meaning_en": "The period of life when someone is a child.",
+      "meaning_ko": "어린 시절",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "register": "Neutral",
+      "context": "캐럴라인이 현재의 명절을 해석하는 기준은 예전의 기억이다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · childhood",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "childish는 유치하다는 평가고 childhood는 시기다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-15147097-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The smell brought back a childhood memory.",
+          "ko": "그 냄새가 어린 시절 기억 하나를 떠올리게 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "childhood",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "hope",
+      "pos": "noun",
+      "sense": "wn30-07511733-n",
+      "priority": 3,
+      "meaning_en": "A particular expectation that something desired might happen.",
+      "meaning_ko": "특정한 기대, 바람",
+      "ipa": "/hoʊp/",
+      "register": "Neutral",
+      "context": "캐럴라인은 아버지를 만날 수 있기를 바란다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · hopes",
+      "notes": [
+        {
+          "title": "쓰임과 구별",
+          "body": "a plan은 계획, a hope는 실현되지 않을 수도 있는 바람이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07511733-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her hope of getting Sunday off faded.",
+          "ko": "일요일에 쉴 수 있다는 기대가 희미해졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "hope",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "layaway",
+      "pos": "noun",
+      "sense": "retail-deferred-pickup",
+      "priority": 1,
+      "meaning_en": "A purchase arrangement in which a seller holds the item while the customer pays for it over time.",
+      "meaning_ko": "완납할 때까지 가게에 물건을 맡겨 두는 구매 방식",
+      "ipa": "/ˈleɪəˌweɪ/",
+      "register": "US retail",
+      "context": "5달러짜리 숟가락도 오랫동안 나눠 내야 한다는 과장이 농담의 핵심이다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · on layaway",
+      "notes": [
+        {
+          "title": "비슷한 거래",
+          "body": "신용 구매는 물건을 먼저 받을 수 있지만 전형적인 layaway에서는 완납 후 받는다. 요금·취소 조건은 가게마다 다를 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could you hold the coat on layaway?",
+          "ko": "이 코트를 완납할 때까지 맡겨 두는 방식으로 살 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "layaway",
+      "audio_basis": "general-us",
+      "sources": [
+        "layaway",
+        "mixer"
+      ]
+    },
+    {
+      "kind": "scene",
+      "lemma": "Shopping as a memory test",
+      "pos": "scene",
+      "sense": "shopping-as-a-memory-test",
+      "priority": 2,
+      "meaning_en": "Comparing prices turns into a comparison of past lives.",
+      "meaning_ko": "가격표 앞에서 드러나는 두 가지 과거",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 전에는 가리키기만 해도 누군가 물건을 사 줬다고 회상한다. 맥스도 자기 방식이 있었다고 받아 시작하지만 그 말이 가리키는 어린 시절은 전혀 다르다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · point / pout / version",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "둘이 공유하는 몸짓은 point다. 뒤따르는 동사와 누가 물건값을 내는지를 들으면 경제적 처지의 차이가 선명해진다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "At my house, pointing at a toy just meant it went on a list.",
+          "ko": "우리 집에서는 장난감을 가리켜 봤자 목록에 적는다는 뜻이었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "At my house, pointing at a toy just meant it went on a list.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "The five-dollar spoon",
+      "pos": "scene",
+      "sense": "the-five-dollar-spoon",
+      "priority": 1,
+      "meaning_en": "A cheap alternative makes the original purchase feel even less attainable.",
+      "meaning_ko": "가격은 내려가는데 굴욕은 커지는 반전",
+      "ipa": "",
+      "register": "Informal",
+      "context": "믹서를 살 형편이 안 된다는 말 끝에 숟가락이 등장한다. 숟가락도 몇 년씩 갚자는 과장이 덧붙으면서 웃음 뒤에 실망이 남는다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · spoon / layaway",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "표면상 대안 제시는 협조처럼 보인다. 필요한 기능을 잃고 지불 기간이 터무니없이 길어지는 지점에서 빈정거림을 알아차릴 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "At this rate we'll have to save up for the measuring cup.",
+          "ko": "이대로라면 계량컵 살 돈부터 모아야겠네.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "At this rate we'll have to save up for the measuring cup.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "Two memories of fall",
+      "pos": "scene",
+      "sense": "two-memories-of-fall",
+      "priority": 2,
+      "meaning_en": "The same season cues very different memories.",
+      "meaning_ko": "가을의 감각에서 각자의 생활사로",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인의 음료와 겨울옷 이야기는 구매와 관리의 기억에 가깝다. 맥스는 낙엽 더미의 뜻밖의 발견으로 그 분위기를 끊는다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · for me / pile",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "For me로 자기 경험을 대비시키면 앞사람의 기억이 거짓이라고 반박하지 않고도 전혀 다른 생활을 제시할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "For me, November smelled like the bus station, not cinnamon.",
+          "ko": "내게 11월은 계피보다 버스 터미널 냄새에 가까웠어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "For me, November smelled like the bus station, not cinnamon.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "Changing costumes, changing expectations",
+      "pos": "scene",
+      "sense": "changing-costumes-changing-expectations",
+      "priority": 2,
+      "meaning_en": "The two holiday outlooks shift for different reasons.",
+      "meaning_ko": "배역과 가족 소식이 명절의 의미를 바꾸다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "줄거리에서 맥스는 산타 부인 역할로 올라가고 캐럴라인은 아버지를 만나려던 기대가 꺾인다. 매장에서 받는 인정과 가족의 부재가 서로 다른 방향으로 작용한다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · hopes of seeing her father / Mrs. Claus",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "두 전환점을 단순히 한 사람은 행복하고 다른 사람은 불행하다고 옮기면 원인을 놓친다. because로 각각의 변화를 설명해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The work was the same, but the new role made her feel seen.",
+          "ko": "일은 같았지만 새 역할 덕분에 인정받는 기분이 들었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The work was the same, but the new role made her feel seen.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "culture",
+      "lemma": "Santaland as a workplace",
+      "pos": "culture",
+      "sense": "santaland-as-a-workplace",
+      "priority": 1,
+      "meaning_en": "A department store stages a holiday world through paid roles.",
+      "meaning_ko": "손님에게는 산타 마을, 직원에게는 일터",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "elves는 세계관 안에서는 산타의 조수지만 이 회차의 백화점에서는 임금을 받고 맡는 배역이다. Mrs. Claus도 맥스의 가족관계가 아니라 연기할 역할이다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · elves / Mrs. Claus",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "work as 뒤에는 일하는 자격이, play 뒤에는 배역이 올 수 있다. 일자리를 얻었다는 정보와 이야기 속 관계를 분리한다."
+        },
+        {
+          "title": "시청 단서",
+          "body": "누가 의상을 관리하고 누가 산타를 보러 기다리는지 나누면, 아이에게는 마법처럼 보이는 공간의 노동이 보인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She works at the store and plays an elf on weekends.",
+          "ko": "그녀는 그 매장에서 일하고 주말에는 요정 역할을 맡아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "She works at the store and plays an elf on weekends.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "tvdb"
+      ],
+      "figure": {
+        "layout": "scene",
+        "title": "산타 행사장을 누구의 눈으로 보나",
+        "caption": "학습을 위해 그린 가상 백화점이다. 실제 촬영장 배치와 무관하다.",
+        "panels": [
+          {
+            "label": "왼쪽 직원",
+            "value": "work as elves",
+            "detail": "의상은 일하는 동안 맡은 역할을 표시한다.",
+            "pin": {
+              "x": 20,
+              "y": 61
+            }
+          },
+          {
+            "label": "가운데 의자",
+            "value": "play a role",
+            "detail": "산타라는 인물이 있어야 행사가 진행된다는 기대를 만든다.",
+            "pin": {
+              "x": 60,
+              "y": 34
+            }
+          },
+          {
+            "label": "오른쪽 손님",
+            "value": "wait in line",
+            "detail": "같은 공간이 직원에게는 일터이고 아이에게는 산타를 만날 곳이다.",
+            "pin": {
+              "x": 85,
+              "y": 59
+            }
+          }
+        ],
+        "question": "여기서 promoted는 물건 광고와 배역 변화 중 어느 쪽일까?",
+        "answer": "승진·역할 변경이다. 맥스가 다른 인물을 연기하도록 배정된다는 줄거리와 일치한다.",
+        "image": "holiday-counter.webp"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Thanksgiving on the retail calendar",
+      "pos": "culture",
+      "sense": "thanksgiving-on-the-retail-calendar",
+      "priority": 2,
+      "meaning_en": "The Thanksgiving date and a store's Christmas season belong to different calendars.",
+      "meaning_ko": "11월인데 이미 크리스마스인 이유",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "미국 추수감사절은 11월 넷째 목요일이고 크리스마스는 12월 25일이다. 가게는 실제 기념일보다 먼저 관련 상품과 행사를 준비할 수 있다. 2011년 11월 21일 첫 방송은 그해 추수감사절 사흘 전이다.",
+      "attestation": "synopsis",
+      "evidence": "10화 회차 정보 · 2011-11-21 / Santaland",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "holiday season은 하루짜리 공휴일보다 넓다. 휴일 이름을 안다고 모든 소매점이 문을 닫는지도 결정되지 않는다."
+        },
+        {
+          "title": "날짜를 셀 때",
+          "body": "2011년 11월 목요일은 3·10·17·24일이다. ‘넷째’는 28일 또는 마지막 날이라는 뜻이 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The store started its Christmas display before Thanksgiving.",
+          "ko": "가게는 추수감사절 전에 크리스마스 전시를 시작했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The store started its Christmas display before Thanksgiving.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tvdb",
+        "holidays"
+      ],
+      "figure": {
+        "layout": "sequence",
+        "title": "2011년 달력 겹쳐 읽기",
+        "caption": "방송일·명절 날짜를 나타낸다. 극 중 정확한 근무일은 확인되지 않았다.",
+        "panels": [
+          {
+            "label": "11월 21일",
+            "value": "월요일",
+            "detail": "미국 첫 방송일",
+            "pin": null
+          },
+          {
+            "label": "11월 24일",
+            "value": "넷째 목요일",
+            "detail": "2011년 미국 추수감사절",
+            "pin": null
+          },
+          {
+            "label": "12월 25일",
+            "value": "크리스마스",
+            "detail": "백화점의 산타 테마가 겨냥하는 명절",
+            "pin": null
+          }
+        ],
+        "question": "제목에 두 명절이 함께 들어가는 게 왜 자연스러울까?",
+        "answer": "추수감사절을 앞둔 인물들이 크리스마스를 준비하는 백화점에서 일을 시작하기 때문이다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Layaway and the five-dollar spoon",
+      "pos": "culture",
+      "sense": "layaway-and-the-five-dollar-spoon",
+      "priority": 1,
+      "meaning_en": "Layaway separates the decision to buy from the day of collection.",
+      "meaning_ko": "결제·보관·수령 순서로 이해하는 숟가락 농담",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가격이 큰 물건에 쓸 법한 방법을 숟가락에 적용하면서 농담이 생긴다. 단순히 카드 할부로 번역하면 지금 물건을 들고 갈 수 있는지의 차이가 사라진다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · on layaway",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "금액뿐 아니라 소유·보관의 순서가 중요하다. 처음 낸 돈이 물건을 즉시 가져갈 권리를 뜻하는지는 거래 조건을 확인해야 한다."
+        },
+        {
+          "title": "계산 연습",
+          "body": "예시로 60달러 상품에 15달러씩 네 번 내면 세 번 낸 시점의 잔액은 15달러다. 작품 속 계약 조건을 나타내지는 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I paid the deposit, but the coat stays here until Friday.",
+          "ko": "예약금을 냈지만 금요일까지 코트는 여기 둬.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I paid the deposit, but the coat stays here until Friday.",
+      "audio_basis": "general-us",
+      "sources": [
+        "layaway",
+        "mixer"
+      ],
+      "figure": {
+        "layout": "ledger",
+        "title": "같은 60달러 물건, 언제 가져갈까?",
+        "caption": "세금·수수료를 생략한 자체 계산 예시. 업체별 조건은 다르다.",
+        "panels": [
+          {
+            "label": "즉시 구매",
+            "value": "60달러 지급",
+            "detail": "계산을 마치고 오늘 물건을 가져간다.",
+            "pin": null
+          },
+          {
+            "label": "layaway 시작",
+            "value": "15달러 지급",
+            "detail": "잔액은 45달러. 가게가 물건을 보관한다.",
+            "pin": null
+          },
+          {
+            "label": "세 번 더 납부",
+            "value": "잔액 0달러",
+            "detail": "누적 60달러를 완납해 물건을 받는다.",
+            "pin": null
+          }
+        ],
+        "question": "작은 숟가락도 몇 년 뒤에야 받자고 하면 어떤 효과가 날까?",
+        "answer": "오랜 저축이 필요할 만한 물건과 소액 주방도구 사이의 규모 차이가 두 사람의 빠듯함을 과장한다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "The check as a punch line",
+      "pos": "culture",
+      "sense": "the-check-as-a-punch-line",
+      "priority": 2,
+      "meaning_en": "A check clearing supplies a financial turning point for a celebrity joke.",
+      "meaning_ko": "유명인 농담을 해석하는 데 필요한 수표 상식",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "미국식 check에는 식당 계산서와 수표 뜻이 함께 있다. 이 대목은 결혼과 돈의 결부를 비꼬기 위해 수표 결제 시점을 쓴다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · wedding check cleared",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "금융 표현이 농담 속에 있어도 연예인의 실제 수입이나 사생활이 확인된 것은 아니다. 누구의 평가인지 맥스의 화법에 묶어 듣는다."
+        },
+        {
+          "title": "시간 접속사",
+          "body": "after 뒤에 오는 사건이 먼저 끝난다. 결제 이후 태도가 바뀌었다고 암시하는 순서가 비꼼을 만든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He waited for the check to clear before placing the order.",
+          "ko": "그는 수표 결제가 처리되기를 기다렸다가 주문했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "He waited for the check to clear before placing the order.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "opening"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "check 앞뒤 단어로 뜻 고르기",
+        "caption": "자체 비교 예문을 압축한 표. 농담의 금융 의미를 구별한다.",
+        "panels": [
+          {
+            "label": "식당",
+            "value": "ask for the check",
+            "detail": "손님이 계산서를 요청한다.",
+            "pin": null
+          },
+          {
+            "label": "은행",
+            "value": "the check cleared",
+            "detail": "수표 결제가 처리됐다.",
+            "pin": null
+          },
+          {
+            "label": "확인",
+            "value": "check the total",
+            "detail": "동사로 합계를 점검하라고 한다.",
+            "pin": null
+          }
+        ],
+        "question": "한국어 자막에서 ‘계산이 끝났다’만 보이면 무엇을 놓칠까?",
+        "answer": "물건값 계산 전반이 아니라 실제 돈이 처리된 시점을 일부러 찍었다는 비꼼을 놓치게 된다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "A wardrobe as a class signal",
+      "pos": "culture",
+      "sense": "a-wardrobe-as-a-class-signal",
+      "priority": 2,
+      "meaning_en": "A recurring wardrobe ritual can signal material comfort.",
+      "meaning_ko": "모피를 ‘꺼내 입는 계절’이라는 기억",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "복수 furs와 세탁소를 오가는 번거로움은 캐럴라인에게 사치품 관리가 한때 일상이었음을 보여 준다. 맞은편 인물의 가을 기억에는 관리할 옷장이 등장하지 않는다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · winter furs / red peta paint",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "PETA와 빨간 페인트는 이 화자가 덧붙이는 모피 반대 맥락의 농담이다. 해당 단체가 실제 특정 옷을 훼손했다는 사건 기록으로 읽으면 안 된다."
+        },
+        {
+          "title": "듣기 단서",
+          "body": "bring out은 보관하던 옷을 꺼내는 일, get paint out은 묻은 것을 제거하는 일이다. 같은 out을 같은 한국어로 옮기지 말자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her winter routine included taking two coats to the cleaner's.",
+          "ko": "그녀의 겨울 일과에는 코트 두 벌을 세탁소에 맡기는 일이 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Her winter routine included taking two coats to the cleaner's.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "똑같이 out이 들리는 두 동작",
+        "caption": "옷과 얼룩 가운데 무엇이 움직이는지를 비교한다.",
+        "panels": [
+          {
+            "label": "옷장 → 바깥",
+            "value": "bring the coats out",
+            "detail": "옷을 보관하던 곳에서 꺼낸다.",
+            "pin": null
+          },
+          {
+            "label": "옷감 → 바깥",
+            "value": "get the paint out",
+            "detail": "옷에 묻은 페인트를 제거한다.",
+            "pin": null
+          }
+        ],
+        "question": "두 번째 문장에서 밖으로 나가는 것은 코트일까, 얼룩일까?",
+        "answer": "페인트다. 코트를 들고 세탁소를 나오는 동작이 아니라 얼룩이 제거되는 결과를 말한다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "be used to + -ing",
+      "pos": "expression",
+      "sense": "be-used-to-ing",
+      "priority": 1,
+      "meaning_en": "A state of familiarity, followed by a noun or an -ing form.",
+      "meaning_ko": "어떤 행동에 익숙하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인이 가격을 보는 데 익숙하지 않다는 순간과 맥스가 상대의 물건 앞에서 가난하게 느끼는 데 익숙하다는 순간이 서로 울린다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · used to looking / used to being",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "used to buy는 예전에 샀다는 과거 습관이다. be의 유무와 다음 단어가 동사원형인지 확인하자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I'm used to buying tools secondhand.",
+          "ko": "난 도구를 중고로 사는 데 익숙해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I'm used to buying tools secondhand.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "There has to be…",
+      "pos": "expression",
+      "sense": "there-has-to-be",
+      "priority": 2,
+      "meaning_en": "The speaker insists that something must exist.",
+      "meaning_ko": "분명 …가 있을 거야",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "살 만한 믹서가 반드시 하나쯤은 있을 것이라는 기대를 표현한다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · there has to be",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "You have to…는 의무를 줄 수 있다. There has to be…는 존재를 강하게 추론한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "There has to be a cheaper model online.",
+          "ko": "온라인에 더 싼 모델이 분명 있을 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "There has to be a cheaper model online.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "look the other way",
+      "pos": "expression",
+      "sense": "look-the-other-way",
+      "priority": 2,
+      "meaning_en": "To look elsewhere, sometimes deliberately overlooking something.",
+      "meaning_ko": "다른 쪽을 보거나 못 본 척하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스의 묘사에서는 누군가 다른 방향을 보는 틈이 중요하다. 고의로 묵인하는 뜻까지 있는지는 주체와 이야기 흐름에 달렸다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · look the other way",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "look away는 시선을 떼는 행동, overlook은 문제를 간과하거나 눈감는 행동이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The clerk looked the other way when the dog came in.",
+          "ko": "개가 들어오자 점원이 모른 척 다른 쪽을 봤다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The clerk looked the other way when the dog came in.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "a lot of money",
+      "pos": "expression",
+      "sense": "a-lot-of-money",
+      "priority": 2,
+      "meaning_en": "An amount the speaker considers substantial.",
+      "meaning_ko": "감당하기엔 큰돈",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "믹서의 절대 가격을 말하지 않아도 자기 예산에 비해 크다는 판단을 전한다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · a lot of money",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "a lot of choices의 lot은 수량을, a lot of money에서는 금액을 크게 평가한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That's a lot of money for a hand tool.",
+          "ko": "손도구치고는 큰돈이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "That's a lot of money for a hand tool.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "collocation",
+      "lemma": "put something on layaway",
+      "pos": "collocation",
+      "sense": "put-something-on-layaway",
+      "priority": 2,
+      "meaning_en": "To arrange for a store to hold an item while it is paid for.",
+      "meaning_ko": "예약금을 걸고 완납할 때까지 맡겨 두다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가격 이야기가 할부 기간에 대한 과장으로 넘어가는 연결부다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · put it on layaway",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "on sale은 할인 중, on hold는 보류·보관 중이다. 두 표현 모두 분할 납부를 보장하지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can I put this bicycle on layaway?",
+          "ko": "이 자전거를 완납할 때까지 맡겨 두고 나눠 낼 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Can I put this bicycle on layaway?",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "layaway"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "as soon as",
+      "pos": "expression",
+      "sense": "as-soon-as",
+      "priority": 2,
+      "meaning_en": "The second event follows the first with little delay.",
+      "meaning_ko": "…하는 즉시",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "명절 지출을 깨닫는 순간 사람들이 지갑을 닫을 것이라는 예측을 잇는다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · as soon as",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "as long as는 조건이나 지속 기간이다. 뒤 절에 곧 일어날 일을 말해도 현재형을 쓸 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "As soon as I get paid, I'll place the order.",
+          "ko": "급여를 받자마자 주문할게.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "As soon as I get paid, I'll place the order.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "get something out",
+      "pos": "phrasal verb",
+      "sense": "get-something-out",
+      "priority": 2,
+      "meaning_en": "To succeed in removing a substance from where it is lodged.",
+      "meaning_ko": "묻은 것을 빼내다, 제거하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "겨울옷을 입는 기억이 빨간 페인트 자국을 빼는 번거로움으로 이어진다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · get the red peta paint out",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "get out of a coat는 코트를 벗는 것이고 get paint out of a coat는 페인트를 제거하는 것이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "How do I get wax out of this sleeve?",
+          "ko": "이 소매에서 왁스를 어떻게 빼지?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "How do I get wax out of this sleeve?",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "How much did you think…?",
+      "pos": "pragmatics",
+      "sense": "how-much-did-you-think",
+      "priority": 1,
+      "meaning_en": "A factual question can also flag a mismatch in expectations.",
+      "meaning_ko": "예상 가격을 묻는 말에 실린 놀람",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "상대가 살 수 없다고 하자 얼마일 거라고 생각했는지 되묻는다. 예상과 현실의 거리가 이미 대화에 깔려 있다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · how much did you think",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "친구에게는 놀람이지만 고객에게는 무지하다는 면박처럼 들릴 수 있다. 예산을 조율하려면 What range did you have in mind?가 초점을 앞으로 옮긴다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "What price range did you have in mind?",
+          "ko": "생각해 두신 가격대가 어떻게 되세요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "What price range did you have in mind?",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Around your stuff",
+      "pos": "pragmatics",
+      "sense": "around-your-stuff",
+      "priority": 2,
+      "meaning_en": "A contrast of reference points changes the emotional meaning of poor.",
+      "meaning_ko": "같은 가난도 비교 대상이 바뀌면 다르게 느껴진다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스는 남이 가진 물건 곁에서 느끼는 가난과 자신이 필요한 물건 앞에서 느끼는 결핍을 구분한다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · around your stuff / stuff that I want",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "대조의 핵심은 your와 I want다. 둘 다 돈이 없다는 식으로만 줄이면 상실감의 이유가 사라진다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I can skip a luxury bag. Skipping the tools I need hurts.",
+          "ko": "명품 가방은 지나칠 수 있어. 필요한 도구를 포기하는 게 아프지.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I can skip a luxury bag. Skipping the tools I need hurts.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "An answer too literal",
+      "pos": "pragmatics",
+      "sense": "an-answer-too-literal",
+      "priority": 2,
+      "meaning_en": "A reply can exploit an unstated condition of a question.",
+      "meaning_ko": "질문의 조건을 일부만 만족시키는 응수",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스가 내놓은 숟가락은 ‘우리가 살 수 있는 것’에는 맞지만 ‘우리가 찾는 믹서’에는 맞지 않는다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · spoon",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "상대가 요구한 물건의 범주를 빼면 문법상 대답이 되어도 실용적으로는 도움이 안 된다. 해결책이 필요한 상대에게는 대안을 명시하자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We can afford the bowl, but it won't do the mixing.",
+          "ko": "볼은 살 수 있지만 그게 반죽을 해 주진 않아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We can afford the bowl, but it won't do the mixing.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "For me",
+      "pos": "pragmatics",
+      "sense": "for-me",
+      "priority": 2,
+      "meaning_en": "A viewpoint marker allows a sharp contrast without a direct contradiction.",
+      "meaning_ko": "같은 주제에서 내 경험으로 관점을 바꾸기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "부드러운 도입 뒤에 맥스가 거친 기억을 놓아 충격이 커진다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · for me",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "I disagree였다면 상대의 기억이 틀렸다고 할 수 있다. For me는 그 기억과 다른 경험도 진짜라고 말할 공간을 만든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "For me, holidays meant working the late shift.",
+          "ko": "나에게 명절은 늦게까지 근무한다는 뜻이었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "For me, holidays meant working the late shift.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "Wallets and celebrity innuendo",
+      "pos": "humor",
+      "sense": "wallets-and-celebrity-innuendo",
+      "priority": 2,
+      "meaning_en": "One comparative links spending restraint with a crude suggestion about intimacy.",
+      "meaning_ko": "지갑이 닫히는 동작에서 성적 암시로",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "지갑이 닫힌다는 경제 비유에 유명인의 다리와 결혼 수표가 붙는다. 돈이 들어온 뒤 성적 친밀감을 거둔다는 암시로 비교가 급격히 거칠어진다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · wallets / legs / check cleared",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "우스움은 같은 ‘닫힘’에 돈과 신체라는 두 영역이 걸리는 데 있다. 실제 사생활을 안다는 말이 아니며 직장 동료나 특정인을 두고 재사용하면 모욕적이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My wallet shuts faster than the store doors on a holiday.",
+          "ko": "명절에 가게 문 닫는 것보다 내 지갑이 더 빨리 닫혀.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "My wallet shuts faster than the store doors on a holiday.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "A pile of leaves",
+      "pos": "humor",
+      "sense": "a-pile-of-leaves",
+      "priority": 2,
+      "meaning_en": "A pleasant seasonal image sets up a deliberately unpleasant reveal.",
+      "meaning_ko": "가을 향수의 결말을 불쾌한 물건으로 바꾸기",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "낙엽에 뛰어드는 즐거운 동작을 먼저 떠올리게 한 뒤 사용한 콘돔이라는 뜻밖의 물건을 발견한다. 성적 행위를 직접 묘사하지 않아도 그 흔적을 떠올리게 한다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · pile of leaves / used condom",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "중의어보다 기대 위반이 웃음의 장치다. 어린이·손님 앞이나 식사 자리에서 사용하면 청자의 불쾌감이 더 클 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I jumped into the leaves and found last week's soggy sandwich.",
+          "ko": "낙엽 속에 뛰어들었더니 지난주에 버린 눅눅한 샌드위치가 나오더라.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I jumped into the leaves and found last week's soggy sandwich.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "Financing a spoon",
+      "pos": "humor",
+      "sense": "financing-a-spoon",
+      "priority": 2,
+      "meaning_en": "A tiny price paired with years of payments signals hyperbole.",
+      "meaning_ko": "5달러에 몇 년을 붙이는 규모의 과장",
+      "ipa": "",
+      "register": "Informal",
+      "context": "‘우리가 살 수 있느냐’는 진지한 물음에 장기 납부를 꺼낸다. 두 사람의 예산 상황을 웃음과 좌절 양쪽으로 읽게 한다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · spoon / few years",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "자기 상황을 과장하면 자조가 되지만 남의 구매력을 같은 방식으로 말하면 조롱이 된다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "At these prices I'll need a savings plan for the napkins.",
+          "ko": "이 가격이면 냅킨 살 돈도 적금 들어야겠어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "At these prices I'll need a savings plan for the napkins.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "layaway"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "lay away → layaway",
+      "pos": "word formation",
+      "sense": "lay-away-layaway",
+      "priority": 2,
+      "meaning_en": "A verb phrase gives rise to a one-word retail noun.",
+      "meaning_ko": "구동사에서 거래 방식 이름으로",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "동사와 방향어가 한 단어 명사가 되면서 보관·납부 방식이라는 특정 뜻을 갖게 됐다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · layaway",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "사전은 역사적 출발을 동사구 lay away로 적는다. 현대 문장에서 on layaway는 명사 자리다. lay의 과거형 laid도 구별하자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The store has a layaway plan.",
+          "ko": "그 가게에는 완납 후 수령하는 제도가 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The store has a layaway plan.",
+      "audio_basis": "general-us",
+      "sources": [
+        "layaway",
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "suffix",
+      "lemma": "-er in mixer",
+      "pos": "suffix",
+      "sense": "er-in-mixer",
+      "priority": 2,
+      "meaning_en": "An agent or instrument suffix can name a device.",
+      "meaning_ko": "동작을 하는 기계 이름 만들기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "mix에 -er가 붙은 mixer는 여기서는 섞는 기계다. 같은 형태라도 행위자가 사람일 필요는 없다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · mixers",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "baker는 굽는 사람, toaster는 굽는 기계다. 단어의 끝 철자만 보고 모든 -er를 이 접미사로 쪼개면 안 된다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The slicer is next to the mixer.",
+          "ko": "슬라이서는 믹서 옆에 있어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The slicer is next to the mixer.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "leaf → leaves",
+      "pos": "word formation",
+      "sense": "leaf-leaves",
+      "priority": 2,
+      "meaning_en": "Some nouns alternate between /f/ and /v/ in the plural.",
+      "meaning_ko": "복수형에서 자음까지 달라지는 명사",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "낙엽 더미를 표현할 때 leaves의 /vz/를 한 덩어리로 들어야 leaf를 복원할 수 있다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · leaves",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "elf와 elves도 같은 교체를 보이지만 roof의 보통 복수 roofs에는 그대로 /f/가 남는다. 모든 단어에 적용되는 규칙은 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Two leaves landed near the store elves.",
+          "ko": "나뭇잎 두 장이 매장 요정들 근처에 떨어졌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Two leaves landed near the store elves.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wiki",
+        "cmu"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "suffix",
+      "lemma": "-hood in childhood",
+      "pos": "suffix",
+      "sense": "hood-in-childhood",
+      "priority": 2,
+      "meaning_en": "A noun-forming suffix can designate a period or condition.",
+      "meaning_ko": "시기·상태를 나타내는 명사 만들기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "child는 사람, childhood는 그 사람의 생애 중 어린 시기를 가리킨다. 소중한 기억이 성인이 된 지금의 기대를 만든다.",
+      "attestation": "synopsis",
+      "evidence": "10화 줄거리 · childhood",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "adulthood에서도 생애 시기, parenthood에서는 부모라는 상태가 중심이다. 현대 단어의 구조에 대한 분석이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The photo reminded her of childhood.",
+          "ko": "그 사진은 그녀에게 어린 시절을 떠올리게 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The photo reminded her of childhood.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Can we afford it?",
+      "pos": "pronunciation",
+      "sense": "can-we-afford-it",
+      "priority": 2,
+      "meaning_en": "The modal may reduce before the stressed verb.",
+      "meaning_ko": "약한 can과 강세가 실린 afford 듣기",
+      "ipa": "/kən wi əˈfɔrd ɪt/",
+      "register": "Neutral",
+      "context": "믹서 구매 상황에서 긍정 의문문으로 바꾼 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "can의 모음이 약해지면 /kən/처럼 들린다. 부정은 앞뒤 뜻과 강조도 함께 잡자."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "FORD에만 박수를 친 뒤 처음 두 단어를 짧게 붙인다. afford와 it 사이에 모음을 덧붙이지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Can we return it?",
+          "ko": "이거 반품할 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Can we afford it?",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "How much did you think?",
+      "pos": "pronunciation",
+      "sense": "how-much-did-you-think",
+      "priority": 2,
+      "meaning_en": "Adjacent /d/ and /j/ may merge into an affricate.",
+      "meaning_ko": "did you의 자음이 합쳐지는 소리",
+      "ipa": "/haʊ mʌtʃ dɪd ju θɪŋk/",
+      "register": "Neutral",
+      "context": "기대 가격을 묻는 질문의 앞부분을 연습한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "또박또박 읽은 did you와 이어 읽은 [dɪdʒə]를 비교한다. 합쳐져도 과거 표지는 남는다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "먼저 did와 you를 나눠 읽고 didja처럼 연결한 뒤 think를 강하게 붙인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Where did you look?",
+          "ko": "어디를 찾아봤어?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "How much did you think?",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "A pile of leaves",
+      "pos": "pronunciation",
+      "sense": "a-pile-of-leaves",
+      "priority": 2,
+      "meaning_en": "A weak preposition links two content words.",
+      "meaning_ko": "pile을 강조하고 of를 가볍게 잇기",
+      "ipa": "/ə paɪl əv livz/",
+      "register": "Informal · potentially offensive",
+      "context": "가을 추억을 여는 명사구다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "of를 /ʌv/처럼 강하게 읽을 때만 기다리면 놓치기 쉽다. 끝의 /vz/에는 모음을 추가하지 않는다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "PILE과 LEAVES에 두 박자를 치고 그 사이에 of를 끼운다. 다음에는 leaves와 leaf를 번갈아 녹음한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A pile of clothes.",
+          "ko": "옷 한 무더기.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "A pile of leaves",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "When the check cleared",
+      "pos": "pronunciation",
+      "sense": "when-the-check-cleared",
+      "priority": 2,
+      "meaning_en": "Adjacent consonants can have little audible release.",
+      "meaning_ko": "끝 자음이 겹칠 때 단어 경계 찾기",
+      "ipa": "/wɛn ðə tʃɛk klɪrd/",
+      "register": "Neutral",
+      "context": "수표 결제라는 사건을 새 문장으로 연습한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "check의 /k/와 cleared의 /k/ 사이에 한국어 ‘으’를 넣으면 한 박자가 늘어난다. cleared 끝은 /d/다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "check에서 입을 멈춘 뒤 같은 혀 위치에서 cleared를 시작한다. 마지막 /d/를 덧음절 없이 붙인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The clock stopped.",
+          "ko": "시계가 멈췄다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "When the check cleared",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "There has to be a way",
+      "pos": "pronunciation",
+      "sense": "there-has-to-be-a-way",
+      "priority": 2,
+      "meaning_en": "The /z/ of has may devoice and to may reduce to /tə/.",
+      "meaning_ko": "has to의 무성음과 약한 to 듣기",
+      "ipa": "/ðɛr hæs tə bi ə weɪ/",
+      "register": "Neutral",
+      "context": "존재를 강하게 추론하는 말을 일상 예문으로 옮겼다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "has 뒤 /z/가 to의 무성 자음 앞에서 /s/처럼 들릴 수 있다. 축약을 별도 단어로 외우지 말자."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "has to를 [hæstə]로 묶고 WAY에 초점을 둔다. 다음에는 BUS로 바꿔 같은 리듬을 유지한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "There has to be a bus.",
+          "ko": "분명 버스가 있을 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "There has to be a way",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "I thought they would be cheaper",
+      "pos": "pronunciation",
+      "sense": "i-thought-they-would-be-cheaper",
+      "priority": 2,
+      "meaning_en": "A thought group can put the contrastive accent on the final adjective.",
+      "meaning_ko": "생각의 경계와 문장 강세",
+      "ipa": "/aɪ θɔt ðeɪ wəd bi ˈtʃipɚ/",
+      "register": "Neutral",
+      "context": "가격이 낮을 줄 알았다는 말로 바꿔 연습한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "they would가 they’d로 줄면 would의 모음이 사라진다. CHEAP에 강조가 실리면 예상했던 가격 차이가 남는다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "먼저 I thought / they would be cheaper로 끊는다. 다음에는 they’d be로 줄이고 cheaper를 길게 한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I thought it would be lighter.",
+          "ko": "그게 더 가벼울 줄 알았어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I thought they would be cheaper",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "How much did you think they'd be?",
+      "pos": "grammar",
+      "sense": "how-much-did-you-think-they-d-be",
+      "priority": 2,
+      "meaning_en": "A wh-question can ask about a value inside an embedded clause.",
+      "meaning_ko": "큰 질문 안쪽에서는 평서문 어순",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "겉절은 did you think, 속절은 they would be다. 가격을 묻는 how much는 문장 맨 앞으로 나와 있다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · how much did you think",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "속절까지 would they be로 다시 도치하지 않는다. they'd 다음에 원형 be가 오므로 여기의 'd는 would다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "How long did you think it would take?",
+          "ko": "얼마나 오래 걸릴 줄 알았어?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "How long did you think it would take?",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "It's purchased",
+      "pos": "grammar",
+      "sense": "it-s-purchased",
+      "priority": 2,
+      "meaning_en": "A passive can background the person paying for an item.",
+      "meaning_ko": "행위자를 생략한 수동태",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "물건을 가리키고 표정을 지으면 구매가 끝난다는 묘사에서 사 주는 사람은 문법적으로 빠진다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · it's purchased",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "I buy it으로 바꾸면 화자가 직접 돈을 낸다는 정보가 들어가 원래의 계층 묘사가 달라진다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She chooses the gift, and it's delivered the next day.",
+          "ko": "그녀가 선물을 고르면 다음 날 배송돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "She chooses the gift, and it's delivered the next day.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "A mixer we can afford",
+      "pos": "grammar",
+      "sense": "a-mixer-we-can-afford",
+      "priority": 1,
+      "meaning_en": "An object relative may omit that in speech and writing.",
+      "meaning_ko": "목적격 관계사가 생략된 수식절",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "mixer 뒤에 곧바로 we가 나와도 새로운 독립문이 시작된 것이 아니다. afford의 목적어 자리가 앞의 mixer와 이어진다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · a mixer here we can afford",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "a mixer that works에서는 that이 주어라서 같은 방식으로 지울 수 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Show me a coat I can wash at home.",
+          "ko": "집에서 세탁할 수 있는 코트를 보여 주세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Show me a coat I can wash at home.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "As soon as + present",
+      "pos": "grammar",
+      "sense": "as-soon-as-present",
+      "priority": 2,
+      "meaning_en": "A time clause can use the present to locate an anticipated event.",
+      "meaning_ko": "미래를 내다보는 시간절의 현재형",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "돈이 얼마나 들지 사람들이 깨닫는 때를 접속사가 연결한다. 접속사 뒤에 will이 없다고 늘 과거 이야기는 아니다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · as soon as people realize",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "주절은 문맥에 따라 예측이나 일반적 경향을 말한다. as soon as 뒤 절만 따로 번역하지 말고 두 사건의 순서를 정한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "As soon as the store opens, we'll ask about the mixer.",
+          "ko": "가게가 열리자마자 믹서에 대해 물어볼 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "As soon as the store opens, we'll ask about the mixer.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Name a price range",
+      "pos": "speaking",
+      "sense": "name-a-price-range",
+      "priority": 1,
+      "meaning_en": "Give a limit and ask for an option inside it.",
+      "meaning_ko": "예산을 밝히고 대안을 요청하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가게 직원과 손님 역할을 나눈다. 손님은 상한액과 용도 한 가지를 말하고, 직원은 새 제품과 중고 제품 중 하나를 권한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What feature would you give up to stay under budget? 가격을 낮추면 포기할 기능을 because로 설명해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I can spend up to sixty dollars. Do you have a smaller mixer?",
+          "ko": "60달러까지 쓸 수 있어요. 더 작은 믹서가 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I can spend up to sixty dollars. Do you have a smaller mixer?",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Clarify pickup terms",
+      "pos": "speaking",
+      "sense": "clarify-pickup-terms",
+      "priority": 2,
+      "meaning_en": "Ask when money and goods change hands.",
+      "meaning_ko": "결제 전에 수령 조건 확인하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "예약 구매를 설명하는 점원에게 첫 납부액과 수령일을 따로 질문한다. 한꺼번에 묻고 둘 중 하나를 놓치지 않도록 한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "How would you check whether you get the deposit back? 취소 시 돌려받을 금액을 영어로 확인해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "If I pay the deposit today, when can I take it home?",
+          "ko": "오늘 예약금을 내면 언제 집에 가져갈 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "If I pay the deposit today, when can I take it home?",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Compare two holiday memories",
+      "pos": "speaking",
+      "sense": "compare-two-holiday-memories",
+      "priority": 2,
+      "meaning_en": "Acknowledge one experience before offering a different one.",
+      "meaning_ko": "상대의 추억을 부정하지 않고 나의 기억 말하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "한 사람은 명절을 기대하고 한 사람은 근무 때문에 힘들어한다. 같은 날에 양쪽 경험이 있었음을 살려 답한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What detail would help someone picture your holiday shift? 냄새·소리·시간 가운데 하나를 골라 두 문장으로 말한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That sounds lovely. For me, December meant closing the shop late.",
+          "ko": "정말 좋았겠다. 내게 12월은 늦게 가게 문을 닫는 때였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "That sounds lovely. For me, December meant closing the shop late.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Offer a different role",
+      "pos": "speaking",
+      "sense": "offer-a-different-role",
+      "priority": 2,
+      "meaning_en": "Explain a job change and invite a response.",
+      "meaning_ko": "새 역할을 제안하면서 상대의 선택권 남기기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "백화점 팀장이 행사를 맡은 동료에게 다른 역할을 제안하는 상황으로 응용한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "How would you turn the offer down without sounding uninterested? 불가능한 시간과 대신 가능한 시간을 말해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Would you like to lead the afternoon shift? We can discuss the hours first.",
+          "ko": "오후 근무를 이끌어 보실래요? 먼저 시간부터 상의해도 돼요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Would you like to lead the afternoon shift? We can discuss the hours first.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "idiom",
+      "lemma": "tighten one's belt",
+      "pos": "idiom",
+      "sense": "tighten-one-s-belt",
+      "priority": 1,
+      "meaning_en": "To live more frugally when resources are limited.",
+      "meaning_ko": "소비를 줄이고 절약하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "지갑이 닫힌다는 대목을 특정인의 신체에 빗대지 않고 바꿔 말하는 주제 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "WordNet 3.0 동사 02268704. 사람에 따라 our belts, my belt로 바꾼다. 의복 자체가 화제라면 문자 그대로도 해석할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We tightened our belts so we could replace the mixer.",
+          "ko": "믹서를 바꾸려고 우리는 생활비를 줄였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We tightened our belts so we could replace the mixer.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "opening"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "high-end",
+      "pos": "expression",
+      "sense": "high-end",
+      "priority": 2,
+      "meaning_en": "High-end positions a product near the premium end of its market.",
+      "meaning_ko": "제품군에서 고급·고가에 속하는",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "대화의 첫 단서다. 캐럴라인이 고른 믹서가 같은 종류의 제품 중에서도 비싼 층에 속한다는 설명이다.",
+      "attestation": "episode",
+      "evidence": "믹서 교재 · high-end mixers",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "expensive는 구매자가 느끼는 높은 가격, high-end는 시장에서의 위치를 말한다. 고급형이 세일 중일 수도 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The high-end model has a larger bowl.",
+          "ko": "고급형에는 더 큰 볼이 달려 있어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The high-end model has a larger bowl.",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "bring something out",
+      "pos": "phrasal verb",
+      "sense": "bring-something-out",
+      "priority": 2,
+      "meaning_en": "To take a stored object out where it can be seen or used.",
+      "meaning_ko": "보관하던 물건을 꺼내다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 계절이 바뀌면 겨울 모피를 꺼내던 습관을 말한다. 같은 대목의 get the paint out과 목적어가 다르다.",
+      "attestation": "episode",
+      "evidence": "연말 교재 · bringing my winter furs out",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "bring out의 다른 뜻으로 신제품을 출시한다는 용법도 있다. 거대 기업이 신모델을 내는지, 개인이 옷을 꺼내는지 주어와 목적어를 함께 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "When the frost comes, we bring the heavy coats out.",
+          "ko": "서리가 내리면 우리는 두꺼운 코트를 꺼내.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "When the frost comes, we bring the heavy coats out.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Point, pout, and purchase",
+      "pos": "pronunciation",
+      "sense": "point-pout-and-purchase",
+      "priority": 2,
+      "meaning_en": "Alliteration makes a sequence of actions stand out.",
+      "meaning_ko": "연속된 /p/와 동작 셋 듣기",
+      "ipa": "/pɔɪnt paʊt ən ˈpɝtʃəs/",
+      "register": "Neutral",
+      "context": "세 동작을 원형으로 재구성한 연습이다. 교재의 마지막 동사는 수동태라서 실제 지불 주체가 빠진다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "point의 /ɔɪ/와 pout의 /aʊ/를 들으면 비슷한 자음 사이에서도 행동을 분리할 수 있다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "point와 pout의 모음만 크게 번갈아 읽는다. 세 동작을 한 호흡에 이어 말하며 강세에서만 책상을 두드려 본다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Point to the price and pause.",
+          "ko": "가격을 가리키고 잠시 멈춰.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Point, pout, and purchase",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer"
+      ],
+      "figure": null
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "vocabulary",
+      "prompt": "백화점의 믹서를 두고 afford가 묻는 것은?",
+      "choices": [
+        "재고가 있는가",
+        "살 형편이 되는가",
+        "제품이 튼튼한가"
+      ],
+      "answer": 1,
+      "explanation": "감당할 수 있는지를 구매자의 돈과 연결한다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "I'm used to ___ prices before I buy.",
+      "choices": [
+        "comparing",
+        "compare",
+        "compared"
+      ],
+      "answer": 0,
+      "explanation": "be used to의 to는 전치사라서 동명사를 취한다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "How much did you think…?가 곤란한 손님에게 면박처럼 들릴 수 있는 이유는?",
+      "choices": [
+        "숫자를 말해서",
+        "예상 가격이 비현실적이었다는 평가를 암시해서",
+        "미래형이어서"
+      ],
+      "answer": 1,
+      "explanation": "이미 가격 충격이 드러난 상황에서는 상대의 예상 자체를 문제 삼는 질문이 된다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "layaway로 사면서 일반적으로 물건을 받는 때는?",
+      "choices": [
+        "첫 문의 직후",
+        "예약금을 내기 전",
+        "대금을 다 낸 뒤"
+      ],
+      "answer": 2,
+      "explanation": "가게가 물건을 보관하고 나중에 인도하는 거래다.",
+      "audio": ""
+    },
+    {
+      "kind": "reorder",
+      "prompt": "올바른 간접절 어순을 고르세요.",
+      "choices": [
+        "How much did you think they would be?",
+        "How much you did think would they be?",
+        "How much did you think would they be?"
+      ],
+      "answer": 0,
+      "explanation": "겉절에서 did가 도치되고 속절은 they would be 순서를 유지한다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성을 듣고 처리된 것을 고르세요.",
+      "choices": [
+        "식당 주문",
+        "수표 결제",
+        "가격 할인"
+      ],
+      "answer": 1,
+      "explanation": "clear는 수표가 은행 결제 절차를 거쳤다는 뜻이다.",
+      "audio": "The check cleared on Tuesday."
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "이 장면의 furs로 가장 자연스러운 것은?",
+      "choices": [
+        "여러 벌의 모피 옷",
+        "동물원의 동물들",
+        "두꺼운 이불들"
+      ],
+      "answer": 0,
+      "explanation": "옷을 꺼내어 세탁소에 가져가는 동작과 연결된다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "2011년 11월 21일 방송에 크리스마스 배역이 나오는 이유로 적절한 것은?",
+      "choices": [
+        "추수감사절은 언제나 21일이라서",
+        "두 명절이 같은 날이라서",
+        "가게의 연말 행사가 성탄절 전에 시작해서"
+      ],
+      "answer": 2,
+      "explanation": "소매업의 준비 기간과 달력상의 공휴일은 서로 다른 기간이다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "믹서를 찾는데 숟가락을 내놓는 응수가 웃기는 이유는?",
+      "choices": [
+        "예산에는 맞지만 장비의 기능을 포기하기 때문에",
+        "숟가락이 기계보다 빨라서",
+        "새 숟가락은 비싸서"
+      ],
+      "answer": 0,
+      "explanation": "저렴한 대안이라는 조건만 남기고 실제 필요한 기능을 빼 버렸다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성에서 마지막 명사는?",
+      "choices": [
+        "leaf 한 장",
+        "나가는 동작",
+        "leaves 여러 장"
+      ],
+      "answer": 2,
+      "explanation": "a pile of 뒤에는 명사가 오고 /vz/가 복수 leaves를 표시한다.",
+      "audio": "I landed in a pile of leaves."
+    },
+    {
+      "kind": "cloze",
+      "prompt": "The jacket has a stain. Can you get it ___?",
+      "choices": [
+        "up",
+        "out",
+        "by"
+      ],
+      "answer": 1,
+      "explanation": "옷감에 남은 자국을 제거하는 결과는 out으로 나타낸다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "낙엽 더미 농담의 핵심 장치는?",
+      "choices": [
+        "동일 발음의 두 단어",
+        "가을 향수에서 불쾌한 발견으로 기대 뒤집기",
+        "달력 날짜 계산"
+      ],
+      "answer": 1,
+      "explanation": "먼저 친숙한 이미지를 보여 주고 구체적인 물건으로 반전을 준다.",
+      "audio": ""
+    }
+  ]
+}

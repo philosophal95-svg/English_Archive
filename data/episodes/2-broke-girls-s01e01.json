@@ -2507,7 +2507,35 @@
       "attestation": "theme",
       "evidence": "",
       "audio_text": "",
-      "audio_basis": "none"
+      "audio_basis": "none",
+      "figure": {
+        "layout": "comparison",
+        "title": "돈이 있다는 말의 세 가지 뜻",
+        "caption": "인물의 계좌를 재현하지 않은 개념 비교표.",
+        "panels": [
+          {
+            "label": "소유",
+            "value": "assets",
+            "detail": "재산의 가치에는 바로 쓸 수 없는 자산도 포함된다.",
+            "pin": null
+          },
+          {
+            "label": "접근",
+            "value": "access",
+            "detail": "자산이 있어도 당사자가 즉시 인출할 권한이 없을 수 있다.",
+            "pin": null
+          },
+          {
+            "label": "당장 쓸 돈",
+            "value": "cash on hand",
+            "detail": "오늘 밥값과 차비를 낼 수 있는가를 묻는다.",
+            "pin": null
+          }
+        ],
+        "question": "집안이 부유했다는 말과 지금 broke라는 말이 어떻게 함께 성립할까?",
+        "answer": "과거의 자산과 현재 개인이 쓸 수 있는 현금은 서로 다른 질문에 답한다.",
+        "image": ""
+      }
     },
     {
       "kind": "culture",
@@ -2543,7 +2571,35 @@
       "attestation": "theme",
       "evidence": "",
       "audio_text": "",
-      "audio_basis": "none"
+      "audio_basis": "none",
+      "figure": {
+        "layout": "sequence",
+        "title": "수익이라는 말을 들으면 확인할 세 단계",
+        "caption": "법원 기록의 개념을 단순화한 읽기 도식. 극 중 가족의 개별 거래 내역이 아니다.",
+        "panels": [
+          {
+            "label": "1 · 보고",
+            "value": "reported returns",
+            "detail": "투자자가 전달받은 수익 수치다.",
+            "pin": null
+          },
+          {
+            "label": "2 · 인식",
+            "value": "appeared profitable",
+            "detail": "보고를 믿은 사람이 무엇을 수익으로 인식했는지 나타낸다.",
+            "pin": null
+          },
+          {
+            "label": "3 · 검증",
+            "value": "actual returns",
+            "detail": "돈이 어디에서 왔는지 대조해야 실제 투자 수익을 판단할 수 있다.",
+            "pin": null
+          }
+        ],
+        "question": "The account appeared profitable에서 appeared를 빼면 어떤 책임이 생길까?",
+        "answer": "보고서상 그렇게 보였다는 주장보다 더 강하게 실제 수익이 있었다고 말하게 된다.",
+        "image": ""
+      }
     },
     {
       "kind": "culture",
@@ -2578,7 +2634,35 @@
       "attestation": "theme",
       "evidence": "",
       "audio_text": "",
-      "audio_basis": "none"
+      "audio_basis": "none",
+      "figure": {
+        "layout": "comparison",
+        "title": "잠자리 제안에서 약속의 범위 읽기",
+        "caption": "같은 소파라도 동사와 기간이 바뀌면 약속의 무게가 달라지는 자체 예시.",
+        "panels": [
+          {
+            "label": "하룻밤",
+            "value": "stay over",
+            "detail": "기간이 짧고 생활비 분담을 전제하지 않는다.",
+            "pin": null
+          },
+          {
+            "label": "임시 거처",
+            "value": "crash on a couch",
+            "detail": "비격식 표현. 기간은 따로 합의해야 한다.",
+            "pin": null
+          },
+          {
+            "label": "동거 시작",
+            "value": "move in",
+            "detail": "생활 공간을 함께 쓰기 시작한다. 계약 여부는 별개다.",
+            "pin": null
+          }
+        ],
+        "question": "이번 주말까지 묵어도 된다는 말을 듣고 move in이라고 전달하면 무엇이 달라질까?",
+        "answer": "상대가 약속한 기간보다 장기적이고 안정된 제안처럼 들린다.",
+        "image": ""
+      }
     },
     {
       "kind": "culture",
@@ -5330,6 +5414,754 @@
         "wordnet",
         "cmu"
       ]
+    },
+    {
+      "kind": "expression",
+      "lemma": "Not to complain, but…",
+      "pos": "expression",
+      "sense": "not-to-complain-but",
+      "priority": 1,
+      "meaning_en": "A disclaimer that prepares someone for criticism.",
+      "meaning_ko": "불평을 꺼내기 전의 완충 표현",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 먼저 불평할 생각이 없다는 태도를 보인 뒤 실제로는 근무복 상태를 문제 삼는다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · not to complain",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "but 뒤에 오는 말이 해결해야 할 내용이다. 앞부분만 듣고 불만이 없다고 결론짓지 말자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Not to rush you, but our bus leaves in five minutes.",
+          "ko": "재촉하려는 건 아닌데 버스가 5분 뒤에 떠나요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Not to rush you, but our bus leaves in five minutes.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "Is it possible that I could…?",
+      "pos": "expression",
+      "sense": "is-it-possible-that-i-could",
+      "priority": 2,
+      "meaning_en": "A request framed as a question about possibility.",
+      "meaning_ko": "상대가 거절할 여지를 남기며 요청하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "새 유니폼을 받을 수 있는지 묻는 형태로 옷을 갈아 달라는 요청을 한다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · is it possible",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Could I…?로도 충분하다. 절을 둘 겹치면 조심성이 커지고 긴 설명과 함께 쓰면 과하게 들릴 수도 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Is it possible that I could swap shifts on Friday?",
+          "ko": "금요일에 근무를 바꿀 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Is it possible that I could swap shifts on Friday?",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "go with",
+      "pos": "expression",
+      "sense": "go-with",
+      "priority": 2,
+      "meaning_en": "Two visual elements look good together.",
+      "meaning_ko": "색·차림이 서로 어울리다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "피부색과 유니폼을 주어와 비교 대상으로 삼는다. 이동을 뜻하는 go로만 들으면 주제가 바뀐 듯 들린다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · go with",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "match는 같은 색이나 패턴이라는 뜻도 되고 go with는 서로 달라도 조화를 이룬다는 쪽이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That scarf goes with your jacket.",
+          "ko": "그 스카프는 재킷이랑 잘 어울려.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "That scarf goes with your jacket.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "by the way",
+      "pos": "expression",
+      "sense": "by-the-way",
+      "priority": 2,
+      "meaning_en": "A marker for introducing a side topic.",
+      "meaning_ko": "흐름을 잠깐 바꾸어 덧붙이기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스의 식당 설명 중 캐럴라인은 자신을 소개하면서 인간적인 접점을 만들려 한다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · by the way",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "anyway는 옆길로 샌 대화를 원래 흐름으로 돌릴 때도 쓴다. by the way는 새 정보를 들인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "By the way, I never got your name.",
+          "ko": "그런데 성함을 아직 못 들었네요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "By the way, I never got your name.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "take someone seriously",
+      "pos": "expression",
+      "sense": "take-someone-seriously",
+      "priority": 2,
+      "meaning_en": "To treat a person as deserving attention or respect.",
+      "meaning_ko": "누군가의 말이나 권위를 진지하게 받아들이다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가게 주인이 이름을 바꾼 일을 설명하면서 맥스는 그 결정이 존중을 얻는 데 도움이 될지 비꼰다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · take him even less seriously",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "take it seriously의 it은 문제나 경고다. 사람을 목적어로 놓으면 그 사람의 신뢰도가 초점이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They took her seriously after she showed them the figures.",
+          "ko": "그녀가 수치를 보여 주자 사람들이 진지하게 받아들였어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "They took her seriously after she showed them the figures.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "take over",
+      "pos": "phrasal verb",
+      "sense": "take-over",
+      "priority": 2,
+      "meaning_en": "To assume control of an operation.",
+      "meaning_ko": "가게·역할의 운영권을 넘겨받다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "식당 소개에서 과거 운영자 이야기 뒤의 it은 식당이다. 맥스의 평가는 인수 뒤를 향한다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · took it over",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "목적어가 대명사면 take it over 순서다. take over from은 누구에게서 넘겨받는지를 덧붙인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My cousin took it over when the owner retired.",
+          "ko": "주인이 은퇴하자 사촌이 가게를 인수했어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "My cousin took it over when the owner retired.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "A little less moist",
+      "pos": "pragmatics",
+      "sense": "a-little-less-moist",
+      "priority": 1,
+      "meaning_en": "A small comparative can carry a larger request.",
+      "meaning_ko": "정도를 낮춰 말하며 교체를 요구하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "덜 축축한 옷을 바란다는 말은 축축함의 적정 수준을 협상하자는 뜻일까? 이미 다른 옷을 받을 수 있는지 물었음을 떠올리자.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · a little less moist",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "언뜻 겸손한 a little이 오히려 옷의 상태를 더 도드라지게 한다. 실제로 교환이 필요하면 마지막에 원하는 행동을 분명히 하자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could I have a slightly drier towel?",
+          "ko": "조금 더 마른 수건을 받을 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Could I have a slightly drier towel?",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Don't get attached",
+      "pos": "pragmatics",
+      "sense": "don-t-get-attached",
+      "priority": 1,
+      "meaning_en": "A warning about attachment can reject a bid for closeness.",
+      "meaning_ko": "친해지려는 시도에 선 긋기",
+      "ipa": "",
+      "register": "Informal",
+      "context": "이름을 나누는 캐럴라인에게 맥스는 친해질 기대를 낮추는 식으로 답한다. 정보 질문을 관계 제안으로 받아들인 셈이다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · don't get attached",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "사람에게 attached라고 하면 정서적 유대다. 누가 먼저 가까워지려 했는지를 봐야 차가움의 방향이 보인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I change teams every week, so don't get too attached.",
+          "ko": "난 매주 팀이 바뀌니까 너무 정들진 마.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I change teams every week, so don't get too attached.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "Mustard twice",
+      "pos": "humor",
+      "sense": "mustard-twice",
+      "priority": 1,
+      "meaning_en": "A repeated word switches from color to substance.",
+      "meaning_ko": "색 이름이 음식 얼룩으로 바뀌는 순간",
+      "ipa": "",
+      "register": "Informal",
+      "context": "유니폼이 자기 피부색과 맞지 않는다는 미용상의 불만이 겨자 얼룩이라는 위생상의 불만으로 비약한다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · mustard color / mustard stains",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "mustard 다음 명사를 기다려 보자. color와 stains는 같은 소리를 서로 다른 감각으로 회수한다. 마지막 수프 추측을 성적 의미로 단정할 근거는 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I ordered a coffee-colored shirt. The coffee stain was extra.",
+          "ko": "커피색 셔츠를 주문했지. 커피 얼룩까지 주문한 건 아니었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I ordered a coffee-colored shirt. The coffee stain was extra.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "The bad old days",
+      "pos": "humor",
+      "sense": "the-bad-old-days",
+      "priority": 2,
+      "meaning_en": "The punch line reverses the expected direction of an evaluation.",
+      "meaning_ko": "더 나빠 보이는 과거를 칭찬하는 반전",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "맥스가 이전 손님층을 거칠게 묘사하면 청자는 인수 후 식당이 나아졌다고 예상한다. 마지막 부정적 평가가 그 예상을 뒤집는다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · ruined it",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "맥스의 냉소를 듣는 것과 그가 늘어놓은 집단 비하를 다른 손님에게 되풀이하는 것은 사회적 효과가 다르다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We finally fixed the squeaky door. There goes our alarm system.",
+          "ko": "드디어 삐걱대는 문을 고쳤네. 우리 경보 장치가 사라졌군.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We finally fixed the squeaky door. There goes our alarm system.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Neither + auxiliary + subject",
+      "pos": "grammar",
+      "sense": "neither-auxiliary-subject",
+      "priority": 2,
+      "meaning_en": "A fronted negative additive triggers inversion.",
+      "meaning_ko": "부정문에 ‘그것도 마찬가지’ 덧붙이기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "색이 어울리지 않는다고 한 뒤 얼룩에도 같은 판단을 덧붙인다. neither가 새 주어 앞에 오면서 do가 앞으로 나온다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · neither do",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "주어가 복수이므로 do를 쓴다. 일상 회화에서는 평서 어순 뒤에 either를 붙여 같은 뜻을 낼 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cap doesn't fit, and neither do the gloves.",
+          "ko": "모자가 안 맞고 장갑도 마찬가지예요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The cap doesn't fit, and neither do the gloves.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Whatever + clause",
+      "pos": "grammar",
+      "sense": "whatever-clause",
+      "priority": 2,
+      "meaning_en": "A fused relative can leave identity open.",
+      "meaning_ko": "정체를 몰라도 결론은 같다는 양보",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "상대의 차림을 보고 그것이 무엇이든 다이너에는 어울리지 않는다고 일축한다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · whatever that is",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What is it?은 답을 구한다. Whatever it is에서 절 내부는 it is 어순이며 정체 파악을 유보한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Whatever it costs, get a receipt.",
+          "ko": "얼마가 들든 영수증은 받아 와.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Whatever it costs, get a receipt.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "wear → wore → worn",
+      "pos": "word formation",
+      "sense": "wear-wore-worn",
+      "priority": 2,
+      "meaning_en": "The vowel alternates across the verb paradigm.",
+      "meaning_ko": "불규칙 동사의 세 형태",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "누가 직전에 입었던 옷이라는 말을 이해하려면 wore를 wear에 연결해야 한다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · wore",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "worn에는 과거분사 용법과 닳았다는 형용사 용법이 있다. worn out까지 한 덩어리로도 들어 보자. 현대 활용 설명이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Someone wore this yesterday. It already looks worn.",
+          "ko": "어제 누가 이걸 입었어요. 벌써 낡아 보여요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Someone wore this yesterday. It already looks worn.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "A uniform as a negotiation",
+      "pos": "scene",
+      "sense": "a-uniform-as-a-negotiation",
+      "priority": 1,
+      "meaning_en": "A request for a replacement grows into a challenge to a dress rule.",
+      "meaning_ko": "새 직원이 복장 규칙에 이의를 제기할 때",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "옷의 습기와 냄새를 말하는 동안 요청은 위생 문제로 들린다. 자신이 입고 온 옷의 상표를 근거로 제시하면서 옷을 고르는 권한까지 문제가 된다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · uniform / apron",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "청결한 근무복으로 바꿔 달라는 요청과 개인 옷을 입겠다는 제안을 나눠 듣자. 관리자는 두 요구에 다른 답을 할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could I get a clean uniform in the same size?",
+          "ko": "같은 사이즈로 깨끗한 유니폼을 받을 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Could I get a clean uniform in the same size?",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Ask for a replacement",
+      "pos": "speaking",
+      "sense": "ask-for-a-replacement",
+      "priority": 2,
+      "meaning_en": "State the observable problem and ask for a specific remedy.",
+      "meaning_ko": "비난 없이 물품 교체 요청하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "매니저 역할인 상대에게 젖은 옷을 보여 준다고 생각하자. 누가 잘못했는지 추측하지 말고 문제와 원하는 조치를 한 문장씩 말한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "연습 질문 What would you say if no spare uniform were available? 오늘만 가능한 대안과 내일의 해결책을 각각 제안해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "This apron is damp. Could I borrow a dry one until mine is ready?",
+          "ko": "이 앞치마가 축축해요. 제 것이 준비될 때까지 마른 걸 빌려도 될까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "This apron is damp. Could I borrow a dry one until mine is ready?",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "culture",
+      "lemma": "Uniform, stain and status",
+      "pos": "culture",
+      "sense": "uniform-stain-and-status",
+      "priority": 1,
+      "meaning_en": "Garments can signal a job role, a hygiene problem or social status.",
+      "meaning_ko": "근무복·얼룩·명품이 서로 다른 주장을 만드는 이유",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 같은 옷을 색, 위생, 개인 취향이라는 다른 기준으로 평가한다. 새 작업복을 원하는 근거와 자기 옷을 계속 입고 싶은 근거를 분리하면 대화의 비약이 들린다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · mustard / clam chowder / Chanel",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Chanel이라는 고유명사는 개인 옷의 가치에 주목하게 한다. 그 가격이나 실제 디자인은 교재로 확인할 수 없다."
+        },
+        {
+          "title": "한국어로 옮길 때",
+          "body": "mustard color를 겨자가 묻었다고 먼저 번역하면 뒤의 얼룩 반전이 사라진다. 첫 단서는 ‘겨자색’, 두 번째 단서는 ‘겨자 자국’으로 남긴다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The kitchen requires an apron even over an expensive jacket.",
+          "ko": "값비싼 재킷 위에도 주방에서는 앞치마를 해야 해요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The kitchen requires an apron even over an expensive jacket.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": {
+        "layout": "scene",
+        "title": "색, 얼룩, 상표를 따로 읽기",
+        "caption": "발췌문 속 사물을 재구성한 학습용 삽화. 옷의 디자인은 예시다.",
+        "panels": [
+          {
+            "label": "왼쪽",
+            "value": "mustard",
+            "detail": "천 전체의 색과 국소적인 얼룩은 서로 다른 단서다.",
+            "pin": {
+              "x": 20,
+              "y": 65
+            }
+          },
+          {
+            "label": "가운데",
+            "value": "clam chowder",
+            "detail": "조개 수프라는 구체적인 추측이 옷의 청결 문제를 생생하게 만든다.",
+            "pin": {
+              "x": 48,
+              "y": 55
+            }
+          },
+          {
+            "label": "오른쪽",
+            "value": "designer jacket",
+            "detail": "개인 옷의 위신과 근무복이 맡는 기능은 서로 다른 기준이다.",
+            "pin": {
+              "x": 84,
+              "y": 57
+            }
+          }
+        ],
+        "question": "어떤 불만에 동의해도 매니저가 개인 재킷을 허용할 필요는 없을까?",
+        "answer": "근무복을 세탁하거나 교체해야 한다는 불만이다. 해결책은 깨끗한 근무복일 수도 있다.",
+        "image": "uniform-counter.webp"
+      }
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Took it over",
+      "pos": "pronunciation",
+      "sense": "took-it-over",
+      "priority": 2,
+      "meaning_en": "Link the final consonant to the vowel that follows.",
+      "meaning_ko": "세 단어를 한 박자 흐름으로 잇기",
+      "ipa": "/tʊk ɪt ˈoʊvɚ/",
+      "register": "Neutral",
+      "context": "식당 인수를 묘사하는 구동사다. it을 놓쳐도 무엇을 인수했는지 앞 문장에서 찾아야 한다.",
+      "attestation": "episode",
+      "evidence": "식당 소개 교재 ④ · took it over",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "미국식에서는 이어지는 it over의 /t/가 가벼운 [ɾ]로 들릴 수 있다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "먼저 it을 살려 천천히 읽고 OVER에 박수를 친다. 두 번째에는 /k/ 뒤를 끊지 않고 한 호흡으로 읽는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We looked it over.",
+          "ko": "우리는 그것을 훑어봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Took it over",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Neither do the stains",
+      "pos": "pronunciation",
+      "sense": "neither-do-the-stains",
+      "priority": 2,
+      "meaning_en": "Auxiliary do and the article can occupy little rhythmic space.",
+      "meaning_ko": "강세 사이의 짧은 기능어 듣기",
+      "ipa": "/ˈniðɚ də ðə steɪnz/",
+      "register": "Neutral",
+      "context": "옷의 색에서 얼룩으로 옮겨 가는 부정 병렬을 짧게 재구성한 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "do가 약해져도 의문문은 아니다. 앞에서 이미 부정한 판단을 뒤의 복수 명사에 적용한다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "NEI와 STAINS에 점을 찍고 사이의 두 음절을 한 박자 안에 넣는다. 다시 do를 강조해 리듬 차이를 비교한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Neither do the shoes.",
+          "ko": "신발도 마찬가지야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Neither do the stains",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Closing a request with thanks",
+      "pos": "pragmatics",
+      "sense": "closing-a-request-with-thanks",
+      "priority": 1,
+      "meaning_en": "Anticipatory thanks can frame an undecided request as settled.",
+      "meaning_ko": "대답을 듣기 전에 감사부터 하는 효과",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 자기 옷을 계속 입겠다는 제안을 마무리하며 상대가 받아들인 것처럼 대화를 앞으로 밀어붙인다.",
+      "attestation": "episode",
+      "evidence": "유니폼 교재 ③ · thank you",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "감사 자체가 무례하지는 않다. 결정권이 상대에게 있고 실제 허락을 기다리지 않을 때 압박처럼 들린다. 대안은 Would that work for you?처럼 답할 차례를 주는 것이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I'd like to wear my own jacket. Would that work for you?",
+          "ko": "제 재킷을 입고 싶은데 괜찮을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I'd like to wear my own jacket. Would that work for you?",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Introduce yourself during a rushed handover",
+      "pos": "speaking",
+      "sense": "introduce-yourself-during-a-rushed-handover",
+      "priority": 2,
+      "meaning_en": "Acknowledge the task before requesting a brief social introduction.",
+      "meaning_ko": "바쁜 인수인계에서 자연스럽게 이름 묻기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스가 업무 설명을 먼저 하고 싶어 하는 상황을 변형한다. 교육 담당자에게 들은 지시 하나를 되짚고 한 문장으로 이름을 묻는다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What would you say if the other person kept walking? 지금 해야 할 일을 확인한 뒤 소개를 나중으로 미루는 답을 만들어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Got it, I'll start at the counter. I'm Mina, by the way.",
+          "ko": "알겠어요, 카운터부터 맡을게요. 참, 저는 미나예요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Got it, I'll start at the counter. I'm Mina, by the way.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner"
+      ],
+      "figure": null
     }
   ],
   "quiz": [
@@ -5521,6 +6353,42 @@
       ],
       "answer": 1,
       "explanation": "tonight와 구어체 crash가 일시성을 표시한다. 초대를 장기적인 권리로 확대하면 상대가 주지 않은 약속을 전제하게 된다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "근무복 교체 요청에서 a little less moist가 사실상 원하는 것은?",
+      "choices": [
+        "습도를 재 달라는 것",
+        "마른 근무복",
+        "옷의 색상 평가"
+      ],
+      "answer": 1,
+      "explanation": "조금 덜하다는 비교형으로 상대의 부담을 낮추지만, 요청의 대상은 다른 옷이다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "The shirt doesn’t fit, and neither ___ the shoes.",
+      "choices": [
+        "does",
+        "are",
+        "do"
+      ],
+      "answer": 2,
+      "explanation": "앞 절의 일반동사 fit을 대신하고 복수 주어에 일치하는 do가 앞으로 나온다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "목적어 it을 써서 ‘식당을 인수했다’라고 하면?",
+      "choices": [
+        "took over it",
+        "took it over",
+        "took it on over"
+      ],
+      "answer": 1,
+      "explanation": "이 뜻의 분리 가능한 구동사에서는 대명사가 동사와 불변화사 사이에 온다.",
       "audio": ""
     }
   ]
