@@ -568,11 +568,16 @@ function itemPage(k) {
 }
 function entryList(entries, episodeId = "") {
   if (!entries.length) return empty("게시된 학습 항목이 없습니다.");
+  let hasTargets = false;
   const rows = entries.map((i) => {
-    const records = library.index[i.key];
-    const recordScopes = episodeId
-      ? [i.attestation]
-      : records.map((o) => o.attestation);
+    const records = library.index[i.key].filter(
+      (o) => !episodeId || o.episode === episodeId,
+    );
+    const recordScopes = records.map((o) => o.attestation);
+    if (records.some((o) => o.lexical_target)) {
+      hasTargets = true;
+      recordScopes.push("lexical-target");
+    }
     const evidence = episodeId
       ? i.evidence
       : records.map((o) => o.evidence || "").join(" ");
@@ -622,7 +627,10 @@ function entryList(entries, episodeId = "") {
     attr(episodeId) +
     '"><div class="word-toolbar">' +
     '<input type="search" class="word-query" aria-label="목록에서 표현 또는 뜻 찾기" placeholder="표현 또는 뜻 찾기">' +
-    '<select class="word-scope" aria-label="등장 근거"><option value="">모든 근거</option>' +
+    '<select class="word-scope" aria-label="학습 항목 필터"><option value="">전체 항목</option>' +
+    (hasTargets
+      ? '<option value="lexical-target">난어·놓치기 쉬운 뜻</option>'
+      : "") +
     Object.entries(scopes)
       .map(
         ([k, v]) => '<option value="' + attr(k) + '">' + esc(v) + "</option>",

@@ -103,7 +103,10 @@ with sync_playwright() as p:
     expect(culture.locator(".field-figure details[open] p")).to_be_visible()
     culture.locator(".word-origin").click()
     assert page.url.endswith("s01e10/culture")
-    for episode, term in [("01", "Uniform, stain and status"), ("10", "Santaland as a workplace")]:
+    for episode, term in [
+        ("01", "Uniform, stain and status"),
+        ("10", "Santaland as a workplace"),
+    ]:
         page.goto(base + f"/#episode/2-broke-girls-s01e{episode}/culture")
         page.locator(".word-query").fill(term)
         visual = page.locator(".vocab-row:visible")
@@ -117,6 +120,20 @@ with sync_playwright() as p:
     quiz.get_by_role("button", name="살 형편이 되는가").click()
     expect(quiz.locator(".feedback")).to_contain_text("정답입니다")
     expect(quiz).to_have_attribute("open", "")
+    page.goto(base + "/#episode/2-broke-girls-s01e11/vocabulary")
+    page.locator(".word-scope").select_option("lexical-target")
+    page.locator(".word-query").fill("stoop")
+    visible = page.locator(".vocab-row:visible")
+    expect(visible).to_have_count(1)
+    expect(visible.locator(".word-gloss")).to_contain_text("집 앞")
+    page.locator(".word-scope").select_option("")
+    expect(page.locator(".vocab-row:visible")).to_have_count(2)
+    page.goto(base + "/#episode/2-broke-girls-s01e11/culture")
+    page.locator(".word-query").fill("A New York stoop")
+    visual = page.locator(".vocab-row:visible")
+    visual.locator("summary").click()
+    visual.locator("figure img").evaluate("image => image.decode()")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert not errors, errors
     print(
         "PASS home, episode, source links, done/save/review, entry backlinks, quiz, flashcards, persistence, global search, season selector and mobile navigation"

@@ -153,6 +153,20 @@ class ArchiveTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unknown illustration asset"):
             library.validate(doc)
 
+    def test_difficult_term_requires_its_own_source_and_scope(self):
+        doc = library.read(library.DATA / "episodes/2-broke-girls-s01e11.json")
+        term = next(
+            i for i in doc["items"] if i["lemma"] == "stoop" and i["pos"] == "noun"
+        )
+        term["attestation"] = "theme"
+        with self.assertRaisesRegex(ValueError, "Uncovered research term: stoop"):
+            library.validate(doc)
+        term["attestation"] = "episode"
+        term["sources"].remove("snow")
+        term["sources"].append("wiki11")
+        with self.assertRaisesRegex(ValueError, "Uncovered research term: stoop"):
+            library.validate(doc)
+
     def test_budget_preflight_stops_network(self):
         with patch.dict(
             os.environ, {"GITHUB_ACTIONS": "true", "OPENAI_API_KEY": "test"}
@@ -181,8 +195,38 @@ class ArchiveTests(unittest.TestCase):
                 ],
             }
 
+        d["sources"].append(
+            dict(
+                id="syn",
+                kind="episode",
+                status="checked",
+                url=epurl,
+                title="Fixture synopsis",
+                locator="Fixture",
+            )
+        )
+        d["items"][0].update(
+            attestation="synopsis", evidence="test", sources=["syn", "dict"]
+        )
+        d["sources"].append(
+            dict(
+                id="credits",
+                kind="episode",
+                status="checked",
+                url=epurl,
+                title="Other locator on the same page",
+                locator="Credits",
+            )
+        )
         lookup = response(
-            du + " A short test.",
+            json.dumps(
+                {
+                    "notes": du + " A short test.",
+                    "targets": [
+                        {"source_url": epurl, "scope": "synopsis", "lemmas": ["test"]}
+                    ],
+                }
+            ),
             [
                 {
                     "type": "web_search_call",
@@ -202,5 +246,9 @@ class ArchiveTests(unittest.TestCase):
             usage = []
             doc = research.generate(d["series"], 1, 1, 1, usage)
             self.assertEqual(library.validate(doc), library.validate(PILOT))
+            self.assertEqual(
+                doc["lexical_review"],
+                [{"source": "syn", "scope": "synopsis", "lemmas": ["test"]}],
+            )
             self.assertEqual(len(usage), 2)
             self.assertTrue(fetch.call_args.args[1]["text"]["format"]["strict"])

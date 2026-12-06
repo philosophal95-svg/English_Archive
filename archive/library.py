@@ -167,6 +167,24 @@ def validate(doc):
                 )
                 require(len(e["en"].split()) <= 18, "Excerpt too long")
                 quote_total += len(e["en"].split())
+    # During research, editors inventory hard terms before choosing examples.
+    # A related word in a note, or an occurrence with weaker evidence, does not cover it.
+    covered = {
+        (source, i["attestation"], i["lemma"].strip().casefold())
+        for i in doc["items"]
+        for source in i["sources"]
+    }
+    for group in doc.get("lexical_review", []):
+        source = group["source"]
+        require(
+            source in sources and checked([source], "episode"),
+            "Invalid lexical review source",
+        )
+        for lemma in group["lemmas"]:
+            require(
+                (source, group["scope"], lemma.strip().casefold()) in covered,
+                f"Uncovered research term: {lemma} ({source}, {group['scope']})",
+            )
     require(quote_total <= 55, "Excerpt budget exceeded")
     for q in doc["quiz"]:
         require(
@@ -203,10 +221,11 @@ def validate_coverage(doc):
         len({i["lemma"].strip().casefold() for i in vocab}) >= 40,
         "Expand vocabulary to 40 distinct headwords",
     )
-    require(
-        all(len(i["notes"]) >= 1 and i["examples"] for i in vocab),
-        "Each word needs a usage note and a translated example",
-    )
+    require(doc.get("lexical_review"), "Record the lexical review for this lesson")
+    for i in items:
+        require(i["notes"], f"Add an explanatory note for {i['lemma']}")
+        if i["kind"] not in {"culture", "scene"}:
+            require(i["examples"], f"Add a translated example for {i['lemma']}")
     require(
         sum(
             len(i["notes"]) >= 2
@@ -254,6 +273,11 @@ def compile_library(candidate=None):
     if candidate:
         episodes[validate(candidate)] = candidate
     for eid, d in sorted(episodes.items()):
+        reviewed_terms = {
+            (row["source"], row["scope"], lemma.strip().casefold())
+            for row in d.get("lexical_review", [])
+            for lemma in row["lemmas"]
+        }
         d["items"].sort(key=lambda i: i["priority"])
         for i in d["items"]:
             k = key(i)
@@ -265,6 +289,11 @@ def compile_library(candidate=None):
                     "sources": i["sources"],
                     "attestation": i["attestation"],
                     "evidence": i["evidence"],
+                    "lexical_target": any(
+                        (source, i["attestation"], i["lemma"].strip().casefold())
+                        in reviewed_terms
+                        for source in i["sources"]
+                    ),
                 }
             )
     return {"series": series_list(), "episodes": episodes, "index": index}

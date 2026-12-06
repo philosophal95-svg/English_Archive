@@ -132,6 +132,22 @@
       "title": "沪江英语 · 2 Broke Girls S01E01 (4) · 듣기 교재 보존본",
       "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2013/06/13/22-13.json",
       "locator": "기사 p486064 · 제목의 S01E01(4) → 原文(영문 발췌) 단락. 방송사 공식 자막 및 배우 음성과의 대조는 미확인."
+    },
+    {
+      "id": "chowder-history",
+      "title": "Open Dictionary · chowder",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/c/h/o/w/d/e/r/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "bloc-history",
+      "title": "Open Dictionary · bloc",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/b/l/o/c/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
     }
   ],
   "items": [
@@ -560,7 +576,15 @@
           "body": "이 분석은 현대의 구성 성분을 설명합니다. 최초 사용 시기나 역사적 유래는 확인하지 않았습니다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A cupcake is a small cake, not a kind of cup.",
+          "ko": "컵케이크는 작은 케이크지 컵의 한 종류가 아니야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
@@ -590,7 +614,15 @@
           "body": "역사적 어원 자료에는 현대 bake 이전의 중세 영어 baken과 고대 영어 bacan이 기록되어 있습니다. 이들은 어기의 옛 형태입니다. 현대 영어 baker의 구조는 bake와 행위자 접미사 -er로 분석합니다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A baker bakes; a buyer buys.",
+          "ko": "baker는 굽는 사람이고 buyer는 사는 사람이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
@@ -616,7 +648,15 @@
           "body": "re- + fill → refill. 다시 채우다. reheat, rewrite에서도 반복의 뜻이 살아 있습니다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We reheated the soup after the rush.",
+          "ko": "손님이 몰리는 시간이 지나고 수프를 다시 데웠어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": []
@@ -758,6 +798,10 @@
         {
           "title": "Shadowing",
           "body": "Could you COVER / my Friday SHIFT? 두 덩어리로 읽고 자신의 요일을 넣습니다."
+        },
+        {
+          "title": "완성 기준",
+          "body": "첫 문장에 가능한 시간대를 숫자로 정하고 두 번째 문장에 누가 나머지를 맡을지 확인하자. I can help만으로는 공백 시간이 남는다."
         }
       ],
       "examples": [
@@ -1106,6 +1150,10 @@
         {
           "title": "Shadowing",
           "body": "끝의 UP을 강조하고 단어 사이에서 멈추지 마세요."
+        },
+        {
+          "title": "빠른 듣기에서 복원하기",
+          "body": "pick 뒤에 들리는 짧은 모음을 원래 동사의 일부로 오해하기 쉽다. pick cups up처럼 긴 목적어를 넣었다가 다시 it으로 줄여 어느 자리가 약해지는지 들어 본다."
         }
       ],
       "examples": [
@@ -3541,7 +3589,15 @@
           "body": "두 현대 표현의 기능을 비교한 설명이다. 철자가 같다는 이유로 동일한 역사적 파생 과정까지 단정할 수 없다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Money-wise, the smaller oven makes sense.",
+          "ko": "돈을 생각하면 더 작은 오븐이 합리적이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
@@ -3576,7 +3632,15 @@
           "body": "식당 인력을 폭넓게 설명하는 글에서는 server가 성별을 특정하지 않는다. 다른 사람이 쓴 역사적 소개문을 읽을 때에는 원래 단어와 그 문맥을 함께 기록한다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The sign says server; the older menu says waitress.",
+          "ko": "표지판에는 server라고, 예전 메뉴에는 waitress라고 적혀 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
@@ -3607,7 +3671,15 @@
           "body": "teammate는 팀을, classmate는 수업이나 학급을 공유한다. 세 경우 모두 mate가 연인이라는 뜻일 필요는 없다. roommate와 business partner는 같은 두 사람 사이에서도 서로 다른 관계를 가리킨다."
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My roommate and my classmate are different people.",
+          "ko": "내 룸메이트와 같은 반 친구는 서로 다른 사람이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
       "audio_text": "",
       "audio_basis": "none",
       "sources": [
@@ -4476,6 +4548,10 @@
         {
           "title": "사전 위치",
           "body": "Princeton WordNet 3.0 · data.noun · 08171094"
+        },
+        {
+          "title": "Eastern Bloc / 동구권",
+          "body": "고유한 역사적 맥락의 Eastern Bloc을 막연한 ‘동쪽 블록’으로 옮기지 않는다. 맥스가 손님을 설명하면서 거친 집단 낙인과 나란히 둔 것이지, 실제 동구권 출신과 범죄를 연결하는 사실 진술로 받아들일 근거는 없다."
         }
       ],
       "examples": [
@@ -5572,6 +5648,10 @@
         {
           "title": "듣고 구별하기",
           "body": "take it seriously의 it은 문제나 경고다. 사람을 목적어로 놓으면 그 사람의 신뢰도가 초점이다."
+        },
+        {
+          "title": "Han Lee와 Bryce Lee",
+          "body": "같은 인물이 부르기로 한 이름이 바뀐다. 두 이름을 서로 다른 소유주로 받아들이면 왜 존중을 덜 받으리라는 평가가 붙는지 놓친다. 발췌문만으로 개명의 법적 절차나 본인의 실제 동기는 알 수 없다."
         }
       ],
       "examples": [
@@ -5677,6 +5757,10 @@
         {
           "title": "듣고 구별하기",
           "body": "사람에게 attached라고 하면 정서적 유대다. 누가 먼저 가까워지려 했는지를 봐야 차가움의 방향이 보인다."
+        },
+        {
+          "title": "다른 관계에서 쓸 때",
+          "body": "처음 만난 직장 동료에게 단독으로 던지면 거절처럼 들리기 쉽다. 사람이 아니라 곧 돌려줄 물건을 가리킬 때는 장난스럽게 애착을 경고할 수도 있다."
         }
       ],
       "examples": [
@@ -5747,6 +5831,10 @@
         {
           "title": "듣고 구별하기",
           "body": "맥스의 냉소를 듣는 것과 그가 늘어놓은 집단 비하를 다른 손님에게 되풀이하는 것은 사회적 효과가 다르다."
+        },
+        {
+          "title": "기대를 복원하는 연습",
+          "body": "마지막 평가 전에 멈추고 고객층이 바뀐 일을 맥스가 좋아할지 예측한다. 이어지는 ruined가 예상과 반대로 향하면 그 동사를 중심으로 문장 전체를 다시 듣는다."
         }
       ],
       "examples": [
@@ -5817,6 +5905,10 @@
         {
           "title": "듣고 구별하기",
           "body": "What is it?은 답을 구한다. Whatever it is에서 절 내부는 it is 어순이며 정체 파악을 유보한다."
+        },
+        {
+          "title": "직접 바꿔 보기",
+          "body": "무엇인지 묻는 What is that?을 앞에 두고 Whatever that is, …로 바꿔 읽어 보자. 답을 기다리는 질문이 대답이 필요 없는 양보절로 달라진다."
         }
       ],
       "examples": [
@@ -5887,6 +5979,10 @@
         {
           "title": "듣고 구별하기",
           "body": "청결한 근무복으로 바꿔 달라는 요청과 개인 옷을 입겠다는 제안을 나눠 듣자. 관리자는 두 요구에 다른 답을 할 수 있다."
+        },
+        {
+          "title": "시청 중 판단하기",
+          "body": "상대가 ‘깨끗한 같은 유니폼’을 가져온 상황을 상상해 보자. 위생 문제는 해결되지만 자기가 고른 옷을 입으려는 요구는 남는다. 이 둘을 구별하면 긴 불평의 논리가 들린다."
         }
       ],
       "examples": [
@@ -5961,6 +6057,10 @@
         {
           "title": "한국어로 옮길 때",
           "body": "mustard color를 겨자가 묻었다고 먼저 번역하면 뒤의 얼룩 반전이 사라진다. 첫 단서는 ‘겨자색’, 두 번째 단서는 ‘겨자 자국’으로 남긴다."
+        },
+        {
+          "title": "Chanel / 샤넬",
+          "body": "고유명사 Chanel은 여기서 자신이 입고 온 옷을 가리키는 브랜드 단서다. 비슷하게 들리는 channel(채널)은 뒤에 Bravo가 나오는 방송 비유와 연결되지만 이 옷을 뜻하지 않는다."
         }
       ],
       "examples": [
@@ -6162,6 +6262,700 @@
         "hj-diner"
       ],
       "figure": null
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "chowder",
+      "pos": "noun",
+      "sense": "wn30-07587441-n",
+      "priority": 1,
+      "meaning_en": "A thick soup often containing seafood or potatoes.",
+      "meaning_ko": "해산물 등을 넣은 걸쭉한 수프",
+      "ipa": "/ˈtʃaʊdɚ/",
+      "register": "Neutral",
+      "context": "얼룩의 정체로 음식 이름을 추측한다. clam을 못 들어도 chowder에서 수프 종류라는 단서를 얻는다.",
+      "attestation": "episode",
+      "evidence": "chowder",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "broth는 대개 맑고 묽은 국물이다. chowder가 항상 흰색이거나 반드시 조개만 들어가는 것은 아니다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07587441-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cafe serves corn chowder in winter.",
+          "ko": "그 카페는 겨울에 옥수수 차우더를 내요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "chowder",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "clam",
+      "pos": "noun",
+      "sense": "wn30-07786686-n",
+      "priority": 1,
+      "meaning_en": "The edible flesh of certain shellfish with two shells.",
+      "meaning_ko": "식재료로 쓰는 조갯살",
+      "ipa": "/klæm/",
+      "register": "Neutral",
+      "context": "음식 이름 앞에서 수프에 든 재료를 알려 준다. 단어 두 개를 순서대로 들으면 뒤의 chowder가 음식의 종류를 정한다.",
+      "attestation": "episode",
+      "evidence": "clam",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "clam은 살아 있는 조개도 가리킨다. clam up은 입을 다물다는 별도 표현이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07786686-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We add chopped clams after the potatoes are cooked.",
+          "ko": "감자가 다 익으면 잘게 썬 조갯살을 넣어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "clam",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "diner",
+      "pos": "noun",
+      "sense": "wn30-03199647-n",
+      "priority": 1,
+      "meaning_en": "A small casual restaurant in the American diner tradition.",
+      "meaning_ko": "미국식 간이식당, 다이너",
+      "ipa": "/ˈdaɪnɚ/",
+      "register": "Neutral",
+      "context": "마지막에 복장이 어울리지 않는 장소를 지칭한다. 사람을 뜻하는 diner로 읽으면 소속과 장소에 대한 농담이 흐려진다.",
+      "attestation": "episode",
+      "evidence": "diner",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "diner와 dinner는 모음뿐 아니라 뜻도 다르다. at the diner는 장소, after dinner는 식사 뒤다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03199647-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We met at a diner after dinner.",
+          "ko": "저녁을 먹고 다이너에서 만났어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "diner",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "immune",
+      "pos": "adjective",
+      "sense": "wn30-02363614-a",
+      "priority": 1,
+      "meaning_en": "Relating to the body's protection against disease.",
+      "meaning_ko": "면역의, 질병에 대한 방어와 관련된",
+      "ipa": "/ɪˈmjun/",
+      "register": "Neutral",
+      "context": "immune system 전체를 알더라도 첫 단어를 따로 들어 보자. 강세는 두 번째 음절에 온다.",
+      "attestation": "episode",
+      "evidence": "immune",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "immune to criticism에서는 비판에 영향을 안 받는다는 비유이고 an immune response는 생물학적 반응이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02363614-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The nurse explained what an immune response is.",
+          "ko": "간호사가 면역 반응이 무엇인지 설명해 주셨어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "immune",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "skin",
+      "pos": "noun",
+      "sense": "wn30-05238282-n",
+      "priority": 1,
+      "meaning_en": "The outer covering of the body.",
+      "meaning_ko": "피부",
+      "ipa": "/skɪn/",
+      "register": "Neutral",
+      "context": "skin tone에서 피부의 빛깔로 관심을 좁힌다. 색이 어울린다는 주장과 옷이 더럽다는 주장을 분리해 보자.",
+      "attestation": "episode",
+      "evidence": "skin",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "skin tone은 피부색·색조, tone of voice는 말투다. 수식어가 같은 tone의 뜻을 바꾼다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-05238282-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That light changes how every skin tone looks.",
+          "ko": "저 조명은 어떤 피부색이든 다르게 보이게 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "skin",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "jeopardy",
+      "pos": "noun",
+      "sense": "wn30-14541852-n",
+      "priority": 3,
+      "meaning_en": "Danger that threatens something valuable.",
+      "meaning_ko": "위태로운 상태, 위험",
+      "ipa": "/ˈdʒɛpɚdi/",
+      "register": "Neutral",
+      "context": "두 사람의 새 우정이 위태롭다는 요약에 등장한다. ‘위험한 사람’보다는 깨질 수 있는 관계가 초점이다.",
+      "attestation": "synopsis",
+      "evidence": "jeopardy",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "put X in jeopardy는 X를 위태롭게 하다. 철자 eo를 두 음절로 읽지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-14541852-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One careless promise put their agreement in jeopardy.",
+          "ko": "경솔한 약속 하나가 두 사람의 합의를 위태롭게 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "jeopardy",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki-pilot",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "re-emerge",
+      "pos": "verb",
+      "sense": "wn30-00426301-v",
+      "priority": 3,
+      "meaning_en": "To become visible or prominent again.",
+      "meaning_ko": "다시 모습을 드러내다, 재부상하다",
+      "ipa": "/ˌriɪˈmɝdʒ/",
+      "register": "Neutral",
+      "context": "식당을 묘사한 소개문에서 다시 주목받는다는 변화가 느껴진다. 실제 개업일이나 매출 수치까지 알려 주는 표현은 아니다.",
+      "attestation": "synopsis",
+      "evidence": "re-emerging",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "reopen은 다시 문을 열다. re-emerge는 계속 운영하던 곳이 다시 관심을 얻을 때도 쓸 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00426301-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The old market is re-emerging as a lunch spot.",
+          "ko": "그 오래된 시장이 점심 명소로 다시 떠오르고 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "re-emerge",
+      "audio_basis": "general-us",
+      "sources": [
+        "tvdb-pilot",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "initial",
+      "pos": "adjective",
+      "sense": "wn30-01011973-a",
+      "priority": 3,
+      "meaning_en": "Belonging to the beginning of a process.",
+      "meaning_ko": "처음의, 초기에 느낀",
+      "ipa": "/ɪˈnɪʃəl/",
+      "register": "Neutral",
+      "context": "distaste를 꾸며 맥스의 평가가 끝까지 같지는 않을 가능성을 열어 둔다.",
+      "attestation": "synopsis",
+      "evidence": "initial",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "original plan은 최초로 세운 계획, initial reaction은 막 접했을 때의 반응이다. final과 짝지어 보자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01011973-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My initial reaction changed after our first shift.",
+          "ko": "첫 근무를 하고 나서 내 첫 반응이 달라졌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "initial",
+      "audio_basis": "general-us",
+      "sources": [
+        "tvdb-pilot",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "eventually",
+      "pos": "adverb",
+      "sense": "wn30-00048138-a",
+      "priority": 3,
+      "meaning_en": "At a later point after some time or intervening events.",
+      "meaning_ko": "시간이 흐른 뒤 결국",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "register": "Neutral",
+      "context": "맥스의 태도가 변하는 것이 첫 만남과 같은 순간은 아님을 알린다.",
+      "attestation": "synopsis",
+      "evidence": "eventually",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "possibly처럼 가능성을 나타내지 않는다. eventually agreed라면 동의가 실제로 이루어졌다는 뜻이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00048138-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They eventually agreed to share the counter.",
+          "ko": "두 사람은 결국 카운터를 함께 쓰기로 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "eventually",
+      "audio_basis": "general-us",
+      "sources": [
+        "tvdb-pilot",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "experienced",
+      "pos": "adjective",
+      "sense": "wn30-00935500-a",
+      "priority": 3,
+      "meaning_en": "Having knowledge gained through doing something.",
+      "meaning_ko": "경험이 많고 익숙한",
+      "ipa": "/ɪkˈspɪriənst/",
+      "register": "Neutral",
+      "context": "새 직원과 대비해 맥스의 업무 경험을 먼저 표시한다. 나이보다 실제로 해 본 일이 중요하다.",
+      "attestation": "synopsis",
+      "evidence": "experienced",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "an experience는 한 번의 경험, an experienced server는 경험을 쌓은 직원이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00935500-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Ask an experienced server how to split the check.",
+          "ko": "경험 많은 직원에게 계산서를 나누는 법을 물어봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "experienced",
+      "audio_basis": "general-us",
+      "sources": [
+        "tvdb-pilot",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "slur",
+      "pos": "noun",
+      "sense": "wn30-06718543-n",
+      "priority": 5,
+      "meaning_en": "A disparaging remark aimed at a person or group.",
+      "meaning_ko": "모욕·비하 표현",
+      "ipa": "/slɝ/",
+      "register": "Neutral",
+      "context": "식당 손님을 소개하는 대목에서 왜 특정 표현을 따라 하면 안 되는지 설명할 때 쓰는 분석어다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "insult는 넓게 모욕을 뜻한다. an ethnic slur는 특정 집단을 겨냥한 비하 표현이다. slurred speech는 발음이 뭉개진 말이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-06718543-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The editor removed the slur but kept the speaker's criticism.",
+          "ko": "편집자는 비하 표현은 빼고 화자의 비판은 남겼어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "slur",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "insolvent",
+      "pos": "adjective",
+      "sense": "wn30-02026442-a",
+      "priority": 5,
+      "meaning_en": "Unable to meet financial obligations.",
+      "meaning_ko": "지불 의무를 감당할 수 없는",
+      "ipa": "/ɪnˈsɑlvənt/",
+      "register": "Neutral",
+      "context": "제목의 broke를 법률·회계 문서의 상태와 비교한다. 등장인물 개인의 법적 판정을 뜻하지 않는다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "broke는 월급날 전 잠깐 돈이 없어도 쓸 수 있다. insolvent는 채무 지급 능력을 따지는 더 기술적인 말이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02026442-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "An empty wallet alone doesn't prove a business is insolvent.",
+          "ko": "지갑이 비었다는 사실만으로 사업체가 지급 불능이라고 볼 수는 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "insolvent",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tenancy",
+      "pos": "noun",
+      "sense": "wn30-01054335-n",
+      "priority": 5,
+      "meaning_en": "The condition or period of occupying property as a tenant.",
+      "meaning_ko": "임차인으로 점유·거주하는 관계나 기간",
+      "ipa": "/ˈtɛnənsi/",
+      "register": "Neutral",
+      "context": "소파를 내주는 장면의 사회적 약속과 정식 임차 관계를 구별하는 읽기 확장이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "stay over가 임대차 계약을 뜻하지는 않는다. tenancy가 정확히 언제 성립하는지는 실제 법과 계약에 달렸다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01054335-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The document states when the tenancy begins.",
+          "ko": "그 문서에는 임차 기간의 시작일이 적혀 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tenancy",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "drudgery",
+      "pos": "noun",
+      "sense": "wn30-00621476-n",
+      "priority": 5,
+      "meaning_en": "Hard repetitive work experienced as tedious.",
+      "meaning_ko": "단조롭고 고된 허드렛일",
+      "ipa": "/ˈdrʌdʒəri/",
+      "register": "Neutral",
+      "context": "식당에서 같은 일을 반복하는 경험을 화자의 평가까지 담아 요약하는 확장어다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "work는 중립적이다. 남의 직업 전체를 drudgery라고 부르면 그 사람의 숙련까지 깎아내리는 말로 들릴 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00621476-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A better schedule took some of the drudgery out of cleanup.",
+          "ko": "일정을 개선하니 청소가 조금 덜 고역이 됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "drudgery",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Bloc and block",
+      "pos": "word formation",
+      "sense": "bloc-and-block",
+      "priority": 2,
+      "meaning_en": "Bloc and block are homophones with different usual written jobs.",
+      "meaning_ko": "철자는 달라도 같은 소리가 나는 정치 어휘",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "식당 소개에서 지역·정치 집단 이야기로 넘어갈 때 bloc은 연합을 가리킨다. ‘동쪽 거리 한 블록’으로 들으면 냉전기의 집단 표지가 사라진다.",
+      "attestation": "episode",
+      "evidence": "bloc",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "사전은 bloc을 프랑스어에서 빌린 말로 설명하며 block과 역사적으로 연결한다. 현대의 political bloc과 city block은 쓰는 철자가 다르다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The two parties voted as a bloc.",
+          "ko": "두 정당은 하나의 연합으로 표결했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The two parties voted as a bloc.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-diner",
+        "bloc-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Clam + chowder",
+      "pos": "word formation",
+      "sense": "clam-chowder",
+      "priority": 2,
+      "meaning_en": "An English food compound often has its category on the right.",
+      "meaning_ko": "앞 단어는 재료, 뒤 단어는 음식 범주",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "clam을 몰라도 chowder에서 수프라는 범주를 복원할 수 있고, chowder를 모르면 clam에서 재료를 짐작할 수 있다.",
+      "attestation": "episode",
+      "evidence": "clam chowder",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "현대의 두 단어 조합과 chowder 자체의 역사는 다른 문제다. 사전은 프랑스어 chaudière와의 관계를 가능한 기원으로 제시하므로 확정 어원으로 외우지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Corn chowder and clam chowder share a name for the type of soup.",
+          "ko": "옥수수 차우더와 조개 차우더는 수프 종류를 나타내는 말을 공유해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Corn chowder and clam chowder share a name for the type of soup.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform",
+        "chowder-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "culture",
+      "lemma": "Bravo",
+      "pos": "culture",
+      "sense": "bravo",
+      "priority": 2,
+      "meaning_en": "A television reference reclassifies a coworker's display as entertainment.",
+      "meaning_ko": "식당 대신 TV 쇼에 어울린다는 비꼼",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인의 복장과 장황한 설명 뒤에 식당이 아닌 Bravo의 쇼가 거론된다. bravo를 박수칠 때의 감탄사로 옮기면 ‘어디에 어울리는가’라는 말의 구조가 사라진다.",
+      "attestation": "episode",
+      "evidence": "bravo",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "a show on + 이름이라는 결합이 방송을 뜻한다. 구체적인 프로그램 제목이나 출연자를 이 발췌에서 덧붙일 근거는 없다."
+        },
+        {
+          "title": "실제 대화의 위험",
+          "body": "동료에게 ‘방송에나 나가라’고 하면 행동을 연출이나 과시로 깎아내릴 수 있다. 복장 규정을 전달하는 목적이라면 개인 취향 대신 근무복의 조건을 설명하는 편이 명확하다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That entrance would fit right into a TV show.",
+          "ko": "그렇게 등장하는 건 텔레비전 쇼에 딱 어울리겠네.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "That entrance would fit right into a TV show.",
+      "audio_basis": "general-us",
+      "sources": [
+        "hj-uniform"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "같은 소리를 다르게 해석하는 틀",
+        "caption": "자체 비교표. 억양은 방송 음원과 대조하지 않았다.",
+        "panels": [
+          {
+            "label": "감탄",
+            "value": "Bravo!",
+            "detail": "공연 뒤 감탄이나 칭찬에 쓸 수 있다.",
+            "pin": null
+          },
+          {
+            "label": "매체",
+            "value": "a show on Bravo",
+            "detail": "전치사 on이 붙고 방송될 곳을 가리킨다.",
+            "pin": null
+          },
+          {
+            "label": "장면 함의",
+            "value": "does not belong here",
+            "detail": "행동을 볼거리로 다루어 일터와 어울리지 않는다고 한다.",
+            "pin": null
+          }
+        ],
+        "question": "박수 소리를 떠올려 ‘잘했어!’라고 옮기면 무엇이 틀릴까?",
+        "answer": "방송 매체라는 지시 대상과 식당에서의 과시를 비꼬는 평가가 모두 사라진다.",
+        "image": ""
+      }
     }
   ],
   "quiz": [
@@ -6390,6 +7184,94 @@
       "answer": 1,
       "explanation": "이 뜻의 분리 가능한 구동사에서는 대명사가 동사와 불변화사 사이에 온다.",
       "audio": ""
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "손님층을 뜻하는 clientele에 다른 의미로 가장 가까운 것은?",
+      "choices": [
+        "the customers collectively",
+        "the staff uniform",
+        "one table reservation"
+      ],
+      "answer": 0,
+      "explanation": "clientele은 한 사람보다 거래·서비스를 이용하는 집단을 묶는다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "Putting the lease in ___ means the lease is at risk.",
+      "choices": [
+        "chowder",
+        "jeopardy",
+        "tenancy"
+      ],
+      "answer": 1,
+      "explanation": "in jeopardy가 위태로운 상태를 나타낸다. tenancy는 임차 관계다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성의 마지막 말이 가리키는 곳은?",
+      "choices": [
+        "저녁 식사",
+        "저녁 근무자",
+        "다이너 식당"
+      ],
+      "answer": 2,
+      "explanation": "diner /ˈdaɪnɚ/와 dinner /ˈdɪnɚ/는 첫 음절 모음이 다르다.",
+      "audio": "Meet me at the diner."
+    }
+  ],
+  "lexical_review": [
+    {
+      "source": "hj-uniform",
+      "scope": "episode",
+      "lemmas": [
+        "moist",
+        "clam chowder",
+        "clam",
+        "chowder",
+        "immune system",
+        "immune",
+        "diner",
+        "mustard",
+        "stain",
+        "apron",
+        "tone",
+        "go with",
+        "Bravo"
+      ]
+    },
+    {
+      "source": "hj-diner",
+      "scope": "episode",
+      "lemmas": [
+        "clientele",
+        "bloc",
+        "crack",
+        "whore",
+        "mob",
+        "take over",
+        "attached",
+        "ruin"
+      ]
+    },
+    {
+      "source": "wiki-pilot",
+      "scope": "synopsis",
+      "lemmas": [
+        "jeopardy"
+      ]
+    },
+    {
+      "source": "tvdb-pilot",
+      "scope": "synopsis",
+      "lemmas": [
+        "distaste",
+        "re-emerge",
+        "eventually",
+        "venture"
+      ]
     }
   ]
 }

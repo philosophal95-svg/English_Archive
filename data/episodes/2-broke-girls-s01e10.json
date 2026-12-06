@@ -84,6 +84,22 @@
       "locator": "etymologies[0] · description 및 nouns[0], 미국·캐나다 소매 거래 의미",
       "status": "checked",
       "kind": "dictionary"
+    },
+    {
+      "id": "elf-history",
+      "title": "Open Dictionary · elf",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/e/l/f/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "peta-name",
+      "title": "영국 의회 청원 602285 · 정부 답변 보존본",
+      "url": "https://github.com/Logiqx/petition-stats-www/blob/7cf9f1255641b04607454cdf916e906c522544bd/docs/open/602285.md",
+      "locator": "Government Response · People for the Ethical Treatment of Animals · 단체명과 모피 관련 활동 대조용, 극 중 사건의 증거가 아님",
+      "status": "checked",
+      "kind": "culture"
     }
   ],
   "items": [
@@ -1779,6 +1795,10 @@
         {
           "title": "듣고 구별하기",
           "body": "둘이 공유하는 몸짓은 point다. 뒤따르는 동사와 누가 물건값을 내는지를 들으면 경제적 처지의 차이가 선명해진다."
+        },
+        {
+          "title": "한국어 한 문장으로 압축하기",
+          "body": "두 사람 모두 손가락으로 가리키지만 한 사람은 남이 사 주기를, 다른 한 사람은 시선이 옮겨 가기를 기대한다. 같은 동작이 맡는 역할이 바뀌는 점을 남겨 요약해 보자."
         }
       ],
       "examples": [
@@ -1923,6 +1943,10 @@
         {
           "title": "시청 단서",
           "body": "누가 의상을 관리하고 누가 산타를 보러 기다리는지 나누면, 아이에게는 마법처럼 보이는 공간의 노동이 보인다."
+        },
+        {
+          "title": "Mrs. Claus / 산타 부인",
+          "body": "Mrs.와 Santa Claus의 성 부분을 알아들으면 매장의 이야기에 등장하는 산타의 배우자 역할이라는 것을 알 수 있다. 직장에서 이 역을 맡는다고 실제 관계나 관리직 승진이 되는 것은 아니다."
         }
       ],
       "examples": [
@@ -2292,6 +2316,10 @@
         {
           "title": "듣고 구별하기",
           "body": "You have to…는 의무를 줄 수 있다. There has to be…는 존재를 강하게 추론한다."
+        },
+        {
+          "title": "억양과 반응",
+          "body": "끝을 확신에 차서 내리면 그럴 리 있다는 추론, 초조하게 되풀이하면 제발 있기를 바라는 마음도 전해진다. 이 구별은 배우에게서 확인한 억양이 아닌 말하기 연습이다."
         }
       ],
       "examples": [
@@ -2538,6 +2566,10 @@
         {
           "title": "듣고 구별하기",
           "body": "대조의 핵심은 your와 I want다. 둘 다 돈이 없다는 식으로만 줄이면 상실감의 이유가 사라진다."
+        },
+        {
+          "title": "강세를 바꿔 보기",
+          "body": "YOUR stuff와 stuff that I WANT에 한 번씩 강세를 주고 읽어 보자. 소유자와 욕구의 주체가 바뀌는 데서 상실감이 생긴다."
         }
       ],
       "examples": [
@@ -2643,6 +2675,10 @@
         {
           "title": "듣고 구별하기",
           "body": "우스움은 같은 ‘닫힘’에 돈과 신체라는 두 영역이 걸리는 데 있다. 실제 사생활을 안다는 말이 아니며 직장 동료나 특정인을 두고 재사용하면 모욕적이다."
+        },
+        {
+          "title": "Kim Kardashian / 킴 카다시안",
+          "body": "발췌문에서 비교 대상으로 이름을 부르는 유명인은 킴 카다시안이다. 이름을 모르면 지갑과 결혼식 수표 사이의 연결이 뜬금없게 들린다. ‘수표가 결제된 뒤’라는 순서로 맥스가 사적인 동기를 암시하며, 이 농담은 당사자의 실제 결혼 생활이나 보수의 증거가 아니다."
         }
       ],
       "examples": [
@@ -2713,6 +2749,10 @@
         {
           "title": "듣고 구별하기",
           "body": "자기 상황을 과장하면 자조가 되지만 남의 구매력을 같은 방식으로 말하면 조롱이 된다."
+        },
+        {
+          "title": "왜 웃다가 멈추는가",
+          "body": "도구가 필요해도 살 수 없다는 사실은 농담 뒤에도 그대로다. 과장된 기간에 웃는 것과 인물의 궁핍 자체를 비웃는 일을 구별한다."
         }
       ],
       "examples": [
@@ -3198,6 +3238,10 @@
         {
           "title": "듣고 구별하기",
           "body": "a mixer that works에서는 that이 주어라서 같은 방식으로 지울 수 없다."
+        },
+        {
+          "title": "복원 테스트",
+          "body": "we can afford 뒤에 it을 붙여 보자. 앞의 mixer와 목적어 자리가 중복된다. 목적격 관계사를 생략해도 목적어 자리가 이미 연결되어 있다는 단서다."
         }
       ],
       "examples": [
@@ -3304,6 +3348,10 @@
         {
           "title": "듣고 구별하기",
           "body": "How would you check whether you get the deposit back? 취소 시 돌려받을 금액을 영어로 확인해 보자."
+        },
+        {
+          "title": "성공 기준",
+          "body": "deposit, balance, pickup 세 단서를 각각 금액·잔액·수령일로 바꾸어 말해 본다. 담당자가 첫 납부액만 답하면 날짜를 다시 묻는다."
         }
       ],
       "examples": [
@@ -3440,7 +3488,7 @@
       "meaning_en": "High-end positions a product near the premium end of its market.",
       "meaning_ko": "제품군에서 고급·고가에 속하는",
       "ipa": "",
-      "register": "Neutral",
+      "register": "Retail / business",
       "context": "대화의 첫 단서다. 캐럴라인이 고른 믹서가 같은 종류의 제품 중에서도 비싼 층에 속한다는 설명이다.",
       "attestation": "episode",
       "evidence": "믹서 교재 · high-end mixers",
@@ -3540,6 +3588,894 @@
         "mixer"
       ],
       "figure": null
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "dry cleaners",
+      "pos": "noun",
+      "sense": "wn30-03039827-n",
+      "priority": 1,
+      "meaning_en": "A business that cleans garments using dry-cleaning methods.",
+      "meaning_ko": "드라이클리닝 세탁소",
+      "ipa": "/draɪ ˈklinɚz/",
+      "register": "Neutral",
+      "context": "모피를 들고 가는 ‘장소’다. dry cleaner's 뒤에 shop이 생략된 것으로 이해하면 소유격에서 문장이 끊겨도 당황하지 않는다.",
+      "attestation": "episode",
+      "evidence": "dry cleaner's",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a cleaner는 사람이나 세정제도 가리킨다. take it to the cleaner's에서는 to가 목적지를 알려 준다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03039827-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I left the coat at the dry cleaner's.",
+          "ko": "코트는 세탁소에 맡겨 뒀어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "dry cleaners",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tight",
+      "pos": "adverb",
+      "sense": "wn30-00086404-a",
+      "priority": 1,
+      "meaning_en": "Firmly or closely shut or held.",
+      "meaning_ko": "단단히, 꽉",
+      "ipa": "/taɪt/",
+      "register": "Neutral",
+      "context": "지갑이 이전보다 더 단단히 닫힌다는 비교급에서 절약과 신체에 대한 농담이 이어진다.",
+      "attestation": "episode",
+      "evidence": "tighter",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "hold tight처럼 부사로 쓰일 수 있다. a tight budget의 tight는 명사를 꾸미는 형용사다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00086404-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Hold the lid tight while I turn it.",
+          "ko": "내가 돌리는 동안 뚜껑을 꽉 잡아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tight",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "only",
+      "pos": "adverb",
+      "sense": "wn30-00028319-a",
+      "priority": 1,
+      "meaning_en": "Except for the qualification that follows.",
+      "meaning_ko": "다만, 한 가지 다른 점은",
+      "ipa": "/ˈoʊnli/",
+      "register": "Neutral",
+      "context": "맥스가 비슷한 경험이 있다고 한 뒤 only를 붙여 캐럴라인의 소비 습관과 정반대인 이야기를 꺼낸다.",
+      "attestation": "episode",
+      "evidence": "only",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "only five dollars의 ‘겨우’와 다르다. 쉼 뒤에 절이 이어지면 except that으로 바꿔 읽어 보자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00028319-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I had a similar plan, only mine involved a bus.",
+          "ko": "나도 비슷한 계획이 있었어. 다만 내 건 버스를 타는 거였지.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "only",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "poor",
+      "pos": "adjective",
+      "sense": "wn30-02022953-a",
+      "priority": 1,
+      "meaning_en": "Having little money or few possessions.",
+      "meaning_ko": "경제적으로 가난한",
+      "ipa": "/pʊr/",
+      "register": "Neutral",
+      "context": "남의 물건을 볼 때와 자기가 원하는 물건을 볼 때 가난의 체감이 달라진다는 대목이다.",
+      "attestation": "episode",
+      "evidence": "poor",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "poor you라면 안쓰럽다는 뜻도 있지만 being poor는 경제 상태다. broke는 당장 쓸 돈이 없을 때도 쓴다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02022953-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I grew up poor, but books were always around.",
+          "ko": "가난하게 자랐지만 책은 늘 곁에 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "poor",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "hard",
+      "pos": "adverb",
+      "sense": "wn30-00091332-a",
+      "priority": 1,
+      "meaning_en": "With considerable effort.",
+      "meaning_ko": "열심히, 많은 노력을 들여",
+      "ipa": "/hɑrd/",
+      "register": "Neutral",
+      "context": "숟가락 하나에도 몇 년 노력해야 한다는 과장에서 work를 꾸민다.",
+      "attestation": "episode",
+      "evidence": "hard",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "work hard는 열심히 하다, hardly work는 거의 일을 안 하다다. -ly 하나로 뜻이 크게 달라진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00091332-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We worked hard to pay off the balance.",
+          "ko": "잔액을 다 갚으려고 열심히 일했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "hard",
+      "audio_basis": "general-us",
+      "sources": [
+        "mixer",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "dash",
+      "pos": "verb",
+      "sense": "wn30-02558703-v",
+      "priority": 3,
+      "meaning_en": "To destroy a hope or expectation.",
+      "meaning_ko": "기대·희망을 꺾다",
+      "ipa": "/dæʃ/",
+      "register": "Neutral",
+      "context": "아버지를 만나리라는 기대가 어그러지는 전환점이다. 누군가 달려가는 동작으로 읽으면 감정 변화가 사라진다.",
+      "attestation": "synopsis",
+      "evidence": "dashed",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "dash across the street는 질주하다. hopes were dashed에서는 희망이 주어인 수동태다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02558703-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cancellation dashed our hopes of a reunion.",
+          "ko": "취소 소식에 다시 만날 기대가 꺾였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "dash",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "viewpoint",
+      "pos": "noun",
+      "sense": "wn30-06210363-n",
+      "priority": 3,
+      "meaning_en": "A position from which a person considers a subject.",
+      "meaning_ko": "관점, 사안을 보는 입장",
+      "ipa": "/ˈvjuˌpɔɪnt/",
+      "register": "Neutral",
+      "context": "줄거리 끝에서 변한 것은 두 사람의 명절을 보는 관점이다. 사람들의 물리적 위치가 아니다.",
+      "attestation": "synopsis",
+      "evidence": "viewpoints",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a scenic viewpoint는 전망 지점이다. a change in viewpoint는 의견이나 관점의 변화일 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-06210363-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One evening on the job changed my viewpoint.",
+          "ko": "하룻저녁 일해 보니 내 관점이 달라졌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "viewpoint",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "elf",
+      "pos": "noun",
+      "sense": "wn30-09540739-n",
+      "priority": 3,
+      "meaning_en": "An imaginary being in folklore, here represented by a costumed helper.",
+      "meaning_ko": "요정, 여기서는 산타의 조수 배역",
+      "ipa": "/ɛlf/",
+      "register": "Neutral",
+      "context": "두 사람이 되는 것은 백화점에서 연기할 요정 배역이다. 복수 elves의 /vz/를 들으면 단수 철자를 놓치기 쉽다.",
+      "attestation": "synopsis",
+      "evidence": "elves",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "real elf와 play an elf는 존재와 연기를 가른다. 선반을 뜻하는 shelf와 복수 변화가 비슷하다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-09540739-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Three elves led the children to Santa's chair.",
+          "ko": "요정 분장을 한 세 명이 아이들을 산타 의자로 안내했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "elf",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "initially",
+      "pos": "adverb",
+      "sense": "wn30-00103194-a",
+      "priority": 3,
+      "meaning_en": "At the beginning of a sequence or change.",
+      "meaning_ko": "처음에는",
+      "ipa": "/ɪˈnɪʃəli/",
+      "register": "Neutral",
+      "context": "맥스가 초반에 보인 냉소와 뒤의 변화 사이에 시간 경계를 긋는다.",
+      "attestation": "synopsis",
+      "evidence": "initially",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "initially는 뒤집힐 여지를 남긴다. always라고 하면 인물의 변화가 지워진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00103194-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I initially turned down the shift, then changed my mind.",
+          "ko": "처음엔 근무를 거절했다가 마음을 바꿨어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "initially",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "unexpectedly",
+      "pos": "adverb",
+      "sense": "wn30-00040719-a",
+      "priority": 3,
+      "meaning_en": "In a way that comes as a surprise.",
+      "meaning_ko": "뜻밖에도",
+      "ipa": "/ˌʌnɪkˈspɛktɪdli/",
+      "register": "Neutral",
+      "context": "맥스가 새 배역을 받는 일을 기존 기대와 다른 사건으로 표시한다.",
+      "attestation": "synopsis",
+      "evidence": "unexpectedly",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "suddenly는 속도, unexpectedly는 예상과 어긋남을 강조한다. 오래 걸린 일도 뜻밖일 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00040719-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The quietest employee unexpectedly got the lead role.",
+          "ko": "가장 조용한 직원이 뜻밖에도 주연을 맡았어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "unexpectedly",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "play",
+      "pos": "verb",
+      "sense": "wn30-01719302-v",
+      "priority": 3,
+      "meaning_en": "To perform the part of a character.",
+      "meaning_ko": "배역을 맡아 연기하다",
+      "ipa": "/pleɪ/",
+      "register": "Neutral",
+      "context": "산타 부인을 playing한다는 말은 가족관계나 놀이보다 매장의 역할 분담을 가리킨다.",
+      "attestation": "synopsis",
+      "evidence": "playing",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "play with children은 함께 놀다, play Mrs. Claus는 그 인물을 연기하다다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01719302-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Who plays the host in the afternoon show?",
+          "ko": "오후 공연에서는 누가 사회자 역할을 맡아?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "play",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "memory",
+      "pos": "noun",
+      "sense": "wn30-05935060-n",
+      "priority": 3,
+      "meaning_en": "Something recalled from one's past.",
+      "meaning_ko": "특정한 기억·추억",
+      "ipa": "/ˈmɛməri/",
+      "register": "Neutral",
+      "context": "happy childhood memories는 과거의 여러 경험이다. 기억력이 좋다는 능력 평가와 다르다.",
+      "attestation": "synopsis",
+      "evidence": "memories",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a memory of a shop은 어떤 추억, a good memory는 문맥에 따라 좋은 기억력이나 좋은 추억이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-05935060-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That smell brought back a memory of my dad.",
+          "ko": "그 냄새가 아빠에 대한 추억 하나를 떠올리게 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "memory",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "installment",
+      "pos": "noun",
+      "sense": "wn30-13301715-n",
+      "priority": 5,
+      "meaning_en": "One of a series of partial payments.",
+      "meaning_ko": "나누어 내는 한 차례의 납부금",
+      "ipa": "/ɪnˈstɔlmənt/",
+      "register": "Neutral",
+      "context": "layaway 설명에서 총액을 나눠 낼 때 한 번분의 금액을 부르는 말이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a deposit은 맨 처음 맡기는 일부 금액일 수 있다. 같은 installment가 소설의 연재분을 뜻하기도 한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13301715-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My final installment is due on Friday.",
+          "ko": "마지막 납부금은 금요일까지 내야 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "installment",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "deposit",
+      "pos": "noun",
+      "sense": "wn30-13349834-n",
+      "priority": 5,
+      "meaning_en": "A partial payment made toward the full purchase price.",
+      "meaning_ko": "구입 시 미리 내는 일부 금액",
+      "ipa": "/dɪˈpɑzɪt/",
+      "register": "Neutral",
+      "context": "상품을 가게에 잡아 두기 위해 먼저 내는 돈을 설명하는 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "refundable인지와 물건을 언제 받는지는 deposit이라는 단어만으로 알 수 없다. balance는 남은 금액이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13349834-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does the deposit count toward the full price?",
+          "ko": "예약금이 전체 가격에 포함되나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "deposit",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "outlay",
+      "pos": "noun",
+      "sense": "wn30-13275288-n",
+      "priority": 5,
+      "meaning_en": "Money spent on a purchase or undertaking.",
+      "meaning_ko": "목돈 지출, 지불한 금액",
+      "ipa": "/ˈaʊtˌleɪ/",
+      "register": "Neutral",
+      "context": "제빵 기구를 사려는 두 사람의 문제를 사업비 관점에서 말할 때 쓴다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "initial outlay는 시작 시 나가는 돈, upkeep은 이후 계속 드는 비용이다. layaway와 철자가 닮았지만 제도가 아니다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-13275288-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A used mixer would reduce our initial outlay.",
+          "ko": "중고 믹서를 사면 초기 지출을 줄일 수 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "outlay",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "thrift",
+      "pos": "noun",
+      "sense": "wn30-04893525-n",
+      "priority": 5,
+      "meaning_en": "Careful use of money to avoid waste.",
+      "meaning_ko": "절약, 검약",
+      "ipa": "/θrɪft/",
+      "register": "Neutral",
+      "context": "가격을 살피는 습관을 긍정적으로 말하는 어휘다. 돈이 없다는 사실과 어떻게 쓰는지는 구분한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "thrift는 자원을 아끼는 태도다. stinginess는 써야 할 때도 안 쓴다는 부정적 평가다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04893525-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Her thrift helped the bakery survive the slow season.",
+          "ko": "그녀의 검약 덕분에 빵집은 비수기를 버텼어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "thrift",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "seasonal",
+      "pos": "adjective",
+      "sense": "wn30-01494273-a",
+      "priority": 5,
+      "meaning_en": "Associated with or available during a particular season.",
+      "meaning_ko": "계절·특정 시기에 한정된",
+      "ipa": "/ˈsizənəl/",
+      "register": "Neutral",
+      "context": "산타 매장 일자리처럼 일정 기간만 필요한 고용을 설명하는 표현이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "part-time은 근로시간이 짧다는 말이다. seasonal worker도 성수기에는 풀타임일 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01494273-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Is the position seasonal or year-round?",
+          "ko": "그 자리는 시즌직인가요, 연중 일하는 자리인가요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "seasonal",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "collocation",
+      "lemma": "dash someone's hopes",
+      "pos": "collocation",
+      "sense": "dash-someone-s-hopes",
+      "priority": 2,
+      "meaning_en": "To make a hoped-for outcome seem impossible.",
+      "meaning_ko": "기대를 무너뜨리다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가족을 만날 기대가 어그러지는 사건을 요약한 표현이다. 수동태로는 원인을 밝히지 않고 기대의 변화만 전달할 수 있다.",
+      "attestation": "synopsis",
+      "evidence": "hopes of seeing her father are dashed",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "disappoint는 사람을 목적어로 둘 수 있다. dash는 이 뜻에서 hopes, dreams 같은 것을 목적어로 두는 경우가 자연스럽다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The closure dashed our hopes of visiting that weekend.",
+          "ko": "문을 닫는 바람에 그 주말에 찾아갈 기대가 무너졌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The closure dashed our hopes of visiting that weekend.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Expect → unexpected → unexpectedly",
+      "pos": "word formation",
+      "sense": "expect-unexpected-unexpectedly",
+      "priority": 2,
+      "meaning_en": "A negative adjective can be turned into an adverb of manner.",
+      "meaning_ko": "부정 접두사와 부사 접미사를 겹쳐 읽기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "뜻밖에 배역을 받는 대목에서 un-은 expected의 예상을 뒤집고 -ly는 그 평가를 사건 전체에 붙인다.",
+      "attestation": "synopsis",
+      "evidence": "unexpectedly",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "unexpected promotion에서는 명사를 꾸미고 unexpectedly promoted에서는 변화가 일어난 방식을 평가한다. un-을 별도 단어처럼 강하게 읽지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The unexpectedly long shift delayed dinner.",
+          "ko": "뜻밖에 근무가 길어져 저녁이 늦었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The unexpectedly long shift delayed dinner.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Elf and elves",
+      "pos": "word formation",
+      "sense": "elf-and-elves",
+      "priority": 2,
+      "meaning_en": "A historically old noun has a modern plural with a changed consonant.",
+      "meaning_ko": "고대어 어원과 오늘날 복수형 따로 보기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "사전은 elf를 고대 영어 ælf 계열로 거슬러 올라간다. 현대 학습에서는 elves가 다른 종류의 요정이 아니라 여럿이라는 점이 우선이다.",
+      "attestation": "synopsis",
+      "evidence": "elves",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "‘산타의 조수’는 백화점 상황이 붙여 주는 배역이다. 단어의 옛 기원만으로 현대의 크리스마스 의상을 설명할 수 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One elf wore a cap, and two elves carried gifts.",
+          "ko": "요정 한 명은 모자를 썼고 두 명은 선물을 들었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "One elf wore a cap, and two elves carried gifts.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "elf-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "culture",
+      "lemma": "PETA",
+      "pos": "culture",
+      "sense": "peta",
+      "priority": 2,
+      "meaning_en": "The acronym identifies an animal-rights organization in a joke about fur.",
+      "meaning_ko": "동물권 단체 이름이 모피 농담의 단서인 이유",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 모피를 꺼내는 즐거움에서 빨간 페인트를 빼러 세탁소에 가는 번거로움으로 넘어간다. PETA를 페인트 상표로 들으면 동물 털옷을 둘러싼 사회적 갈등이 빠진다.",
+      "attestation": "episode",
+      "evidence": "peta",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "단체의 이름은 People for the Ethical Treatment of Animals다. 극 중 화자의 과장된 기억에서 이를 듣는 것과 특정 훼손 사건을 사실로 확인하는 일은 별개다."
+        },
+        {
+          "title": "청자에 따라 다른 웃음",
+          "body": "모피의 관리 비용에만 주목하는 화자의 시선도 농담의 표적이 될 수 있다. 누구를 비판하는지 하나로 단정하기 전에 그가 걱정하는 비용이 무엇인지 들어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I understood the joke once I learned what PETA stood for.",
+          "ko": "PETA가 어떤 단체의 약자인지 알고 나니 그 농담이 이해됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I understood the joke once I learned what PETA stood for.",
+      "audio_basis": "general-us",
+      "sources": [
+        "opening",
+        "peta-name"
+      ],
+      "figure": {
+        "layout": "sequence",
+        "title": "모피에서 세탁소까지의 추론",
+        "caption": "발췌문의 연상을 풀어 쓴 도식이다. 실제 시위 사건 기록이 아니다.",
+        "panels": [
+          {
+            "label": "물건",
+            "value": "furs",
+            "detail": "겨울 외출복을 꺼낸다.",
+            "pin": null
+          },
+          {
+            "label": "문화 단서",
+            "value": "PETA",
+            "detail": "동물권과 모피를 둘러싼 갈등이 연상된다.",
+            "pin": null
+          },
+          {
+            "label": "화자의 관심",
+            "value": "dry cleaner’s",
+            "detail": "논점이 화자의 세탁 문제로 돌아가는 데서 관점 차이가 생긴다.",
+            "pin": null
+          }
+        ],
+        "question": "단체명을 지우고 red paint만 남기면 어떻게 들릴까?",
+        "answer": "그냥 옷에 페인트가 묻은 사고로 들릴 수 있다. 모피라는 소비 선택에 대한 반응이라는 추론이 약해진다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "broke",
+      "pos": "adjective",
+      "sense": "wn30-02023287-a",
+      "priority": 1,
+      "meaning_en": "Having little or no money available.",
+      "meaning_ko": "지금 쓸 돈이 거의 없는",
+      "ipa": "/broʊk/",
+      "register": "Informal",
+      "context": "회차 소개는 캐럴라인이 돈이 부족한 상태로 처음 보내는 연말임을 강조한다. 익숙한 계절이 달라진 이유는 날짜보다 살 수 있는 것과 할 수 있는 일이 달라졌기 때문이다.",
+      "attestation": "synopsis",
+      "evidence": "first broke holiday season",
+      "notes": [
+        {
+          "title": "Usage & contrast",
+          "body": "poor는 비교적 지속적인 경제 사정을, broke는 당장 돈이 없는 상태도 가리킵니다. break의 과거형과 소리는 같습니다."
+        },
+        {
+          "title": "Dictionary sense",
+          "body": "WordNet 3.0 · wn30-02023287-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "source": "",
+          "locator": "",
+          "en": "We were broke that winter, so we made gifts at home.",
+          "ko": "그 겨울엔 돈이 없어서 집에서 선물을 만들었어."
+        }
+      ],
+      "audio_text": "broke",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki",
+        "wordnet",
+        "cmu"
+      ]
     }
   ],
   "quiz": [
@@ -3686,6 +4622,86 @@
       "answer": 1,
       "explanation": "먼저 친숙한 이미지를 보여 주고 구체적인 물건으로 반전을 준다.",
       "audio": ""
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "줄거리에서 hopes were dashed는 무슨 뜻일까?",
+      "choices": [
+        "희망이 꺾였다",
+        "그들이 급히 달려갔다",
+        "가격을 낮췄다"
+      ],
+      "answer": 0,
+      "explanation": "주어가 hopes일 때 dash는 추상적인 기대를 무너뜨리는 뜻이다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "예약 구매에서 deposit과 installment를 구별한 설명은?",
+      "choices": [
+        "둘 다 수령일이다",
+        "deposit은 초기 납부금, installment는 나눠 내는 한 회분이다",
+        "installment는 매장을 뜻한다"
+      ],
+      "answer": 1,
+      "explanation": "두 말은 납부의 역할을 설명하며 물건 인도일이 언제인지는 별도로 확인해야 한다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성의 도착지는 어디인가?",
+      "choices": [
+        "드라이클리닝 세탁소",
+        "모피 가게",
+        "은행"
+      ],
+      "answer": 0,
+      "explanation": "the dry cleaner’s는 shop을 생략한 장소 표현이다.",
+      "audio": "Take this coat to the dry cleaner's."
+    }
+  ],
+  "lexical_review": [
+    {
+      "source": "opening",
+      "scope": "episode",
+      "lemmas": [
+        "dry cleaners",
+        "fur",
+        "latte",
+        "check",
+        "clear",
+        "tight",
+        "snap",
+        "PETA",
+        "condom"
+      ]
+    },
+    {
+      "source": "mixer",
+      "scope": "episode",
+      "lemmas": [
+        "high-end",
+        "layaway",
+        "pout",
+        "mixer",
+        "stuff",
+        "afford",
+        "only"
+      ]
+    },
+    {
+      "source": "wiki",
+      "scope": "synopsis",
+      "lemmas": [
+        "elf",
+        "dash",
+        "viewpoint",
+        "initially",
+        "cynical",
+        "promote",
+        "unexpectedly",
+        "broke"
+      ]
     }
   ]
 }

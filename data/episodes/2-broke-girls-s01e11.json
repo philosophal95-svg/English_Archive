@@ -1,0 +1,4254 @@
+{
+  "schema_version": 1,
+  "series": "2-broke-girls",
+  "season": 1,
+  "episode": 11,
+  "title": "And the Reality Check",
+  "overview": {
+    "status": "verified",
+    "sources": [
+      "tv11",
+      "wiki11",
+      "snow"
+    ],
+    "ko": "겨울이 다가오면서 맥스와 캐럴라인은 말 체스트넛을 계속 뒷마당에 둘 수 있을지 고민한다. 맥스는 피치가 말을 맡는 방안을 떠올린다. 하지만 피치가 리얼리티 프로그램 출연을 노린다는 사실이 얽히자 캐럴라인은 그 제안을 선뜻 받아들이지 못한다.",
+    "en": "Cold weather makes Chestnut’s backyard home a problem. Max sees a possible home for the horse with Peach, whose ambitions lead to a reality-TV audition. For Caroline, agreeing that Chestnut needs shelter is easier than agreeing to this particular plan.",
+    "characters": "맥스는 피치의 쌍둥이를 돌본다. 캐럴라인은 체스트넛을 아끼며, 말을 맡을 사람의 동기도 따진다. 피치는 출연을 원하는 사람이다.",
+    "situation": "누가 무엇에 동의하는지를 나누어 보자. 겨울 거처가 필요하다는 판단, 피치에게 맡기는 방법, 카메라 앞에서 얻을 이득은 서로 다른 문제다."
+  },
+  "limitations": [
+    "공개 듣기 교재에서 눈에 관한 대화 한 장면의 영문을 확인했다. 말의 거처와 오디션은 두 회차 줄거리의 서술에 근거한다. 전체 대사와 배우 음성은 미확인이다.",
+    "각 항목은 대사 발췌·줄거리·제목·주제 연습의 근거를 표시한다. 예문과 섀도잉은 자체 작성이며 음성은 브라우저 합성이다."
+  ],
+  "items": [
+    {
+      "kind": "vocabulary",
+      "lemma": "stoop",
+      "pos": "noun",
+      "sense": "wn30-04327204-n",
+      "priority": 1,
+      "meaning_en": "A short stairway or platform at a building's entrance.",
+      "meaning_ko": "집 앞 현관 계단과 층계참",
+      "ipa": "/stup/",
+      "register": "North American · regional",
+      "context": "our가 붙고 사람이 얼어붙어 있다는 과장 속 장소가 된다. 눈 덮인 길에서 집으로 들어가는 경계를 상상하자.",
+      "attestation": "episode",
+      "evidence": "stoop",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "staircase는 계단 일반, porch는 지붕 있는 현관 공간일 수 있다. 동사 stoop은 몸을 굽히다라는 별개의 말이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04327204-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The parcel was waiting on our stoop.",
+          "ko": "택배가 집 앞 현관 계단에 놓여 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stoop",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu",
+        "stoop-history"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "linen",
+      "pos": "noun",
+      "sense": "wn30-03672521-n",
+      "priority": 1,
+      "meaning_en": "Cloth woven from flax fibers.",
+      "meaning_ko": "리넨, 아마 섬유로 짠 천",
+      "ipa": "/ˈlɪnən/",
+      "register": "Neutral",
+      "context": "캐럴라인은 떨어지는 눈에서 깨끗하고 흰 직물을 떠올린다. 단순히 흰색이라는 말보다 생활의 감촉이 담긴 비유다.",
+      "attestation": "episode",
+      "evidence": "linen",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "linen은 소재를, bed linen은 침구류를 가리킬 수 있다. cotton과 다른 식물의 섬유다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03672521-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The curtain moved like a sheet of linen in the wind.",
+          "ko": "커튼이 바람에 리넨 한 폭처럼 움직였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "linen",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "balcony",
+      "pos": "noun",
+      "sense": "wn30-02777734-n",
+      "priority": 1,
+      "meaning_en": "A raised outdoor platform accessible from inside a building.",
+      "meaning_ko": "건물 위층 벽 밖으로 나온 발코니",
+      "ipa": "/ˈbælkəni/",
+      "register": "Neutral",
+      "context": "문을 열고 높은 곳에서 눈을 보는 기억이다. 맥스가 나중에 꺼내는 길가의 현관 계단과 시선의 높이가 다르다.",
+      "attestation": "episode",
+      "evidence": "balcony",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "theater balcony는 극장 위층 좌석이다. 여기서는 doors가 집 밖 공간으로 이어진다는 단서다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02777734-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We watched the parade from the balcony.",
+          "ko": "우리는 발코니에서 퍼레이드를 봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "balcony",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "addict",
+      "pos": "noun",
+      "sense": "wn30-09768830-n",
+      "priority": 1,
+      "meaning_en": "A person dependent on a substance.",
+      "meaning_ko": "약물 등에 의존하는 사람",
+      "ipa": "/ˈædɪkt/",
+      "register": "Potentially stigmatizing",
+      "context": "맥스의 과장 속에서는 사람을 의존 문제 하나로 부르는 낙인이 섞인다. 실제 상태를 진단하는 말로 듣지 말자.",
+      "attestation": "episode",
+      "evidence": "addicts",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "명사 첫 음절에 강세가 온다. 실제 사람을 배려할 때는 a person with a substance use disorder 같은 표현이 가능하다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-09768830-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The article uses the word addict; the clinic describes the person first.",
+          "ko": "그 기사는 중독자라는 단어를 쓰고, 병원은 사람을 먼저 언급한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "addict",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "crack",
+      "pos": "noun",
+      "sense": "wn30-03125184-n",
+      "priority": 1,
+      "meaning_en": "A form of cocaine known as crack.",
+      "meaning_ko": "크랙 코카인",
+      "ipa": "/kræk/",
+      "register": "Neutral",
+      "context": "addicts 바로 앞에서 무엇에 의존하는지를 좁힌다. 인도에 난 금으로 해석하면 사람에 대한 거친 농담이 사라진다.",
+      "attestation": "episode",
+      "evidence": "crack",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a crack in the steps에서는 균열이다. crack 다음 명사를 듣고 뜻을 골라 보자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03125184-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "In the report, crack refers to a drug.",
+          "ko": "그 보고서에서 crack은 약물을 가리켜.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "crack",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "fresh",
+      "pos": "adjective",
+      "sense": "wn30-00418198-a",
+      "priority": 1,
+      "meaning_en": "Clean and ready for use.",
+      "meaning_ko": "깨끗하고 아직 쓰지 않은",
+      "ipa": "/frɛʃ/",
+      "register": "Neutral",
+      "context": "눈을 갓 정돈한 흰 천에 비유할 때 쓰인다. 한국어 ‘신선한 리넨’보다 ‘깨끗한 새 리넨’에 가깝다.",
+      "attestation": "episode",
+      "evidence": "fresh",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "fresh bread는 갓 만든 빵, fresh sheets는 깨끗하게 갈아 놓은 시트다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00418198-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "There are fresh towels by the door.",
+          "ko": "문 옆에 깨끗한 수건이 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "fresh",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "frozen",
+      "pos": "adjective",
+      "sense": "wn30-01078302-a",
+      "priority": 1,
+      "meaning_en": "Changed by freezing or held by ice.",
+      "meaning_ko": "얼어붙은",
+      "ipa": "/ˈfroʊzən/",
+      "register": "Neutral",
+      "context": "계단에 얼어붙어 있다는 상상으로 예쁜 눈 천사 이미지를 뒤집는다. 실제 발견을 보고하는 장면으로 단정하면 안 된다.",
+      "attestation": "episode",
+      "evidence": "frozen",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "frozen to the steps에는 붙어 있는 대상이 있다. frozen with fear는 공포로 꼼짝 못 한다는 비유다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01078302-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My glove was frozen to the railing.",
+          "ko": "장갑이 난간에 얼어붙었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "frozen",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "lose",
+      "pos": "verb",
+      "sense": "wn30-02197091-v",
+      "priority": 1,
+      "meaning_en": "To let someone or something pass out of sight.",
+      "meaning_ko": "시야에서 놓치다",
+      "ipa": "/luz/",
+      "register": "Neutral",
+      "context": "흰 눈과 밝은 피부색이 겹쳐 상대가 보이지 않으리라는 놀림이다.",
+      "attestation": "episode",
+      "evidence": "lose",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "lose to a team은 시합에서 지다. lose sight of라고 풀어 말하면 이 장면의 시각적 뜻이 선명하다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02197091-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Wear a bright hat so we don't lose you in the crowd.",
+          "ko": "인파 속에서 놓치지 않게 밝은 색 모자를 써.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "lose",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "worried",
+      "pos": "adjective",
+      "sense": "wn30-00822907-a",
+      "priority": 1,
+      "meaning_en": "Uneasy about a possible bad outcome.",
+      "meaning_ko": "걱정하는",
+      "ipa": "/ˈwɝid/",
+      "register": "Neutral",
+      "context": "맥스의 말은 걱정 형식으로 상대의 모습을 놀린다. 걱정이 진심인지 뒤의 터무니없는 결과로 판단하자.",
+      "attestation": "episode",
+      "evidence": "worried",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "worried는 사람이 느끼는 감정이고 worrying은 걱정을 유발하는 성질이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00822907-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I'm worried the gate will freeze shut.",
+          "ko": "대문이 얼어붙어 안 열릴까 걱정돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "worried",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "snow",
+      "pos": "verb",
+      "sense": "wn30-02758977-v",
+      "priority": 1,
+      "meaning_en": "For snow to fall from the sky.",
+      "meaning_ko": "눈이 내리다",
+      "ipa": "/snoʊ/",
+      "register": "Neutral",
+      "context": "does 뒤에 오는 snow는 동사다. 같은 발췌의 the snow는 명사로 쓰인다.",
+      "attestation": "episode",
+      "evidence": "snow",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "It's snowing은 지금 내리는 중이고 if it does snow는 실제로 내리는 경우를 강조한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02758977-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "If it snows tonight, we'll move the lesson indoors.",
+          "ko": "오늘 밤 눈이 오면 수업을 실내로 옮길 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "snow",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "fall",
+      "pos": "verb",
+      "sense": "wn30-02756821-v",
+      "priority": 1,
+      "meaning_en": "To come down from clouds.",
+      "meaning_ko": "눈·비가 내리다",
+      "ipa": "/fɔl/",
+      "register": "Neutral",
+      "context": "watch 뒤에 목적어 it과 동사원형이 이어져 눈의 움직임을 그린다.",
+      "attestation": "episode",
+      "evidence": "fall",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "fall over는 사람이 균형을 잃고 넘어지는 동작이다. 주어가 눈인지 확인한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02756821-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We watched the snow fall past the window.",
+          "ko": "우리는 눈이 창밖으로 내려가는 걸 봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "fall",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "rich",
+      "pos": "adjective",
+      "sense": "wn30-02021905-a",
+      "priority": 1,
+      "meaning_en": "Having considerable money or assets.",
+      "meaning_ko": "부유한",
+      "ipa": "/rɪtʃ/",
+      "register": "Neutral",
+      "context": "맥스는 계절에 대한 감상을 그 사람이 누리던 경제 사정과 연결한다.",
+      "attestation": "episode",
+      "evidence": "rich",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "rich in history는 역사가 풍부하다는 뜻이다. when you're rich는 사람의 생활 조건을 말한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02021905-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "You don't have to be rich to enjoy the park.",
+          "ko": "공원을 즐기는 데 부자일 필요는 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "rich",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "angel",
+      "pos": "noun",
+      "sense": "wn30-09538915-n",
+      "priority": 1,
+      "meaning_en": "A spiritual being often pictured with wings.",
+      "meaning_ko": "천사",
+      "ipa": "/ˈeɪndʒəl/",
+      "register": "Neutral",
+      "context": "snow angels의 모양을 알아야 맥스가 그 이름을 다른 사람들에게 씌우는 반전을 따라갈 수 있다.",
+      "attestation": "episode",
+      "evidence": "angels",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "angle은 각도다. angel에서는 /dʒ/가 들리고 angle은 /ŋɡ/다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-09538915-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The paper angel had two silver wings.",
+          "ko": "종이 천사에는 은빛 날개 두 개가 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "angel",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "park",
+      "pos": "noun",
+      "sense": "wn30-08615374-n",
+      "priority": 1,
+      "meaning_en": "An outdoor area set aside for public recreation.",
+      "meaning_ko": "도시에서 휴식·놀이를 하는 공원",
+      "ipa": "/pɑrk/",
+      "register": "Neutral",
+      "context": "길 건너 공원이 눈 놀이의 목적지다. 맥스가 말하는 집 앞 계단보다 활동 공간이 넓다.",
+      "attestation": "episode",
+      "evidence": "park",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "go to the park에서 park는 목적지, park the car에서 park는 동작이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-08615374-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The park across the road is open until dusk.",
+          "ko": "길 건너편 공원은 해 질 때까지 열려 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "park",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "white",
+      "pos": "adjective",
+      "sense": "wn30-00393105-a",
+      "priority": 1,
+      "meaning_en": "Having the color of clean snow.",
+      "meaning_ko": "흰색인",
+      "ipa": "/waɪt/",
+      "register": "Neutral",
+      "context": "눈과 천의 색이 서로 닮았다. 같은 단어를 사람에게 돌릴 때는 외모 놀림이라는 사회적 맥락이 더해진다.",
+      "attestation": "episode",
+      "evidence": "white",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a white sheet와 pale skin은 각각 색과 창백함이 중심이다. 실제 사람에게 외모 평가를 그대로 옮기지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00393105-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We picked white fabric for the backdrop.",
+          "ko": "우리는 배경용으로 흰 천을 골랐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "white",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "watch",
+      "pos": "verb",
+      "sense": "wn30-02150510-v",
+      "priority": 1,
+      "meaning_en": "To look attentively over a period of time.",
+      "meaning_ko": "한동안 주의를 두고 보다",
+      "ipa": "/wɑtʃ/",
+      "register": "Neutral",
+      "context": "발코니에서 눈이 떨어지는 과정을 관찰한다. 한 번 눈에 들어왔다는 뜻보다 지속성이 있다.",
+      "attestation": "episode",
+      "evidence": "watching",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "see는 지각한 사실, watch는 시선을 두고 보는 과정을 강조한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02150510-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Watch the shadow move across the floor.",
+          "ko": "그림자가 바닥을 가로질러 움직이는 걸 봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "watch",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "plan",
+      "pos": "noun",
+      "sense": "wn30-05898568-n",
+      "priority": 1,
+      "meaning_en": "A proposed course of action.",
+      "meaning_ko": "앞으로 할 일에 대한 계획",
+      "ipa": "/plæn/",
+      "register": "Neutral",
+      "context": "첫 질문은 눈에 관한 감상이 아니라 앞으로 취할 행동을 요구한다.",
+      "attestation": "episode",
+      "evidence": "plan",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a plan에는 실행할 단계가, a wish에는 바라는 결과가 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-05898568-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "What's our plan if the bus stops running?",
+          "ko": "버스가 끊기면 우린 어떻게 할까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "plan",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "reality check",
+      "pos": "noun",
+      "sense": "wn30-07418963-n",
+      "priority": 1,
+      "meaning_en": "An experience that makes a person reassess an assumption against reality.",
+      "meaning_ko": "기대와 현실의 차이를 깨닫게 하는 계기",
+      "ipa": "/riˈæləti tʃɛk/",
+      "register": "Neutral",
+      "context": "제목은 겨울 거처의 현실적 제약과 리얼리티 방송을 동시에 떠올리게 한다.",
+      "attestation": "title",
+      "evidence": "reality check",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "fact-check는 특정 주장의 진위를 확인하는 일이다. reality check는 스스로 기대를 낮추거나 상황을 재평가하는 계기도 된다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07418963-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The first heating bill was a reality check.",
+          "ko": "첫 난방비 고지서에 현실을 실감했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "reality check",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "balk",
+      "pos": "verb",
+      "sense": "wn30-02583545-v",
+      "priority": 3,
+      "meaning_en": "To stop short of agreeing or going along.",
+      "meaning_ko": "선뜻 응하지 않다, 반발하다",
+      "ipa": "/bɔk/",
+      "register": "Neutral",
+      "context": "캐럴라인이 반발하는 대상은 겨울 거처가 필요하다는 진단보다 피치에게 맡기자는 방법이다.",
+      "attestation": "synopsis",
+      "evidence": "balks",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "balk at + 명사 또는 동명사. hesitate는 잠시 망설이는 데 그칠 수 있고 balk는 제안에 제동을 거는 느낌이 강하다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02583545-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I balked at signing a blank form.",
+          "ko": "빈 양식에 서명하라는 데 선뜻 응할 수 없었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "balk",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "persuade",
+      "pos": "verb",
+      "sense": "wn30-00766418-v",
+      "priority": 3,
+      "meaning_en": "To bring someone to a decision or belief through reasons or appeal.",
+      "meaning_ko": "설득해 생각이나 행동을 바꾸다",
+      "ipa": "/pɚˈsweɪd/",
+      "register": "Neutral",
+      "context": "맥스가 캐럴라인을 설득하는 일과 피치를 설득하려는 계획은 목적어가 다르다.",
+      "attestation": "synopsis",
+      "evidence": "persuades",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "try to persuade는 성공을 보장하지 않는다. persuade someone that…과 persuade someone to…를 구별한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00766418-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We persuaded the owner to extend the stay.",
+          "ko": "우리는 주인을 설득해서 체류 기간을 늘렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "persuade",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "scheme",
+      "pos": "noun",
+      "sense": "wn30-05905348-n",
+      "priority": 3,
+      "meaning_en": "An organized plan to achieve a goal.",
+      "meaning_ko": "계획, 속셈이 있는 계책",
+      "ipa": "/skim/",
+      "register": "Neutral",
+      "context": "피치의 입양 의사가 방송에 나가려는 계획과 결부되어 동기의 순수성이 의심받는다.",
+      "attestation": "synopsis",
+      "evidence": "scheme",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "모든 scheme이 사기는 아니다. 같은 행동을 plan이라 부를 때보다 이 문맥에서는 계산적인 동기가 잘 느껴진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-05905348-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She wondered whether the offer was part of a publicity scheme.",
+          "ko": "그녀는 그 제안이 홍보를 위한 계책인지 궁금했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "scheme",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cast",
+      "pos": "verb",
+      "sense": "wn30-01710481-v",
+      "priority": 3,
+      "meaning_en": "To select someone for a role in a production.",
+      "meaning_ko": "배역·출연자로 뽑다",
+      "ipa": "/kæst/",
+      "register": "Neutral",
+      "context": "피치는 출연자로 선택되기를 바란다. 여기서 캐스팅하는 주체는 제작 쪽이다.",
+      "attestation": "synopsis",
+      "evidence": "cast",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "get cast는 결과, audition은 평가받는 과정이다. cast의 과거·과거분사도 cast다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01710481-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She was cast in a local production.",
+          "ko": "그녀는 지역 공연의 배역을 맡게 됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cast",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "adopt",
+      "pos": "verb",
+      "sense": "wn30-00413195-v",
+      "priority": 3,
+      "meaning_en": "To take a child or animal into one's family.",
+      "meaning_ko": "가족으로 맞아 기르다, 입양하다",
+      "ipa": "/əˈdɑpt/",
+      "register": "Neutral",
+      "context": "말을 잠깐 보관하는 일보다 관계와 책임에 더 큰 변화가 생길 수 있는 제안이다.",
+      "attestation": "synopsis",
+      "evidence": "adopt",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "board a horse는 숙식을 맡기는 거래일 수 있다. adopt는 가족으로 받아들이는 선택에 무게가 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00413195-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They adopted the pony after caring for it all winter.",
+          "ko": "그들은 겨우내 돌본 조랑말을 입양했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "adopt",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "backyard",
+      "pos": "noun",
+      "sense": "wn30-02772197-n",
+      "priority": 3,
+      "meaning_en": "The outdoor area immediately behind a house.",
+      "meaning_ko": "집 뒤에 딸린 마당",
+      "ipa": "/ˌbækˈjɑrd/",
+      "register": "Neutral",
+      "context": "체스트넛이 지금 머무는 공간이다. 겨울이 다가오면서 이 장소의 한계가 문제 된다.",
+      "attestation": "synopsis",
+      "evidence": "backyard",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a yard는 집 주변 땅일 수 있고 a stable은 말을 수용하는 시설이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02772197-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Our backyard has no covered area.",
+          "ko": "우리 뒷마당엔 지붕 있는 곳이 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "backyard",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "approach",
+      "pos": "verb",
+      "sense": "wn30-01849746-v",
+      "priority": 3,
+      "meaning_en": "To draw nearer in time.",
+      "meaning_ko": "시기가 다가오다",
+      "ipa": "/əˈproʊtʃ/",
+      "register": "Neutral",
+      "context": "계절 자체가 ‘다가온다’고 하여 결정을 미룰 수 없는 배경을 만든다.",
+      "attestation": "synopsis",
+      "evidence": "approaching",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "approach the owner는 사람에게 다가가거나 제안을 꺼내는 다른 구조다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01849746-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "With winter approaching, the evenings got shorter.",
+          "ko": "겨울이 다가오면서 저녁이 짧아졌어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "approach",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "anymore",
+      "pos": "adverb",
+      "sense": "wn30-00031606-a",
+      "priority": 3,
+      "meaning_en": "Any longer, typically in a negative statement.",
+      "meaning_ko": "부정문에서 ‘더는’",
+      "ipa": "/ˌɛniˈmɔr/",
+      "register": "Neutral",
+      "context": "예전에는 마당에서 지냈지만 앞으로는 계속 그러기 어렵다는 변화다.",
+      "attestation": "synopsis",
+      "evidence": "anymore",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "not anymore는 전과 달라졌다는 뜻이다. never는 애초부터 그런 적 없다는 말이 될 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00031606-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We can't keep the boxes outside anymore.",
+          "ko": "이제 상자를 계속 밖에 둘 수는 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "anymore",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "lodging",
+      "pos": "noun",
+      "sense": "wn30-03546340-n",
+      "priority": 3,
+      "meaning_en": "Accommodation where someone can stay.",
+      "meaning_ko": "머무를 거처, 숙소",
+      "ipa": "/ˈlɑdʒɪŋ/",
+      "register": "Neutral",
+      "context": "거처를 찾는 대상을 말처럼 인격화해 job과 lodging을 연결한다.",
+      "attestation": "synopsis",
+      "evidence": "lodging",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "동작으로서의 lodging a complaint는 민원을 제기하는 일이다. winter와 함께 읽으면 여기서는 거처다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03546340-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The farm offered overnight lodging for riders.",
+          "ko": "그 농장은 기수들에게 하룻밤 묵을 숙소를 제공했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "lodging",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "audition",
+      "pos": "verb",
+      "sense": "wn30-01718535-v",
+      "priority": 3,
+      "meaning_en": "To perform or present oneself in hopes of being selected.",
+      "meaning_ko": "배역·출연을 위해 심사를 받다",
+      "ipa": "/ɔˈdɪʃən/",
+      "register": "Neutral",
+      "context": "피치는 방송 출연을 원하고 오디션에 응한다. 출연이 확정된 상태는 아니다.",
+      "attestation": "synopsis",
+      "evidence": "auditions",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "audition for a role에서 for 뒤는 노리는 자리다. interview는 더 넓은 의미의 면접이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01718535-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She auditioned for a small part last week.",
+          "ko": "그녀는 지난주에 작은 배역 오디션을 봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "audition",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "babysit",
+      "pos": "verb",
+      "sense": "wn30-02456270-v",
+      "priority": 3,
+      "meaning_en": "To look after children temporarily while their usual caregiver is away.",
+      "meaning_ko": "보호자를 대신해 아이를 돌보다",
+      "ipa": "/ˈbeɪbiˌsɪt/",
+      "register": "Neutral",
+      "context": "맥스와 피치가 어떤 관계인지 설명하는 동사다. 두 사람이 사적으로 얼마나 친한지는 이 동사로 정할 수 없다.",
+      "attestation": "synopsis",
+      "evidence": "babysits",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "raise는 장기간 양육하다. babysat은 과거형이고 babysitted가 아니다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02456270-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I babysat the twins while their mom worked.",
+          "ko": "엄마가 일하는 동안 내가 쌍둥이를 돌봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "babysit",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "twin",
+      "pos": "noun",
+      "sense": "wn30-10734394-n",
+      "priority": 3,
+      "meaning_en": "One of two children born from the same pregnancy.",
+      "meaning_ko": "쌍둥이 중 한 명",
+      "ipa": "/twɪn/",
+      "register": "Neutral",
+      "context": "줄거리는 맥스가 맡아 돌보는 아이들이 쌍둥이라는 정보로 피치를 소개한다.",
+      "attestation": "synopsis",
+      "evidence": "twins",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "twins라고 해도 일란성인지, 성별이 같은지는 정해지지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-10734394-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One twin fell asleep before the other.",
+          "ko": "쌍둥이 중 한 명이 다른 아이보다 먼저 잠들었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "twin",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "meanwhile",
+      "pos": "adverb",
+      "sense": "wn30-00065184-a",
+      "priority": 3,
+      "meaning_en": "At the same time in another part of the story.",
+      "meaning_ko": "한편, 그와 나란히",
+      "ipa": "/ˈminˌwaɪl/",
+      "register": "Neutral",
+      "context": "회차 소개에서 말의 겨울 거처와 피치의 방송 기회를 잇는 전환어다.",
+      "attestation": "synopsis",
+      "evidence": "meanwhile",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "therefore는 인과, meanwhile은 병행이다. 잇달아 서술됐다고 앞일이 뒷일의 원인은 아니다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00065184-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The staff set up the camera. Meanwhile, we waited outside.",
+          "ko": "직원들은 카메라를 설치했다. 그동안 우리는 밖에서 기다렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "meanwhile",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "winter",
+      "pos": "noun",
+      "sense": "wn30-15237782-n",
+      "priority": 3,
+      "meaning_en": "The coldest season of the year.",
+      "meaning_ko": "겨울, 겨울철",
+      "ipa": "/ˈwɪntɚ/",
+      "register": "Neutral",
+      "context": "for the winter는 말이 지낼 기간을 설명한다. 단순히 하루 눈이 오는 상황보다 길다.",
+      "attestation": "synopsis",
+      "evidence": "winter",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "in winter는 계절을, for the winter는 일정 기간 머무는 목적이나 범위를 나타낼 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-15237782-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They're renting the barn for the winter.",
+          "ko": "그들은 겨울 동안 헛간을 빌릴 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "winter",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "job",
+      "pos": "noun",
+      "sense": "wn30-00582388-n",
+      "priority": 3,
+      "meaning_en": "Paid work or a position involving work.",
+      "meaning_ko": "돈이나 보상을 얻는 일자리",
+      "ipa": "/dʒɑb/",
+      "register": "Neutral",
+      "context": "말에게 일을 구해 준다는 식의 줄거리 요약은 사람의 생계 어휘를 동물에게 적용한다.",
+      "attestation": "synopsis",
+      "evidence": "job",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a job for the winter는 겨울 한철 일자리다. 영구적인 직업인지는 알 수 없다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00582388-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The owner offered me a job for the winter.",
+          "ko": "주인은 내게 겨울 한철 일자리를 제안했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "job",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stable",
+      "pos": "noun",
+      "sense": "wn30-04294879-n",
+      "priority": 5,
+      "meaning_en": "A building equipped to house horses.",
+      "meaning_ko": "마구간",
+      "ipa": "/ˈsteɪbəl/",
+      "register": "Neutral",
+      "context": "겨울 거처를 영어로 구체화하는 연습이다. 말을 어디에 맡기는지 묻는 문장에 쓸 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "stable은 시설 전체, stall은 그 안의 한 칸이다. 형용사 stable은 ‘안정된’이라는 별도 뜻이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04294879-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Is there a stable near the city?",
+          "ko": "도시 근처에 마구간이 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stable",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stall",
+      "pos": "noun",
+      "sense": "wn30-04299370-n",
+      "priority": 5,
+      "meaning_en": "A compartment for one animal inside a stable.",
+      "meaning_ko": "마구간의 한 칸",
+      "ipa": "/stɔl/",
+      "register": "Neutral",
+      "context": "말 한 마리가 쓸 공간이 있는지 확인하는 어휘다. 시설 전체가 비었다는 뜻과 다르다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a market stall은 가판대, an empty stall at the stable은 말 한 마리 자리다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04299370-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They have one stall free until March.",
+          "ko": "그곳엔 3월까지 비는 마방이 하나 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stall",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "board",
+      "pos": "verb",
+      "sense": "wn30-01176897-v",
+      "priority": 5,
+      "meaning_en": "To provide meals and accommodation for a person or animal.",
+      "meaning_ko": "동물에게 먹이와 거처를 제공하다",
+      "ipa": "/bɔrd/",
+      "register": "Neutral",
+      "context": "임시로 말을 맡기는 방안과 영구 입양을 비교하는 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "board a horse와 board a train은 목적어가 의미를 가른다. boarding fee는 이 맥락에선 위탁 비용이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01176897-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does the farm board horses for just one month?",
+          "ko": "그 농장은 딱 한 달만 말 위탁도 받나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "board",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "upkeep",
+      "pos": "noun",
+      "sense": "wn30-01216191-n",
+      "priority": 5,
+      "meaning_en": "The ongoing expense or work needed to support something or someone.",
+      "meaning_ko": "계속 돌보는 데 드는 비용·수고",
+      "ipa": "/ˈʌpˌkip/",
+      "register": "Neutral",
+      "context": "말을 한 번 데려오는 일과 겨우내 유지하는 일을 분리해 말할 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "purchase price는 일회성, upkeep에는 사료비처럼 반복되는 지출이 들어간다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-01216191-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The purchase was cheap, but the upkeep wasn't.",
+          "ko": "사는 값은 쌌지만 유지비는 그렇지 않았어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "upkeep",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "hay",
+      "pos": "noun",
+      "sense": "wn30-07802026-n",
+      "priority": 5,
+      "meaning_en": "Grass cut and dried for animal feed.",
+      "meaning_ko": "가축 먹이로 말린 풀, 건초",
+      "ipa": "/heɪ/",
+      "register": "Neutral",
+      "context": "말의 겨울 생활에서 누가 먹이를 제공할지 질문할 때 쓸 말이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "straw는 곡식을 수확한 뒤의 줄기로 깔짚 등에 쓴다. 두 단어 모두 ‘짚’으로 번역하면 역할이 흐려진다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-07802026-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does the boarding fee include hay?",
+          "ko": "위탁 비용에 건초가 포함되나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "hay",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tack",
+      "pos": "noun",
+      "sense": "wn30-04295081-n",
+      "priority": 5,
+      "meaning_en": "Equipment used on a horse, including its saddle and bridle.",
+      "meaning_ko": "안장·굴레 등 말 장구",
+      "ipa": "/tæk/",
+      "register": "Neutral",
+      "context": "말을 맡기면서 어떤 장비를 가져와야 하는지 묻는 확장 표현이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a tack은 압정일 수 있지만 승마 장비라는 뜻은 보통 불가산이다. a piece of tack이라고 센다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-04295081-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Leave the tack in the dry room.",
+          "ko": "말 장구는 건조한 방에 두세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tack",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "bridle",
+      "pos": "noun",
+      "sense": "wn30-02900160-n",
+      "priority": 5,
+      "meaning_en": "Headgear used to guide a horse.",
+      "meaning_ko": "말 머리에 씌우는 굴레",
+      "ipa": "/ˈbraɪdəl/",
+      "register": "Neutral",
+      "context": "동물 돌봄을 소재로 한 글에서 tack에 속하는 물건 하나를 알아보는 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "reins는 손에 잡는 고삐다. bridal과 발음이 비슷하지만 bridal gown은 신부 드레스다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02900160-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The bridle was hanging beside the saddle.",
+          "ko": "굴레가 안장 옆에 걸려 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "bridle",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "chestnut",
+      "pos": "noun",
+      "sense": "wn30-02388735-n",
+      "priority": 5,
+      "meaning_en": "A horse with a reddish-brown coat.",
+      "meaning_ko": "밤색 털의 말",
+      "ipa": "/ˈtʃɛsˌnʌt/",
+      "register": "Neutral",
+      "context": "Chestnut은 이 화에서 특정 말의 이름이다. 소문자 일반명사로 같은 철자가 쓰일 수 있어 함께 익힌다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a chestnut은 먹는 밤일 수도 있다. 이름만으로 극 중 말의 품종이나 성질을 판정하지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02388735-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A chestnut stood beside a gray horse.",
+          "ko": "밤색 말 한 마리가 회색 말 옆에 서 있었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "chestnut",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "flax",
+      "pos": "noun",
+      "sense": "wn30-14869829-n",
+      "priority": 5,
+      "meaning_en": "The plant fiber spun into linen thread.",
+      "meaning_ko": "리넨을 만드는 아마 섬유",
+      "ipa": "/flæks/",
+      "register": "Neutral",
+      "context": "눈을 linen에 비유하는 구절에서 ‘흰 천’과 ‘무엇으로 짠 천인가’를 갈라 보는 심화어다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "flax는 원료, linen은 그 섬유로 만든 실이나 직물이다. 모든 흰 천이 리넨인 것은 아니다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-14869829-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The label says the linen is made from flax.",
+          "ko": "라벨에는 그 리넨이 아마 섬유로 만들어졌다고 적혀 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "flax",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "landing",
+      "pos": "noun",
+      "sense": "wn30-03638511-n",
+      "priority": 5,
+      "meaning_en": "A level platform in a flight of stairs.",
+      "meaning_ko": "계단의 평평한 층계참",
+      "ipa": "/ˈlændɪŋ/",
+      "register": "Neutral",
+      "context": "stoop의 그림을 보고 사람이 어느 평평한 부분에 서 있는지 설명할 때 쓴다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "landing은 층계참에도 비행기의 착륙에도 쓴다. at the top of the steps가 위치 뜻을 고른다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03638511-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Put the box on the landing, clear of the steps.",
+          "ko": "계단을 막지 않게 상자를 층계참에 둬.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "landing",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "threshold",
+      "pos": "noun",
+      "sense": "wn30-03223686-n",
+      "priority": 5,
+      "meaning_en": "The sill at the bottom of a doorway.",
+      "meaning_ko": "문의 아래 경계, 문지방",
+      "ipa": "/ˈθrɛʃˌhoʊld/",
+      "register": "Neutral",
+      "context": "길·현관 계단·실내를 차례로 설명하면서 실내에 들어서기 직전의 경계를 지칭한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "stoop은 사람이 서거나 오르는 바깥 공간, threshold는 안과 밖이 갈리는 지점이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-03223686-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Wipe your boots before you cross the threshold.",
+          "ko": "문지방을 넘기 전에 부츠를 닦아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "threshold",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "snowdrift",
+      "pos": "noun",
+      "sense": "wn30-09438940-n",
+      "priority": 5,
+      "meaning_en": "A bank of snow formed by wind.",
+      "meaning_ko": "바람에 밀려 쌓인 눈더미",
+      "ipa": "/ˈsnoʊˌdrɪft/",
+      "register": "Neutral",
+      "context": "눈에 가려져 보이지 않는다는 농담을 풍경 묘사로 확장한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "snowfall은 내리는 눈이나 적설량, drift는 바람이 한쪽에 만들어 놓은 형태다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-09438940-n"
+        },
+        {
+          "title": "발음 근거",
+          "body": "CMUdict에서 구성어 snow와 drift를 각각 대조했다. 표시는 두 요소를 이은 일반 미국식 합성어 연습 발음이며, 이 회차 발췌문에는 snowdrift가 나오지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A snowdrift hid the bottom step.",
+          "ko": "바람에 쌓인 눈더미가 맨 아래 계단을 가렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "snowdrift",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "flurry",
+      "pos": "noun",
+      "sense": "wn30-11508578-n",
+      "priority": 5,
+      "meaning_en": "A brief, light fall of snow.",
+      "meaning_ko": "잠깐 흩날리는 눈발",
+      "ipa": "/ˈflɝi/",
+      "register": "Neutral",
+      "context": "눈이 얼마나 오래, 세게 오는지 구체화할 때 유용한 일기예보 어휘다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "a flurry of emails에서는 짧은 동안 몰리는 일을 비유한다. flurries는 폭설을 보장하지 않는다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-11508578-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A few flurries blew past the balcony.",
+          "ko": "발코니 앞으로 눈발이 잠깐씩 흩날렸어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "flurry",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "stoop",
+      "pos": "verb",
+      "sense": "wn30-02062632-v",
+      "priority": 5,
+      "meaning_en": "To bend the upper body forward or down.",
+      "meaning_ko": "상체를 앞으로 굽히다",
+      "ipa": "/stup/",
+      "register": "Neutral",
+      "context": "발췌문의 장소 명사와 같은 철자의 동사를 비교한다. 동사 뜻은 여기서 추가로 익히는 뜻이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "on the stoop에는 관사가 있고 stoop to pick it up에는 행동의 목적이 따른다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02062632-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I had to stoop to read the tag.",
+          "ko": "꼬리표를 읽으려고 몸을 굽혀야 했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "stoop",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "audition",
+      "pos": "noun",
+      "sense": "wn30-00794614-n",
+      "priority": 5,
+      "meaning_en": "A trial performance used to judge a potential performer.",
+      "meaning_ko": "출연자를 선발하는 실기 심사",
+      "ipa": "/ɔˈdɪʃən/",
+      "register": "Neutral",
+      "context": "줄거리의 동사 auditions를 명사로 바꿔 오디션 일정이나 결과를 물어볼 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "have an audition은 심사가 잡혀 있다는 뜻일 수 있다. have a role은 이미 배역을 맡았다는 말이다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00794614-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My audition is tomorrow, and I still need to rehearse.",
+          "ko": "내 오디션은 내일인데 아직 연습해야 해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "audition",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "casting",
+      "pos": "noun",
+      "sense": "wn30-00161603-n",
+      "priority": 5,
+      "meaning_en": "The selection of performers for roles.",
+      "meaning_ko": "출연자를 고르고 배정하는 일",
+      "ipa": "/ˈkæstɪŋ/",
+      "register": "Neutral",
+      "context": "피치의 행동을 지원자 시점에서 제작진 시점으로 바꾸는 어휘다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "casting은 선정 과정, cast는 선발된 출연진이다. casting call은 모집 공고나 공개 심사다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00161603-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Casting begins before filming starts.",
+          "ko": "출연자 선발은 촬영 전에 시작돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "casting",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tryout",
+      "pos": "noun",
+      "sense": "wn30-00794614-n",
+      "priority": 5,
+      "meaning_en": "A test of someone's suitability for a performing role.",
+      "meaning_ko": "선발 시험, 테스트",
+      "ipa": "/ˈtraɪˌaʊt/",
+      "register": "Neutral",
+      "context": "audition의 일상적 인접어다. 공연뿐 아니라 운동팀의 선발도 이렇게 부를 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "명사 a tryout과 동사 try out for를 띄어 쓰는 방식과 강세로 구분한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-00794614-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The tryout lasts only ten minutes.",
+          "ko": "선발 시험은 10분밖에 안 걸려.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tryout",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "unscripted",
+      "pos": "adjective",
+      "sense": "wn30-02213377-a",
+      "priority": 5,
+      "meaning_en": "Not delivered from a predetermined script.",
+      "meaning_ko": "대본으로 미리 정해 두지 않은",
+      "ipa": "/ʌnˈskrɪptɪd/",
+      "register": "Neutral",
+      "context": "reality TV를 설명할 때 나오는 어휘다. 카메라·선발·편집의 존재와 대사의 사전 작성 여부는 다른 문제다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "unrehearsed는 연습하지 않았다는 말이다. 대본 없는 인터뷰도 질문에 대비해 연습할 수 있다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-02213377-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The conversation was unscripted, but the scene was edited.",
+          "ko": "대화는 대본 없이 진행됐지만 장면은 편집됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "unscripted",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "incentive",
+      "pos": "noun",
+      "sense": "wn30-09179776-n",
+      "priority": 5,
+      "meaning_en": "Something that motivates a person to act.",
+      "meaning_ko": "행동을 유도하는 동기·유인",
+      "ipa": "/ɪnˈsɛntɪv/",
+      "register": "Neutral",
+      "context": "말을 맡으려는 의사에 방송 출연 기대가 어떤 동기를 더하는지 분석할 때 쓴다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "motive는 개인의 이유를, incentive는 그 행동을 매력적으로 만드는 조건을 부각한다."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-09179776-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Would she offer help without that incentive?",
+          "ko": "그런 유인이 없어도 그녀가 돕겠다고 할까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "incentive",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "consent",
+      "pos": "noun",
+      "sense": "wn30-06689667-n",
+      "priority": 5,
+      "meaning_en": "Permission given for something to happen.",
+      "meaning_ko": "동의, 허락",
+      "ipa": "/kənˈsɛnt/",
+      "register": "Neutral",
+      "context": "거처 제공에 동의하는 것과 촬영에 동의하는 것이 같은지 묻는 말하기 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "뜻을 가르는 단서",
+          "body": "permission을 주는 사람과 받는 사람을 밝혀야 한다. 동의한 범위도 함께 설명하자."
+        },
+        {
+          "title": "사전 의미",
+          "body": "Princeton WordNet 3.0 · wn30-06689667-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We have consent to visit, but not to film.",
+          "ko": "방문 허락은 받았지만 촬영 동의는 받지 못했어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "consent",
+      "audio_basis": "general-us",
+      "sources": [
+        "wordnet",
+        "cmu"
+      ]
+    },
+    {
+      "kind": "scene",
+      "lemma": "A weather question changes subject",
+      "pos": "scene",
+      "sense": "a-weather-question-changes-subject",
+      "priority": 2,
+      "meaning_en": "A practical question receives an emotional answer.",
+      "meaning_ko": "대책을 묻는데 추억으로 답하는 순간",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "앞부분의 질문은 눈이 오면 어떻게 할 것인지를 묻는다. 그런데 답은 발코니에서 눈 내리는 모습을 보던 기억으로 향한다. 상대가 대답을 회피했다고 단정하기 전에 무엇을 ‘눈’에서 먼저 떠올리는지 비교하자.",
+      "attestation": "episode",
+      "evidence": "what's the plan",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "질문에는 plan과 do가, 답의 그림에는 watching과 running이 실린다. 듣다가 ‘행동 계획은 아직 남았다’고 표시해 두면 화제 변화를 놓치지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I love this weather too. Where can we stay tonight, though?",
+          "ko": "나도 이런 날씨 좋아해. 그런데 오늘 밤은 어디 묵을 수 있을까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I love this weather too. Where can we stay tonight, though?",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "From balcony to stoop",
+      "pos": "scene",
+      "sense": "from-balcony-to-stoop",
+      "priority": 2,
+      "meaning_en": "An elevated viewpoint gives way to a street-level counterimage.",
+      "meaning_ko": "같은 눈에서 두 생활 반경이 보이다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "캐럴라인은 발코니 문에서 공원으로 시선을 옮긴다. 맥스는 집 앞 계단에 시선을 붙들어 놓는다. 날씨는 같아도 관찰자가 움직일 수 있는 공간과 떠올리는 사람이 다르다.",
+      "attestation": "episode",
+      "evidence": "stoop",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "장소를 지도로만 읽지 말고 누가 어디서 안전하게 구경하고 누구를 농담의 대상으로 삼는지도 듣자. 냉소적인 이미지는 실제 목격 기록이 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "From here it looks peaceful; down on the steps it's slippery.",
+          "ko": "여기서 보면 평화롭지만 저 아래 계단은 미끄러워.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "From here it looks peaceful; down on the steps it's slippery.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "The agreement inside the disagreement",
+      "pos": "scene",
+      "sense": "the-agreement-inside-the-disagreement",
+      "priority": 1,
+      "meaning_en": "Accepting a problem leaves the proposed solution open to dispute.",
+      "meaning_ko": "문제에는 동의해도 해법에는 반대할 수 있다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "줄거리의 두 설득을 분리한다. 첫째는 마당에서 겨울을 나기 어렵다는 판단, 둘째는 피치가 말을 맡도록 하자는 제안이다. 캐럴라인의 저항은 둘째 단계에서 나온다.",
+      "attestation": "synopsis",
+      "evidence": "balks at her plan",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "She balks at the plan을 ‘말을 구할 필요가 없다고 한다’로 요약하면 반대의 범위가 달라진다. at 다음 내용을 목적어로 복원하자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I agree we need a new place. I'm unsure about this offer.",
+          "ko": "새 거처가 필요하다는 데는 동의해. 이 제안은 잘 모르겠어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I agree we need a new place. I'm unsure about this offer.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "scene",
+      "lemma": "Whose audition is it?",
+      "pos": "scene",
+      "sense": "whose-audition-is-it",
+      "priority": 2,
+      "meaning_en": "The potential helper also stands to gain visibility.",
+      "meaning_ko": "도움을 주는 사람에게도 이해관계가 있다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "피치는 자신의 오디션이라는 별도 목표가 있다. 말을 맡아 주는 행동이 주는 이익을 양쪽 인물의 관점에서 따로 적어 보자.",
+      "attestation": "synopsis",
+      "evidence": "auditions for",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "출연을 원한다는 사실과 실제 선발 결과, 말의 최종 거처는 별개의 사실이다. 이 두 요약만으로 확인되지 않은 결말을 덧붙이지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The offer helps the horse, but what does the host get out of it?",
+          "ko": "그 제안이 말에겐 도움이 되지만, 제공자는 뭘 얻지?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The offer helps the horse, but what does the host get out of it?",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "culture",
+      "lemma": "A New York stoop",
+      "pos": "culture",
+      "sense": "a-new-york-stoop",
+      "priority": 1,
+      "meaning_en": "A stoop links a front door and the public sidewalk.",
+      "meaning_ko": "뉴욕 집 앞 계단은 어디까지인가",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "한국어 ‘현관’만으로는 실내 신발 벗는 공간으로 떠올리기 쉽다. 발췌문 속 stoop은 건물 앞 바깥 계단이나 층계참이다. balcony에서 멀리 눈을 보던 시선이 마지막에는 보도 높이로 내려온다.",
+      "attestation": "episode",
+      "evidence": "stoop",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Open Dictionary의 건축 뜻은 북미, 특히 미국 북동부·뉴욕 용법으로 표시된다. 사람을 만나 앉을 수 있는 경계 공간을 상상하되 실제 촬영지 주소를 추정하지 않는다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "첫 공간의 소유격 my와 마지막 공간의 our까지 들으면 개인의 추억이 함께 사는 현재로 돌아오는 것도 포착할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I left it on the stoop, not inside the hallway.",
+          "ko": "복도 안이 아니라 바깥 현관 계단에 놨어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I left it on the stoop, not inside the hallway.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "stoop-history"
+      ],
+      "figure": {
+        "layout": "scene",
+        "title": "눈 오는 날, 문 밖의 두 공간",
+        "caption": "건축 어휘를 설명하기 위한 자체 삽화. 드라마 촬영장이나 실제 주소를 재현한 그림이 아니다.",
+        "panels": [
+          {
+            "label": "왼쪽 · 보도에서 위로",
+            "value": "stoop",
+            "detail": "현관문에 닿기 위해 밖에서 올라가는 계단과 평평한 참.",
+            "pin": null
+          },
+          {
+            "label": "오른쪽 · 위층 문에서 밖으로",
+            "value": "balcony",
+            "detail": "실내에서 나가 바깥을 내려다보는 돌출 공간.",
+            "pin": null
+          }
+        ],
+        "question": "택배를 sidewalk에서 몇 걸음 올라가 놓았다고 하면 어느 쪽이 더 자연스러울까?",
+        "answer": "일반적인 집 앞 배달이라면 stoop이다. balcony라면 대개 위층 실내를 거쳐야 한다.",
+        "image": "winter-stoop.webp"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Snow angels",
+      "pos": "culture",
+      "sense": "snow-angels",
+      "priority": 1,
+      "meaning_en": "Moving arms and legs in snow can leave an angel-shaped impression.",
+      "meaning_ko": "눈 천사는 사람일까, 흔적일까?",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "눈 위에 등을 대고 누워 팔과 다리를 벌렸다 모으면 날개와 옷자락 같은 자국이 남는다. 캐럴라인의 make와 맥스의 see 사이에 눈놀이 흔적이 사람을 가리키는 표현으로 바뀐다.",
+      "attestation": "episode",
+      "evidence": "snow angels",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "한국어로 ‘눈사람’이라고 뭉뚱그리면 눈을 뭉쳐 쌓는 입체 조형물을 상상하게 된다. 자국의 납작한 윤곽이 있어야 뒤의 거친 이미지와 형태가 연결된다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "make snow angels에서는 make의 목적어가 사람이 아니라 놀이로 만든 모양이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The wings were still visible after the children got up.",
+          "ko": "아이들이 일어난 뒤에도 날개 자국이 보였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The wings were still visible after the children got up.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": {
+        "layout": "sequence",
+        "title": "눈 천사 자국의 세 단계",
+        "caption": "놀이 동작을 풀어 쓴 독해용 순서도.",
+        "panels": [
+          {
+            "label": "눕기",
+            "value": "lie on your back",
+            "detail": "눈 위에 등을 대고 눕는다.",
+            "pin": null
+          },
+          {
+            "label": "쓸기",
+            "value": "sweep arms and legs",
+            "detail": "팔과 다리를 벌렸다 모으면 양옆에 흔적이 난다.",
+            "pin": null
+          },
+          {
+            "label": "일어나기",
+            "value": "leave an outline",
+            "detail": "사람이 떠난 자리에 날개 모양이 남는다.",
+            "pin": null
+          }
+        ],
+        "question": "맥스의 응수에서 ‘자국을 남긴 사람이 떠난다’는 전제는 어떻게 뒤집힐까?",
+        "answer": "떠나고 남은 예쁜 자국을 기다렸는데, 계단에 그대로 붙은 사람이라는 과장된 이미지가 등장한다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "TriBeCa in a show pitch",
+      "pos": "culture",
+      "sense": "tribeca-in-a-show-pitch",
+      "priority": 2,
+      "meaning_en": "A neighborhood name can position a television concept socially.",
+      "meaning_ko": "지명 하나로 출연 기획의 분위기 만들기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "TriBeCa는 맨해튼 남부의 지역명이다. Triangle Below Canal Street에서 따온 이름으로 알려져 있다. 회차 요약에서는 피치가 노리는 프로그램 명칭에 붙어 장소가 곧 사회적 이미지처럼 작용한다.",
+      "attestation": "synopsis",
+      "evidence": "TriBeCa",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "허구 속 프로그램 언급을 실제로 같은 이름의 독립 시즌이 방영됐다는 증거로 읽지 않는다. 또 그 동네에 산다고 누구나 부유한 것도 아니다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "of + 지명으로 프로그램이 내세우는 장소와 집단을 짐작할 수 있다."
+        },
+        {
+          "title": "TriBeCa와 Tribeca",
+          "body": "가운데 대문자가 있는 철자는 Triangle, Below, Canal의 일부를 눈에 띄게 한다. Tribeca라고 적어도 같은 지명이다. 뉴욕이라는 도시 전체와 맨해튼 안의 동네를 구별해서 요약해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The pitch names a neighborhood before it introduces a single person.",
+          "ko": "그 기획은 사람 한 명을 소개하기도 전에 동네 이름부터 내세워.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The pitch names a neighborhood before it introduces a single person.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "tribeca"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "지명, 구역, 프로그램 구상 구분하기",
+        "caption": "실제 지리와 회차 소개의 허구적 기획을 구분한 표.",
+        "panels": [
+          {
+            "label": "도시 구역",
+            "value": "Manhattan",
+            "detail": "뉴욕시의 자치구 중 하나.",
+            "pin": null
+          },
+          {
+            "label": "동네",
+            "value": "TriBeCa",
+            "detail": "맨해튼 안에서 더 좁은 지역을 가리킨다.",
+            "pin": null
+          },
+          {
+            "label": "회차 속 이름",
+            "value": "Real Housewives of TriBeCa",
+            "detail": "출연 희망과 결부된 프로그램 구상으로 읽는다.",
+            "pin": null
+          }
+        ],
+        "question": "이 이름이 나왔다는 것만으로 피치가 방송 출연자인가?",
+        "answer": "이름은 구상의 배경을 줄 뿐이다. 선발 여부는 다른 근거가 필요하다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "A reality show still needs casting",
+      "pos": "culture",
+      "sense": "a-reality-show-still-needs-casting",
+      "priority": 2,
+      "meaning_en": "An unscripted format can still select its participants.",
+      "meaning_ko": "‘리얼’인데 오디션을 보는 이유",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "오디션은 대사를 외운 배우에게만 해당하지 않는다. 여기서 피치가 보여 주려는 것은 출연자로서 흥미로울 가능성이다. 포맷의 이름과 출연자 선발 절차를 갈라 들어야 한다.",
+      "attestation": "synopsis",
+      "evidence": "get cast",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "audition for는 출연을 시도하는 단계, get cast는 선택되는 단계다. 누가 카메라를 들고 무엇을 찍었는지는 출처로 확인한 범위에 머문다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "get cast에서 cast가 과거형처럼 바뀌지 않아도 수동 의미다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The producers are choosing people for the show this week.",
+          "ko": "제작진은 이번 주에 프로그램에 나올 사람들을 고르고 있어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The producers are choosing people for the show this week.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "tv11",
+        "wordnet"
+      ],
+      "figure": {
+        "layout": "sequence",
+        "title": "지원하는 쪽과 선택하는 쪽",
+        "caption": "오디션 과정을 일반화한 도식. 회차의 최종 합격 여부를 표시하지 않는다.",
+        "panels": [
+          {
+            "label": "지원자",
+            "value": "audition for",
+            "detail": "자신을 보여 주고 평가를 받는다.",
+            "pin": null
+          },
+          {
+            "label": "제작진",
+            "value": "cast someone",
+            "detail": "누구에게 자리를 줄지 선택한다.",
+            "pin": null
+          },
+          {
+            "label": "선발된 사람",
+            "value": "be cast in",
+            "detail": "결정의 결과를 자신의 입장에서 말한다.",
+            "pin": null
+          }
+        ],
+        "question": "She auditioned를 She was cast로 옮기면 새로 추가되는 정보는?",
+        "answer": "합격 여부다. 원래 문장은 심사에 응했다는 것만 보장한다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Board, foster or adopt?",
+      "pos": "culture",
+      "sense": "board-foster-or-adopt",
+      "priority": 2,
+      "meaning_en": "Temporary care, paid boarding and adoption imply different commitments.",
+      "meaning_ko": "거처 제공과 입양의 책임 비교",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "한국어로 다 ‘맡아 준다’고 하면 캐럴라인이 문제 삼는 조건이 사라진다. 피치에게 입양을 권하는 줄거리와 구별해 실제 대화에서는 누가 비용을 부담하고 언제 돌려보내는지 묻는다.",
+      "attestation": "synopsis",
+      "evidence": "adopt Chestnut",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "동물 위탁 조건은 시설마다 다르다. 아래 표는 계약이나 극 중 합의가 아니라 요청을 구체화하는 말하기 도구다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "help라는 좋은 의도만으로는 말의 거처 조건이 확정되지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could you board him for six weeks while we look for a permanent home?",
+          "ko": "영구 거처를 찾을 동안 6주간 위탁을 받아 주실 수 있나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Could you board him for six weeks while we look for a permanent home?",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "wordnet"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "누가 언제까지 책임지나",
+        "caption": "일반적인 쓰임을 대비한다. 비용과 기간은 개별 합의 사항이다.",
+        "panels": [
+          {
+            "label": "board",
+            "value": "위탁 숙식",
+            "detail": "비용·포함 서비스·기간을 묻는다.",
+            "pin": null
+          },
+          {
+            "label": "foster",
+            "value": "임시 보호",
+            "detail": "다음 거처까지 누가 돌볼지 묻는다.",
+            "pin": null
+          },
+          {
+            "label": "adopt",
+            "value": "입양",
+            "detail": "장기적인 새 보호자가 될지를 묻는다.",
+            "pin": null
+          }
+        ],
+        "question": "겨울만 위탁하려는 사람에게 adopt로 부탁하면 무엇이 달라질까?",
+        "answer": "겨울 이후까지 보호자가 되어 달라는 훨씬 큰 약속으로 들릴 수 있다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Fresh linen as a winter image",
+      "pos": "culture",
+      "sense": "fresh-linen-as-a-winter-image",
+      "priority": 2,
+      "meaning_en": "A simile transfers qualities of a household textile to falling snow.",
+      "meaning_ko": "눈을 아마포에 비유할 때 더해지는 감각",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "white만으로 전해지는 색에 fresh linen을 더하면 막 꺼낸 천의 깨끗함과 정돈된 실내가 연상된다. 같은 눈을 집 밖의 위험과 연결하는 맥스의 다음 말과 충돌한다.",
+      "attestation": "episode",
+      "evidence": "fresh white linen",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "linen은 직물의 이름이다. 단서가 허용하는 것은 화자가 선택한 비유까지이며, 부유한 집만 리넨을 쓴다는 일반화를 만들 필요는 없다."
+        },
+        {
+          "title": "시청 중 확인할 점",
+          "body": "비유는 눈의 물질을 설명하는 문장이 아니라 캐럴라인이 무엇에 친숙한지 보여 주는 선택이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She compared the untouched field to freshly laid sheets.",
+          "ko": "그녀는 발자국 없는 들판을 갓 깐 시트에 비유했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "She compared the untouched field to freshly laid sheets.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "linen-history"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "title": "같은 눈, 다른 비유의 재료",
+        "caption": "구체적인 단어에서 화자의 태도를 읽는 표.",
+        "panels": [
+          {
+            "label": "색",
+            "value": "white",
+            "detail": "눈과 천의 시각적 공통점.",
+            "pin": null
+          },
+          {
+            "label": "상태",
+            "value": "fresh",
+            "detail": "손대지 않은 깨끗함을 떠올리게 한다.",
+            "pin": null
+          },
+          {
+            "label": "반전 장소",
+            "value": "stoop",
+            "detail": "실내의 포근한 이미지에서 길가의 거친 이미지로 시선을 옮긴다.",
+            "pin": null
+          }
+        ],
+        "question": "linen을 그저 white로 바꾸면 어떤 정보가 줄어들까?",
+        "answer": "색은 남지만 생활 공간과 깨끗한 천의 질감을 떠올리는 연결 고리가 사라진다.",
+        "image": ""
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "What's the plan?",
+      "pos": "expression",
+      "sense": "what-s-the-plan",
+      "priority": 2,
+      "meaning_en": "A compact question asks for the next course of action.",
+      "meaning_ko": "구체적인 대응책을 함께 묻기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "공유한 문제 앞에서 계획이 있는지 묻는 도입이다. the가 붙어 상대도 무엇의 계획인지 알 것이라고 본다.",
+      "attestation": "episode",
+      "evidence": "what's the plan",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Do you have a plan?은 상대의 준비 여부에, What's the plan?은 실행할 내용에 관심이 있다. 재촉하는 말로도 들릴 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "What's the plan if the roads close?",
+          "ko": "도로가 폐쇄되면 어떻게 할 거야?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "What's the plan if the roads close?",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "What are we gonna do if…?",
+      "pos": "expression",
+      "sense": "what-are-we-gonna-do-if",
+      "priority": 2,
+      "meaning_en": "An informal question introduces a contingency.",
+      "meaning_ko": "…하면 우리는 어떻게 하지?",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가정 뒤에 눈이 오는 사건을 넣고 대비책을 묻는다. we를 쓰면 상대 혼자에게 책임을 넘기지 않는 효과도 있다.",
+      "attestation": "episode",
+      "evidence": "what are we gonna do",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What would we do if it snowed?는 더 가정적으로 들린다. 업무 메일에서는 going to가 자연스러운 표기다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "What are we going to do if the gate won't open?",
+          "ko": "대문이 열리지 않으면 우린 어떻게 하지?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "What are we going to do if the gate won't open?",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "make snow angels",
+      "pos": "expression",
+      "sense": "make-snow-angels",
+      "priority": 2,
+      "meaning_en": "To leave a wing-like outline by moving one's limbs in snow.",
+      "meaning_ko": "눈 위에 누워 천사 자국을 만들다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "눈이 내리면 공원으로 뛰어가 하던 놀이를 가리킨다. 실제 천사 인형을 제작하는 행동이 아니다.",
+      "attestation": "episode",
+      "evidence": "make snow angels",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "build a snowman은 눈을 모아 세운다. make a snow angel은 눈 위를 쓸어 자국을 남긴다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We made snow angels before anyone walked across the field.",
+          "ko": "누가 들판을 가로질러 걷기 전에 우리는 눈 천사를 만들었어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We made snow angels before anyone walked across the field.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "collocation",
+      "lemma": "balk at a proposal",
+      "pos": "collocation",
+      "sense": "balk-at-a-proposal",
+      "priority": 2,
+      "meaning_en": "To resist a particular proposal or condition.",
+      "meaning_ko": "제안에 제동을 걸다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "말을 보낼 장소를 두고 일치하지 않는 지점을 짚는 줄거리 표현이다. 어떤 조건이 걸림돌인지 at 뒤에서 확인한다.",
+      "attestation": "synopsis",
+      "evidence": "balks at her plan",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "object to는 반대 의견을 표현하는 행동, balk at은 선뜻 받아들이지 않는 반응에 가깝다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "They liked the space but balked at the filming clause.",
+          "ko": "그들은 공간은 마음에 들었지만 촬영 조항에는 난색을 보였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "They liked the space but balked at the filming clause.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "collocation",
+      "lemma": "get cast in",
+      "pos": "collocation",
+      "sense": "get-cast-in",
+      "priority": 2,
+      "meaning_en": "To be selected for a production.",
+      "meaning_ko": "…에 출연자로 발탁되다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "피치의 목적은 오디션을 ‘해 보는 것’ 너머에 있는 선발이다. get은 상태의 변화, in은 선정될 작품을 잇는다.",
+      "attestation": "synopsis",
+      "evidence": "get cast in",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "cast as + 역할, cast in + 작품. 두 전치사를 바꾸면 역할과 작품의 구분이 흐려진다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He got cast in the series as a shopkeeper.",
+          "ko": "그는 그 시리즈에 가게 주인 역으로 발탁됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "He got cast in the series as a shopkeeper.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "expression",
+      "lemma": "for the winter",
+      "pos": "expression",
+      "sense": "for-the-winter",
+      "priority": 2,
+      "meaning_en": "For a stay or arrangement lasting through winter.",
+      "meaning_ko": "겨울을 나는 동안",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "말의 숙소는 계절적 기간을 채워야 한다. 단기 수용과 장기 입양이 갈리는 출발점이다.",
+      "attestation": "synopsis",
+      "evidence": "for the winter",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "by winter는 겨울까지라는 기한, for the winter는 지속 기간이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We're looking for a room for the winter.",
+          "ko": "겨울을 날 방을 찾고 있어요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We're looking for a room for the winter.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "idiom",
+      "lemma": "have second thoughts",
+      "pos": "idiom",
+      "sense": "have-second-thoughts",
+      "priority": 2,
+      "meaning_en": "To reconsider a decision after doubts arise.",
+      "meaning_ko": "다시 생각하며 마음이 흔들리다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "입양 제안에 망설이는 상황을 실제 회화로 옮기는 연습이다. 회차 줄거리의 balk at과 비교한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "balk at은 처음부터 제동을 걸 수 있고 have second thoughts는 일단 고려한 뒤 의심이 드는 흐름이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I'm having second thoughts about the arrangement.",
+          "ko": "그 약속을 다시 생각해 보니 마음이 흔들려.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I'm having second thoughts about the arrangement.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "idiom",
+      "lemma": "read the fine print",
+      "pos": "idiom",
+      "sense": "read-the-fine-print",
+      "priority": 2,
+      "meaning_en": "To examine conditions that are easy to overlook.",
+      "meaning_ko": "세부 조건까지 꼼꼼히 확인하다",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "도움 제안과 출연 기대가 동시에 걸린 상황을 조건 협상으로 옮긴다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "fine print는 작은 글씨로 된 세부 조항이다. 실제 서류가 없어도 조건을 꼼꼼히 보자는 비유가 가능하다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Before we agree to filming, let's read the fine print.",
+          "ko": "촬영에 동의하기 전에 세부 조건부터 보자.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Before we agree to filming, let's read the fine print.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Concern as a tease",
+      "pos": "pragmatics",
+      "sense": "concern-as-a-tease",
+      "priority": 1,
+      "meaning_en": "A caring frame can introduce a face-threatening joke.",
+      "meaning_ko": "걱정한다는 말이 외모 놀림으로 들릴 때",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "상대를 눈 속에서 놓칠 것 같다는 결론은 실제 구조 계획보다 과장에 가깝다. 걱정을 나타내는 형식과 뒤의 터무니없는 결과가 어긋나는 데서 놀림이 드러난다.",
+      "attestation": "episode",
+      "evidence": "worried",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "친한 사이에서도 피부색을 소재로 쓰면 불편할 수 있다. 낯선 사람에게는 밝은 모자를 쓰자는 실제 대안을 제안하는 편이 목적에 맞는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Let's pick a meeting spot in case we lose each other.",
+          "ko": "서로 놓칠 경우를 대비해서 만날 장소를 정하자.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Let's pick a meeting spot in case we lose each other.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "That's snow when you're rich",
+      "pos": "pragmatics",
+      "sense": "that-s-snow-when-you-re-rich",
+      "priority": 2,
+      "meaning_en": "The reply recasts a personal memory as one social group's experience.",
+      "meaning_ko": "감상을 반박하지 않고 전제에 제한 걸기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "눈이 아름답다는 기억을 거짓이라 하지 않는다. 그 기억이 가능한 생활 조건을 덧붙여 누구의 겨울인가를 되묻는다.",
+      "attestation": "episode",
+      "evidence": "when you're rich",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Snow is awful은 대상을 평가한다. when you're rich가 붙으면 평가 대상이 관찰자의 조건으로 옮겨간다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "That's commuting when you live near the station.",
+          "ko": "그건 역 가까이 살 때의 통근 이야기지.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "That's commuting when you live near the station.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "The only … you'll see",
+      "pos": "pragmatics",
+      "sense": "the-only-you-ll-see",
+      "priority": 2,
+      "meaning_en": "An exclusive phrase delays a corrective punch line.",
+      "meaning_ko": "상대의 기대 범위를 한 가지로 좁히기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "청자는 앞에 나온 눈 천사를 다시 기대하지만 only가 선택지를 닫고, 뒤에 전혀 다른 모습이 따라온다.",
+      "attestation": "episode",
+      "evidence": "the only snow angels",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "only의 범위를 you로 잡으면 ‘너만 볼 수 있다’가 된다. 여기서는 볼 수 있는 대상의 종류를 제한한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The only stars you'll see downtown are on the theater sign.",
+          "ko": "시내에서 볼 별이라곤 극장 간판의 별뿐일걸.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The only stars you'll see downtown are on the theater sign.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pragmatics",
+      "lemma": "Agree on the goal, query the terms",
+      "pos": "pragmatics",
+      "sense": "agree-on-the-goal-query-the-terms",
+      "priority": 2,
+      "meaning_en": "Partial agreement separates a shared goal from a disputed method.",
+      "meaning_ko": "목표에 먼저 동의하고 조건을 재확인하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스의 진단에 동의해도 피치의 제안을 바로 수락할 필요는 없다. 상대가 동물 걱정을 안 한다고 오해하지 않게 공통 목표를 먼저 말하는 연습이다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "I won't와 I need to know… first는 현재 승인하지 않는다는 점은 같지만 후자는 협상의 다음 단계를 열어 둔다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I want him indoors too. Can we settle the filming question first?",
+          "ko": "나도 아이가 실내에 있으면 좋겠어. 촬영 문제부터 정하면 안 될까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I want him indoors too. Can we settle the filming question first?",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "Two kinds of angels",
+      "pos": "humor",
+      "sense": "two-kinds-of-angels",
+      "priority": 1,
+      "meaning_en": "A repeated noun is reassigned to a grim image.",
+      "meaning_ko": "천사 자국이 사람으로 바뀌는 블랙유머",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "공원에서 만들던 아름다운 모양을 현관 계단에 얼어붙은 약물 의존자라는 상상으로 뒤집는다. 단어가 같은 덕분에 전혀 다른 그림이 한순간에 겹친다.",
+      "attestation": "episode",
+      "evidence": "snow angels",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "취약한 사람을 웃음거리로 삼는 효과도 있다. 다른 자리에서는 사람 대신 얼어붙은 물건으로 대상을 바꿔 비슷한 반전을 연습할 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My only snow sculpture this year is the mailbox I still can't open.",
+          "ko": "올해 내 유일한 눈 조각은 아직도 안 열리는 우편함이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "My only snow sculpture this year is the mailbox I still can't open.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "A vanishing act in plain sight",
+      "pos": "humor",
+      "sense": "a-vanishing-act-in-plain-sight",
+      "priority": 2,
+      "meaning_en": "Similarity in color is stretched into imaginary invisibility.",
+      "meaning_ko": "눈 속에서 안 보이겠다는 색깔 과장",
+      "ipa": "",
+      "register": "Informal · potentially offensive",
+      "context": "밝은 색 피부와 흰 눈을 같은 배경으로 처리해 사람을 잃어버릴 만큼 희다는 무리한 결론을 만든다.",
+      "attestation": "episode",
+      "evidence": "lose you",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "비유를 문자 그대로 위험 예측으로 받아들이면 농담의 강도가 보이지 않는다. 외모 대신 물건 색으로 바꾸면 사람을 겨냥하는 부담이 줄어든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My white scarf disappears against the snowbank.",
+          "ko": "내 흰 목도리는 눈더미에 대면 감쪽같이 사라져.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "My white scarf disappears against the snowbank.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "humor",
+      "lemma": "Reality twice",
+      "pos": "humor",
+      "sense": "reality-twice",
+      "priority": 2,
+      "meaning_en": "A familiar phrase also echoes the television format in the plot.",
+      "meaning_ko": "제목의 reality를 두 번 읽기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "reality check는 바람과 현실이 어긋남을 깨닫는 계기다. 현실을 마주하는 시점에 reality TV라는 제작된 볼거리가 얽힌다는 점이 제목의 다른 층이다.",
+      "attestation": "title",
+      "evidence": "Reality Check",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "제목의 말장난으로 읽을 수 있는 해석이다. 대본에서 누가 같은 말을 했다는 근거는 아니며 확인한 발췌에는 성적 암시가 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A reality show about rent would give me a reality check.",
+          "ko": "월세 리얼리티 프로그램이라면 나에게 현실을 실감하게 하겠네.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "A reality show about rent would give me a reality check.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11",
+        "tv11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Stoop and stoop",
+      "pos": "word formation",
+      "sense": "stoop-and-stoop",
+      "priority": 2,
+      "meaning_en": "The entrance noun has a different history from the bending verb.",
+      "meaning_ko": "같은 철자에 다른 역사가 있는 경우",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "현관 계단 뜻은 네덜란드어 stoep에서 빌린 말로 기록된다. 상체를 숙이는 동사는 고대 영어 계열로 따로 다뤄진다.",
+      "attestation": "episode",
+      "evidence": "stoop",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "현대 문장에서 the stoop과 to stoop을 구별하는 일과 어원을 설명하는 일은 별개다. 계단이 낮아서 허리를 숙인다는 식으로 두 뜻을 억지로 연결하지 말자."
+        },
+        {
+          "title": "어원을 찾아 확인하는 법",
+          "body": "사전 페이지 안에서도 같은 철자에 어원 단락이 여럿 있다. 이 회차의 장소 뜻을 찾을 때는 Dutch stoep와 집 앞 staircase가 함께 나오는 단락을 읽는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I stooped to lift the box off the stoop.",
+          "ko": "현관 계단의 상자를 들려고 몸을 숙였어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I stooped to lift the box off the stoop.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "stoop-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Linen and linens",
+      "pos": "word formation",
+      "sense": "linen-and-linens",
+      "priority": 2,
+      "meaning_en": "The plural can group household textile goods by use.",
+      "meaning_ko": "소재명과 생활용품 복수형 구분",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "fresh linen은 천의 질감과 상태를 떠올리게 한다. 가게의 linens 표시는 침구·수건·식탁보 등 직물류를 묶어 부를 수 있다.",
+      "attestation": "episode",
+      "evidence": "linen",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "사전은 고대 영어 līnen과 아마를 가리키는 옛말의 관계를 기록한다. 현대 학습자가 영단어 line에 -n을 붙여 만드는 방식은 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The hotel changes its linens every week.",
+          "ko": "호텔은 매주 침구류를 교체해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The hotel changes its linens every week.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow",
+        "linen-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Baby + sit, but babysat",
+      "pos": "word formation",
+      "sense": "baby-sit-but-babysat",
+      "priority": 2,
+      "meaning_en": "The modern verb follows sit in forming its past tense.",
+      "meaning_ko": "역형성과 불규칙 활용 구분",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "줄거리의 babysits는 3인칭 단수 현재다. 맥스가 어제 돌봤다고 바꾸면 babysat이 된다.",
+      "attestation": "synopsis",
+      "evidence": "babysits",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "Open Dictionary는 babysitter에서 babysit이 생긴 역형성으로 설명한다. 현대 철자를 baby와 sit으로 나눌 수 있어도 그 자체가 역사적 생성 순서라는 뜻은 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I babysat on Saturday and my sister babysits on Sundays.",
+          "ko": "나는 토요일에 돌봤고 여동생은 일요일마다 아이를 돌봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I babysat on Saturday and my sister babysits on Sundays.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "babysit-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "morphology",
+      "lemma": "Audition and auditory",
+      "pos": "word formation",
+      "sense": "audition-and-auditory",
+      "priority": 2,
+      "meaning_en": "A word historically related to hearing now names a selection process.",
+      "meaning_ko": "‘듣다’의 역사와 현대의 선발 의미",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "audition은 프랑스어를 거쳐 라틴어의 듣기 계열에서 왔다. 오늘날 말하지 않는 몸짓이나 카메라 앞 태도도 오디션의 평가 대상일 수 있다.",
+      "attestation": "synopsis",
+      "evidence": "auditions",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "auditory는 청각의, audience는 청중이다. 현대 audition을 무조건 소리만 듣는 시험으로 좁히지 말자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The audition included a silent scene.",
+          "ko": "오디션에는 말 없는 장면도 포함됐어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The audition included a silent scene.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "audition-history"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "If it DOES snow",
+      "pos": "grammar",
+      "sense": "if-it-does-snow",
+      "priority": 1,
+      "meaning_en": "Emphatic do focuses the possibility expressed by the main verb.",
+      "meaning_ko": "평서 조건절 안에서 do로 강조하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "가정한 일이 실제로 일어나는 경우를 한 번 더 찍는다. does가 이미 시제·수 일치를 받으므로 snow는 원형이다.",
+      "attestation": "episode",
+      "evidence": "if it does snow",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "질문에서는 Does it snow?처럼 순서가 뒤집힌다. 여기의 if it does snow는 평서 어순의 종속절이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "If he does call, ask about the dates.",
+          "ko": "그가 정말 전화하면 날짜를 물어봐.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "If he does call, ask about the dates.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Watch it fall",
+      "pos": "grammar",
+      "sense": "watch-it-fall",
+      "priority": 2,
+      "meaning_en": "A perception verb can take an object followed by a bare infinitive.",
+      "meaning_ko": "지각동사 뒤 목적어와 동사원형",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "watching은 화자의 행동이고 fall은 it, 즉 눈의 움직임이다. 두 동작의 주체가 다르다.",
+      "attestation": "episode",
+      "evidence": "watching it fall",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "watch it falling도 가능하지만 진행 중인 모습에 초점이 더 간다. 이 구조의 fall 앞에 to를 붙이지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We watched the last leaf fall.",
+          "ko": "우리는 마지막 잎이 떨어지는 걸 봤어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "We watched the last leaf fall.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "A list without a finite verb",
+      "pos": "grammar",
+      "sense": "a-list-without-a-finite-verb",
+      "priority": 2,
+      "meaning_en": "An -ing phrase can stand alone in conversational elaboration.",
+      "meaning_ko": "문장을 끝맺지 않아도 완성되는 회상",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "눈을 좋아한다고 말한 뒤 문을 열고 보는 일, 길을 달려가는 일을 이어 붙인다. 앞의 태도 문장이 이 목록이 무엇의 예인지 제공한다.",
+      "attestation": "episode",
+      "evidence": "opening my",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "격식 있는 글에서는 What I loved was …나 I remember …를 보충할 수 있다. 매번 독립문으로 번역하면 장면이 빠르게 이어지는 느낌이 줄어든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "My favorite part? Walking home with fresh snow underfoot.",
+          "ko": "내가 제일 좋아한 부분? 새눈을 밟으며 집에 걸어가던 거지.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "My favorite part? Walking home with fresh snow underfoot.",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "Persuade someone that / to",
+      "pos": "grammar",
+      "sense": "persuade-someone-that-to",
+      "priority": 2,
+      "meaning_en": "A that-clause states a belief and a to-clause names an action.",
+      "meaning_ko": "설득의 내용과 설득 뒤 행동을 구분",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "맥스는 캐럴라인에게 현재 거처의 한계를 납득시키고, 피치에게는 말을 맡는 행동을 하도록 설득하려 한다.",
+      "attestation": "synopsis",
+      "evidence": "persuades Caroline",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "persuade her to adopt에서 adopt의 의미상 주어는 her다. 원문에서 목적어가 바뀌는 순간을 표시해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I persuaded Jo that it was urgent, then persuaded Lee to help.",
+          "ko": "나는 조에게 급한 일임을 납득시킨 뒤 리에게 도와 달라고 설득했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "I persuaded Jo that it was urgent, then persuaded Lee to help.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "grammar",
+      "lemma": "With winter approaching",
+      "pos": "grammar",
+      "sense": "with-winter-approaching",
+      "priority": 2,
+      "meaning_en": "A with-construction adds the circumstance surrounding the main clause.",
+      "meaning_ko": "with + 명사 + 분사로 배경 압축하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "겨울이 다가온다는 시간 배경을 먼저 세우고 주절에서 맥스의 행동을 전한다. 겨울 자체가 설득하는 것은 아니다.",
+      "attestation": "synopsis",
+      "evidence": "with winter approaching",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "As winter approaches로 풀 수 있다. with winter approached라고 바꾸면 진행 중인 배경을 자연스럽게 나타낼 수 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "With the deadline approaching, we called the stable.",
+          "ko": "기한이 다가오자 우리는 마구간에 전화했어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "With the deadline approaching, we called the stable.",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Ask about winter boarding",
+      "pos": "speaking",
+      "sense": "ask-about-winter-boarding",
+      "priority": 1,
+      "meaning_en": "Clarify availability, cost and duration before committing.",
+      "meaning_ko": "겨울 위탁 조건을 한 번에 한 가지씩 확인하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "당신은 말 주인, 상대는 시설 담당자다. 빈자리 여부를 확인한 뒤 먹이와 종료일을 각각 물어보자.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What would you ask if the fee only covered the stall? 가격이 낮다는 말만 듣고 결정하지 말고 포함 항목을 한 문장으로 되짚는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Do you have a stall through March, and does the rate include hay?",
+          "ko": "3월까지 쓸 마방이 있나요? 그 요금에 건초도 포함되나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Do you have a stall through March, and does the rate include hay?",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wiki11",
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Negotiate the camera separately",
+      "pos": "speaking",
+      "sense": "negotiate-the-camera-separately",
+      "priority": 2,
+      "meaning_en": "Make agreement on one condition explicit while reserving another.",
+      "meaning_ko": "돌봄 허락과 촬영 동의를 분리해 말하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "집을 제공하겠다는 사람에게 감사하되 촬영은 별도 문제라고 말하는 상황이다. 상대의 동기를 단정하지 말고 동의의 범위를 밝힌다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "How would you respond if filming were a condition of the offer? 반드시 지킬 조건 하나와 검토 가능한 대안 하나를 말한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Thank you for the space. Can we agree on care before we discuss filming?",
+          "ko": "공간을 내주셔서 감사해요. 촬영을 논의하기 전에 돌봄 조건부터 정할 수 있을까요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Thank you for the space. Can we agree on care before we discuss filming?",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wiki11",
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Describe one winter from two windows",
+      "pos": "speaking",
+      "sense": "describe-one-winter-from-two-windows",
+      "priority": 2,
+      "meaning_en": "Use location and a sensory detail to establish a point of view.",
+      "meaning_ko": "같은 풍경을 다른 시선으로 묘사하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "한 사람은 발코니에, 다른 사람은 집 앞 계단에 있다고 가정한다. 첫 문장에 보이는 것, 다음 문장에 해야 하는 일을 넣는다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "What changes if the second speaker has to clear the steps? 감정 형용사를 말하지 않고도 관점 차이가 들리게 해 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "From upstairs the snow looks soft. Down here I'm trying not to slip.",
+          "ko": "위에서 보니 눈이 포근해 보이네. 여기 아래선 안 미끄러지려고 애쓰는 중이야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "From upstairs the snow looks soft. Down here I'm trying not to slip.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wiki11",
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "speaking",
+      "lemma": "Report an audition accurately",
+      "pos": "speaking",
+      "sense": "report-an-audition-accurately",
+      "priority": 2,
+      "meaning_en": "Separate a confirmed action from an unknown result.",
+      "meaning_ko": "합격 여부를 넘겨짚지 않고 오디션 소식 전달하기",
+      "ipa": "",
+      "register": "Neutral",
+      "context": "친구가 오디션을 보고 왔다. 확인한 행동은 과거형으로, 결과는 아직 모른다는 말로 이어 준다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "How would you correct someone who said she already got the part? 긍정적인 분위기를 유지하면서 사실만 바로잡아 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She auditioned yesterday. We haven't heard whether she's been cast.",
+          "ko": "어제 오디션은 봤어. 뽑혔는지는 아직 연락이 없어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "She auditioned yesterday. We haven't heard whether she's been cast.",
+      "audio_basis": "general-us",
+      "sources": [
+        "tv11",
+        "wiki11",
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "If it does snow",
+      "pos": "pronunciation",
+      "sense": "if-it-does-snow",
+      "priority": 2,
+      "meaning_en": "Stress on does makes the possibility especially salient.",
+      "meaning_ko": "강조하는 does와 눈에 관한 조건 듣기",
+      "ipa": "/ɪf ɪt dʌz snoʊ/",
+      "register": "Neutral",
+      "context": "강한 does는 단순한 문법 표지보다 길고 선명하게 들릴 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "it과 does를 도치하지 않는다. snow에만 초점을 둔 버전과 DOES를 강조한 버전을 대조한다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "처음에는 DOES에서 손뼉을 치고 다음에는 SNOW에서 친다. 무엇을 정정하는 듯 들리는지 적는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "If it does rain, call me.",
+          "ko": "정말 비가 오면 전화해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "If it does snow",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "What are we going to do?",
+      "pos": "pronunciation",
+      "sense": "what-are-we-going-to-do",
+      "priority": 2,
+      "meaning_en": "Unstressed syllables can shorten between question word and main verb.",
+      "meaning_ko": "강세 사이에 압축되는 are we going to",
+      "ipa": "/wʌt ɑr wi ˈɡoʊɪŋ tə du/",
+      "register": "Neutral",
+      "context": "교재는 gonna라는 구어 표기를 쓴다. going to가 [ɡənə]로 줄 수 있고 are도 짧아질 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "going to the park에서 to는 장소 전치사다. 이때 무조건 gonna the park로 바꾸지 않는다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "going to와 gonna를 번갈아 말하되 마지막 DO의 길이를 유지한다. 의문사부터 동사까지 한 호흡으로 한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "What are we going to say?",
+          "ko": "우리 뭐라고 하지?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "What are we going to do?",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Fresh white linen",
+      "pos": "pronunciation",
+      "sense": "fresh-white-linen",
+      "priority": 2,
+      "meaning_en": "Adjacent modifiers lead into a stressed noun.",
+      "meaning_ko": "자음군을 끊지 않고 마지막 강세 살리기",
+      "ipa": "/frɛʃ waɪt ˈlɪnən/",
+      "register": "Neutral",
+      "context": "fresh의 /ʃ/와 white의 /w/ 사이에 별도 모음을 넣지 않는다. linen의 두 번째 음절은 약해진다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "linen의 끝은 길게 읽는 /iːn/이 아니다. ‘리넨’이라는 한국식 이름에서 예상한 리듬과 다를 수 있다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "LIN에서 박수를 치고 마지막 음절을 가볍게 내려놓는다. 앞에 fresh, white를 하나씩 추가한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Clean white cotton.",
+          "ko": "깨끗한 흰 면직물.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Fresh white linen",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Frozen to the stoop",
+      "pos": "pronunciation",
+      "sense": "frozen-to-the-stoop",
+      "priority": 2,
+      "meaning_en": "Weak forms fit between two stronger lexical beats.",
+      "meaning_ko": "약한 to와 the를 사이에 끼워 듣기",
+      "ipa": "/ˈfroʊzən tə ðə stup/",
+      "register": "Neutral",
+      "context": "연습용 명사구에서 FRO와 STOOP 사이의 /tə ðə/는 짧아질 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "to를 놓치면 단순히 춥다는 말처럼 들린다. 여기서는 어디에 붙었는지를 잇는 전치사다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "두 강세만 먼저 읽고 가운데 기능어 두 개를 같은 박자 안에 넣는다. the stoop의 /st/ 앞에 모음을 보태지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Stuck to the gate.",
+          "ko": "대문에 붙어 있는.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Frozen to the stoop",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "Six snow angels",
+      "pos": "pronunciation",
+      "sense": "six-snow-angels",
+      "priority": 2,
+      "meaning_en": "Sibilants can meet across a word boundary without an intervening vowel.",
+      "meaning_ko": "연속된 /s/ 소리에서 단어 경계 복원하기",
+      "ipa": "/sɪks snoʊ ˈeɪndʒəlz/",
+      "register": "Neutral",
+      "context": "숫자와 눈놀이 어휘를 조합한 새 구다. 실제 교재에서 six 뒤에 오는 대상과 구별한다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "six의 끝 /ks/와 snow의 첫 /s/를 각각 한국어 음절로 떼면 실제보다 길어진다. angels 마지막은 복수 /z/다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "먼저 six에서 멈춰 /k/를 확인하고, 다음에는 바로 snow를 붙인다. 녹음에서 불필요한 ‘으’가 들리는지 확인한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Six small boxes.",
+          "ko": "작은 상자 여섯 개.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Six snow angels",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "She was cast in the show",
+      "pos": "pronunciation",
+      "sense": "she-was-cast-in-the-show",
+      "priority": 2,
+      "meaning_en": "A final consonant can link into the vowel of the next word.",
+      "meaning_ko": "연결되는 자음과 모음 듣기",
+      "ipa": "/ʃi wəz kæst ɪn ðə ʃoʊ/",
+      "register": "Neutral",
+      "context": "선발 결과를 나타내는 자체 연습이다. 피치가 실제 뽑혔다는 대사가 아니다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "cast in은 한 덩어리처럼 이어질 수 있다. was라는 수동 표지를 듣지 못하면 선발한 사람과 선발된 사람이 뒤바뀐다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "was를 약하게, CAST를 또렷이 두고 in까지 한 호흡에 붙인다. was를 빼고 읽어 어떤 정보가 사라지는지 점검한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He was picked in May.",
+          "ko": "그는 5월에 뽑혔어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "She was cast in the show",
+      "audio_basis": "general-us",
+      "sources": [
+        "wiki11"
+      ],
+      "figure": null
+    },
+    {
+      "kind": "pronunciation",
+      "lemma": "On our stoop",
+      "pos": "pronunciation",
+      "sense": "on-our-stoop",
+      "priority": 2,
+      "meaning_en": "Our can have one or two syllables in American speech.",
+      "meaning_ko": "소유격의 약형과 전치사 묶어 듣기",
+      "ipa": "/ɑn aʊɚ stup/",
+      "register": "Neutral",
+      "context": "장소를 나타내는 연습 구다. our가 [ɑr]에 가까워지면 on our가 짧은 한 덩어리처럼 들릴 수 있다.",
+      "attestation": "theme",
+      "evidence": "",
+      "notes": [
+        {
+          "title": "듣고 구별하기",
+          "body": "on a stoop과 on our stoop은 장소의 소유·관계가 다르다. 강세를 OUR로 옮기면 다른 집과 대비하는 듯 들린다."
+        },
+        {
+          "title": "섀도잉 · 일반 미국식 가능형",
+          "body": "천천히 on / our / stoop을 읽고 두 번째에는 STOOP만 길게 한다. 마지막에는 OUR를 강조해 두 버전을 비교한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "On our street.",
+          "ko": "우리 거리에서.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "On our stoop",
+      "audio_basis": "general-us",
+      "sources": [
+        "snow"
+      ],
+      "figure": null
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "vocabulary",
+      "prompt": "택배 기사가 I left it on the stoop이라고 했다. 어디를 볼까?",
+      "choices": [
+        "위층 베란다",
+        "집 앞 바깥 계단",
+        "실내 옷장"
+      ],
+      "answer": 1,
+      "explanation": "장소를 나타내는 on the stoop은 현관 밖 계단이나 층계참을 가리킨다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "If it does ___ tonight, call the stable.",
+      "choices": [
+        "snow",
+        "snows",
+        "snowed"
+      ],
+      "answer": 0,
+      "explanation": "does가 이미 시제와 수를 나타낸다. 뒤에는 원형 snow가 온다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "Caroline balks at the plan으로 알 수 있는 것은?",
+      "choices": [
+        "겨울 자체를 두려워한다",
+        "모든 해결책을 거절했다",
+        "특정 제안을 선뜻 받아들이지 않는다"
+      ],
+      "answer": 2,
+      "explanation": "at 다음의 제안이 저항의 대상이다. 겨울 거처라는 공동 목표 전체를 거부한 것은 아니다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "겨울 동안만 말을 맡기고 싶을 때 가장 정확한 질문은?",
+      "choices": [
+        "Can you adopt him permanently?",
+        "Can you board him until March?",
+        "Can you cast him in the show?"
+      ],
+      "answer": 1,
+      "explanation": "board + 기간은 위탁 숙식을 묻고 adopt permanently는 장기 입양을 요청한다.",
+      "audio": ""
+    },
+    {
+      "kind": "reorder",
+      "prompt": "아이들이 눈 내리는 것을 지켜봤다는 문장은?",
+      "choices": [
+        "The children watched it fall.",
+        "The children watched fall it.",
+        "The children watched it to fall."
+      ],
+      "answer": 0,
+      "explanation": "watch + 목적어 + 동사원형이다. fall의 주체는 children이 아니라 눈이다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성을 듣고 말의 위치를 가장 정확히 고르세요.",
+      "choices": [
+        "마구간 한 칸 안",
+        "현관문 바깥",
+        "공원 지붕 위"
+      ],
+      "answer": 0,
+      "explanation": "stall은 여기서 마구간 안의 개별 공간이다. stable은 건물 전체일 수 있다.",
+      "audio": "The horse is in the last stall."
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "linen과 flax의 관계로 옳은 것은?",
+      "choices": [
+        "완성된 옷과 단추",
+        "천과 그 원료 섬유",
+        "계단과 층계참"
+      ],
+      "answer": 1,
+      "explanation": "flax는 리넨을 짜는 아마 섬유, linen은 직물이다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "She auditioned for the show에서 확실한 사실은?",
+      "choices": [
+        "이미 방송이 나갔다",
+        "이미 고정 출연자다",
+        "출연을 위해 심사를 받았다"
+      ],
+      "answer": 2,
+      "explanation": "audition은 평가 단계다. get cast까지 있었다는 정보는 없다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "눈 천사 농담이 뒤집는 최초의 이미지는?",
+      "choices": [
+        "눈에 누워 만든 날개 모양 자국",
+        "오디션 대기실",
+        "야외에서 촬영한 말"
+      ],
+      "answer": 0,
+      "explanation": "즐거운 놀이의 자국을 기대한 자리에 사람을 겨냥한 거친 이미지가 등장한다.",
+      "audio": ""
+    },
+    {
+      "kind": "cloze",
+      "prompt": "She tried to persuade Peach ___ help.",
+      "choices": [
+        "that",
+        "to",
+        "for"
+      ],
+      "answer": 1,
+      "explanation": "사람에게 행동을 권하는 구조는 persuade + 사람 + to부정사다. tried to는 성공을 보장하지 않는다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "합성 음성에서 화자는 어떤 결과를 보고하는가?",
+      "choices": [
+        "심사 준비 중",
+        "출연자로 선정됨",
+        "출연 요청 거절"
+      ],
+      "answer": 1,
+      "explanation": "was cast는 제작진이 그 사람을 선택했다는 수동 표현이다.",
+      "audio": "She was cast in a winter special."
+    },
+    {
+      "kind": "choice",
+      "prompt": "제목의 reality check를 fact-check와 가장 잘 구별한 것은?",
+      "choices": [
+        "모든 사실을 기사로 검증",
+        "서류에 찍는 확인 표시",
+        "기대가 현실에 맞는지 깨닫는 계기"
+      ],
+      "answer": 2,
+      "explanation": "일상의 경험이나 새로운 비용 정보만으로도 reality check가 될 수 있다.",
+      "audio": ""
+    },
+    {
+      "kind": "reorder",
+      "prompt": "다가오는 겨울을 상황 배경으로 제시하는 문장은?",
+      "choices": [
+        "With winter approaching, we need shelter.",
+        "With approaching winter it shelter need.",
+        "With winter approaches, we shelter."
+      ],
+      "answer": 0,
+      "explanation": "with + 명사 + 현재분사로 진행 중인 배경을 덧붙이고 따로 주절을 둔다.",
+      "audio": ""
+    },
+    {
+      "kind": "nuance",
+      "prompt": "도움은 반갑지만 촬영 허락은 보류하려면?",
+      "choices": [
+        "Do whatever you want.",
+        "Thanks for the space. Can we discuss filming separately?",
+        "So the camera belongs to me."
+      ],
+      "answer": 1,
+      "explanation": "받아들이는 부분과 합의가 필요한 부분을 나눈다.",
+      "audio": ""
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "마구간 비용 안내문에서 tack room은?",
+      "choices": [
+        "압정을 파는 매대",
+        "항해실",
+        "안장과 굴레 등 장구 보관실"
+      ],
+      "answer": 2,
+      "explanation": "말 시설에서 tack은 승마 장구를 뜻한다. 다른 익숙한 뜻을 문맥으로 배제한다.",
+      "audio": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "wordnet",
+      "title": "Princeton WordNet 3.0 · lexical database",
+      "url": "https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/wordnet.zip",
+      "locator": "data.noun, data.verb, data.adj · 각 표제어의 synset 번호 참조",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "cmu",
+      "title": "Carnegie Mellon Pronouncing Dictionary",
+      "url": "https://github.com/cmusphinx/cmudict/blob/master/cmudict.dict",
+      "locator": "미국식 표제어 발음. ARPAbet을 넓은 IPA로 전사.",
+      "status": "checked",
+      "kind": "pronunciation"
+    },
+    {
+      "id": "tv11",
+      "title": "TheTVDB · And the Reality Check · 에피소드 메타데이터 보존본",
+      "url": "https://github.com/pipiobjo/mbb-showcase/blob/a6c8968f7c8d398940a857c6274410e5ac44e52c/src/test/resources/248741.xml",
+      "locator": "Series 248741 · episode 4207107 · S01E11 · Overview",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "wiki11",
+      "title": "Wikipedia contributors · List of 2 Broke Girls episodes (보존본)",
+      "url": "https://github.com/maximz/Photon/blob/71d2fbc7e85adddefc969375ca95983a61aa0ad4/wikipedia/1396144344/List_of_2_Broke_Girls_episodes.html",
+      "locator": "Season 1 · 11 · And the Reality Check · synopsis, first aired 2011-12-05",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "snow",
+      "title": "沪江英语 · 2 Broke Girls S01E11 · 눈과 현관 계단",
+      "url": "https://github.com/xndcn/hjenglish.com/blob/9afdbff40cc4d886de2fc16d7341a90514da35af/2014/01/07/22-08.json",
+      "locator": "기사 p563394 · S01E11 · 原文 영어 단락, 방송사 자막·배우 음성과 대조하지 않음",
+      "status": "checked",
+      "kind": "episode"
+    },
+    {
+      "id": "tribeca",
+      "title": "NYC Neighborhood Boundaries · Tribeca, Manhattan",
+      "url": "https://github.com/chriswhong/nyc-neighborhood-boundaries/blob/a14c924b16ce659d034ab15a8f45229b05a1f1f5/src/summaries/tribeca-manhattan.md",
+      "locator": "지역 소개 첫 문장 · 명칭과 맨해튼 내 위치",
+      "status": "checked",
+      "kind": "culture"
+    },
+    {
+      "id": "stoop-history",
+      "title": "Open Dictionary · stoop",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/s/t/o/o/p/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "audition-history",
+      "title": "Open Dictionary · audition",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/a/u/d/i/t/i/o/n/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "linen-history",
+      "title": "Open Dictionary · linen",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/l/i/n/e/n/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    },
+    {
+      "id": "babysit-history",
+      "title": "Open Dictionary · babysit",
+      "url": "https://github.com/vighnesh153/open-dictionary/blob/376acb158b45d8cb66d03c84a16d65240a4b29a9/data/b/a/b/y/s/i/t/_.json",
+      "locator": "etymologies · 해당 뜻의 description 및 품사별 definitions",
+      "status": "checked",
+      "kind": "dictionary"
+    }
+  ],
+  "lexical_review": [
+    {
+      "source": "snow",
+      "scope": "episode",
+      "lemmas": [
+        "stoop",
+        "linen",
+        "balcony",
+        "crack",
+        "addict",
+        "fresh",
+        "frozen",
+        "lose",
+        "make snow angels"
+      ]
+    },
+    {
+      "source": "tv11",
+      "scope": "synopsis",
+      "lemmas": [
+        "lodging",
+        "audition",
+        "babysit",
+        "meanwhile",
+        "twin"
+      ]
+    },
+    {
+      "source": "wiki11",
+      "scope": "synopsis",
+      "lemmas": [
+        "balk",
+        "scheme",
+        "persuade",
+        "adopt",
+        "cast",
+        "backyard",
+        "approach",
+        "anymore"
+      ]
+    },
+    {
+      "source": "wiki11",
+      "scope": "title",
+      "lemmas": [
+        "reality check"
+      ]
+    }
+  ]
+}
