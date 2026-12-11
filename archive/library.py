@@ -72,6 +72,13 @@ def validate(doc):
             for k in ids
         )
 
+    if "caption_index" in doc:
+        source = doc["caption_index"]["source"]
+        require(
+            source in sources and checked([source], "episode"),
+            "Unknown caption index source",
+        )
+
     overview = doc["overview"]
     require(set(overview["sources"]) <= sources.keys(), "Unknown overview source")
     if overview["status"] == "verified":
@@ -125,6 +132,14 @@ def validate(doc):
             "Duplicate sense or invalid priority",
         )
         seen.add(key(i))
+        caption = i.get("caption")
+        if caption:
+            require(
+                i["attestation"] == "episode"
+                and caption["source"] in ids
+                and checked([caption["source"]], "episode"),
+                "Caption locator needs a checked episode source",
+            )
         if i["kind"] == "vocabulary":
             require(
                 i["ipa"]
@@ -296,7 +311,32 @@ def compile_library(candidate=None):
                     ),
                 }
             )
-    return {"series": series_list(), "episodes": episodes, "index": index}
+    library = {"series": series_list(), "episodes": episodes, "index": index}
+    inventories = [
+        d["caption_index"] for d in episodes.values() if "caption_index" in d
+    ]
+    if inventories:
+        words = read(DATA / "caption-words.json")
+        for inventory in inventories:
+            bases = set()
+            for form in inventory["counts"]:
+                spelling = words["forms"].get(form, {})
+                base = spelling.get("base")
+                entry = words["entries"].get(base, {})
+                require(
+                    spelling.get("ipa")
+                    and entry.get("ko")
+                    and entry.get("ipa")
+                    and entry.get("label"),
+                    f"Missing spelling, pronunciation or gloss: {form}",
+                )
+                bases.add(base)
+            require(
+                set(inventory.get("glosses", {})) <= bases,
+                "Gloss override has no occurrence",
+            )
+        library["caption_words"] = words
+    return library
 
 
 def atomic_json(path, value):

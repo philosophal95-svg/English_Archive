@@ -9,6 +9,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+from .captions import audit, read_cues
 from .library import (
     DATA,
     ROOT,
@@ -61,6 +62,23 @@ def build():
 def run():
     p = argparse.ArgumentParser(description="English learning archive")
     subs = p.add_subparsers(dest="command", required=True)
+    subs.add_parser(
+        "inventory-captions",
+        help="Read VTT/SRT from stdin and print alphabetic form counts as JSON",
+    )
+    captions = subs.add_parser(
+        "audit-captions",
+        help="Check reviewed cue times against a private VTT or SRT on stdin",
+    )
+    captions.add_argument("--series", default="2-broke-girls")
+    captions.add_argument("--season", type=int, required=True)
+    captions.add_argument("--episode", type=int, required=True)
+    captions.add_argument("--source", required=True, help="Source ID in the episode")
+    captions.add_argument(
+        "--candidates",
+        action="store_true",
+        help="List remaining word forms with frequency for editorial review",
+    )
     for name in ("generate", "next", "batch"):
         a = subs.add_parser(name)
         a.add_argument("--series", default="2-broke-girls")
@@ -78,7 +96,11 @@ def run():
             a.add_argument("--last", type=int)
     subs.add_parser("build")
     validator = subs.add_parser("validate")
-    validator.add_argument("--editorial", action="store_true", help="Check full-length publication standards for every episode")
+    validator.add_argument(
+        "--editorial",
+        action="store_true",
+        help="Check full-length publication standards for every episode",
+    )
     args = p.parse_args()
     logs = ROOT / "logs"
     logs.mkdir(exist_ok=True)
@@ -96,6 +118,14 @@ def run():
                 print(
                     f"Validated {len(lib['episodes'])} episode(s), {len(lib['index'])} senses"
                 )
+            elif args.command == "inventory-captions":
+                _, counts = read_cues(sys.stdin)
+                print(json.dumps(counts, ensure_ascii=False, sort_keys=True, indent=2))
+            elif args.command == "audit-captions":
+                eid = identity(args.series, args.season, args.episode)
+                doc = read(DATA / "episodes" / (eid + ".json"))
+                validate(doc)
+                audit(doc, args.source, sys.stdin, args.candidates)
             elif args.command == "generate":
                 episode(args, args.season, args.episode, report)
             else:

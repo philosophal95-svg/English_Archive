@@ -32,7 +32,7 @@ with sync_playwright() as p:
     page.locator(".word-query").fill("")
     page.locator(".word-scope").select_option("episode")
     expect(page.locator(".vocab-row:visible").first.locator("summary")).to_contain_text(
-        "moist"
+        "marry the ketchups"
     )
     page.locator(".word-scope").select_option("")
     row = (
@@ -134,6 +134,22 @@ with sync_playwright() as p:
     visual.locator("summary").click()
     visual.locator("figure img").evaluate("image => image.decode()")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for episode_id, term, gloss in [
+        ("2-broke-girls-s01e01", "paycheck", "급"),
+        ("2-broke-girls-s01e10", "repossessed", "회수"),
+        ("2-broke-girls-s01e11", "hooves", "발굽"),
+    ]:
+        page.goto(base + "/#episode/" + episode_id + "/word-index")
+        page.locator(".word-query").fill(term)
+        hit = page.locator(".vocab-row:visible").first
+        expect(hit.locator("summary")).to_contain_text(gloss)
+        hit.locator("summary").click()
+        expect(hit.locator(".word-detail")).to_contain_text(term)
+        expect(hit.get_by_role("link", name="통합 항목 및 등장 기록 →").last).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.goto(base + "/#episode/2-broke-girls-s01e11/vocabulary")
+    page.locator(".word-query").fill("snowsuits")
+    expect(page.locator(".vocab-row:visible").first).to_contain_text("방한")
     assert not errors, errors
     print(
         "PASS home, episode, source links, done/save/review, entry backlinks, quiz, flashcards, persistence, global search, season selector and mobile navigation"

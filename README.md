@@ -80,11 +80,28 @@ python -m archive build
 
 ## 1화·10화·11화의 근거
 
-TheTVDB 메타데이터 보존본과 회차 목록 보존본을 대조해 한·영 줄거리를 작성하고 IMDb 식별 정보도 확인했습니다. WordNet 3.0의 의미와 짧은 사전 예문, CMUdict의 미국식 발음, bake의 역사적 형태를 확인했습니다. Cambridge·Merriam-Webster·TVmaze 원본 사이트에 대한 클라우드 접근은 제한됐습니다. 沪江英语가 Pilot으로 명시한 듣기 교재 두 편의 영문 발췌에서 어휘를 추가 대조했습니다. 전체 방송 자막과 배우 음성은 미확인입니다. 모든 페이지의 Sources에서 사용한 자료와 위치를 볼 수 있습니다. WordNet 및 CMUdict의 고지는 사이트의 wordnet-license.txt와 cmudict-license.txt에 포함합니다.
+세 회차의 Reily 연구용 영어 자막 사본을 처음부터 끝까지 대조했습니다. 각 회차의 Sources에 고정된 판본을 연결했습니다. 심화 항목에서 자막 시각, 장면 속 뜻과 자체 예문을 확인할 수 있습니다. 방송사의 공식 자막과 배우의 실제 발음은 미확인입니다. 기존 TheTVDB 회차 자료와 沪江英语 듣기 교재에서 확인한 근거도 별도로 표시합니다.
 
-10화에서는 백화점 믹서 구매와 연말 회상 장면의 영어 발췌문, 두 회차 목록의 줄거리, 미국 공휴일 법령과 소매 용어 사전 항목을 대조했습니다. Sources에서 단락과 자료를 확인할 수 있습니다. 산타 행사장과 Pilot의 유니폼 삽화는 직접 생성한 학습용 그림입니다.
+| 시즌 1 | 영어 자막 큐 | 서로 다른 자막 표기 | 활용형을 묶은 색인 항목 |
+| --- | ---: | ---: | ---: |
+| 1화 Pilot | 435 | 753 | 658 |
+| 10화 And the Very Christmas Thanksgiving | 509 | 875 | 770 |
+| 11화 And the Reality Check | 478 | 912 | 800 |
 
-11화는 눈에 관한 듣기 교재 한 편과 회차 줄거리 두 곳을 대조했습니다. 현관 계단과 발코니는 자체 제작 삽화로 비교하고, 말 위탁·입양과 방송 오디션은 표와 순서도로 설명합니다. 전체 대본과 배우 음성은 미확인입니다.
+Vocabulary에서 먼저 장면 이해에 필요한 심화 단어와 표현을 공부하고, 바로 아래 같은 검색창에서 자막에 나오는 표기나 한국어 뜻을 찾을 수 있습니다. **자막 전체 어휘**를 누르면 해당 화의 색인만 봅니다. 표제어를 펼쳐 어형별 등장 횟수와 IPA를 확인하고 관련 해설을 그 자리에서 열 수 있습니다. 대소문자 차이와 반복은 하나로 세며 축약형, 고유명사, 구어 표기, 하이픈 합성어를 포함합니다. 숫자와 시각 기호는 제외합니다. 표기 수에는 기초어와 활용형도 들어갑니다.
+
+WordNet 3.0의 뜻, English Wiktionary의 표제어, CMUdict 및 ipa-dict의 미국식 발음을 참고했습니다. 전체 색인의 한국어 풀이는 편집한 학습용 풀이이며 출처별 재생은 브라우저 합성입니다. Cambridge·Merriam-Webster 원본 접근이 제한된 자료는 해당 사전에서 확인했다고 표시하지 않습니다. 기존 삽화에 더해 계층을 드러내는 지명, 성탄절 의상의 중의성, 승마 대회 경력과 현재 유지비를 비교하는 해석 표를 제공합니다. [영영사전 보존본](https://github.com/Vuizur/Wiktionary-Dictionaries/tree/be0cfb8d614470bc8b9d9006ddff8b921cd5c2e3) · [IPA 데이터와 라이선스](https://github.com/open-dict-data/ipa-dict/tree/972cd67dd5f96bc5660e28070cde26e3928abcd7)
+
+### 다음 회차의 전체 어휘 점검
+
+편집자는 이용 가능한 영어 VTT/SRT를 표준 입력으로 읽어 대사 순서나 원문 없이 알파벳순 표기와 횟수만 얻을 수 있습니다. `caption_index.counts`에 집계를 넣고, 새 표기와 자체 한국어 풀이는 공유 `data/caption-words.json`에 보탭니다. 같은 표제어를 다른 회차에서 재사용할 때 뜻이 달라지면 `caption_index.glosses`에 그 회차의 풀이를 둡니다. 심화 항목의 `caption.source`와 `caption.start`는 회차의 출처와 큐 시작 시각을 가리킵니다.
+
+```bash
+python -m archive inventory-captions < /private/episode.en.vtt
+python -m archive audit-captions --season 1 --episode 11 --source reily-en < /private/episode.en.vtt
+```
+
+두 번째 명령은 전체 표기별 횟수와 시각을 기입한 심화 항목의 실제 표면형을 검증합니다. `--candidates`는 심화 항목에서 개별적으로 다루지 않은 표기를 저빈도순으로 출력합니다. 구동사·말장난·잘 알려진 단어의 별도 의미는 장면별로 다시 검토합니다. 전체 자막을 확보하지 못한 회차에는 확인한 발췌 범위를 표시합니다.
 
 ## 브라우저 회귀 테스트
 

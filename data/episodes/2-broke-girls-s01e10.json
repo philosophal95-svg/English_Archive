@@ -10,15 +10,17 @@
       "tvdb",
       "wiki",
       "opening",
-      "mixer"
+      "mixer",
+      "reily-en"
     ],
-    "ko": "추수감사절이 다가오자 맥스와 캐럴라인은 제빵에 쓸 믹서를 보러 간다. 백화점 가격표는 두 사람이 살 수 있는 것과 사고 싶은 것의 차이를 드러낸다. 두 사람은 돈을 더 벌기 위해 매장의 산타 행사에서 일한다. 아버지를 만나고 싶은 캐럴라인의 기대와 새 역할을 맡은 맥스의 반응은 연말에 대한 두 사람의 처음 태도를 흔든다.",
-    "en": "As Thanksgiving approaches, a shopping trip puts a mixer out of the roommates’ reach. They take department-store holiday jobs to make extra money. The work brings Max an unexpected role, while Caroline has to face a holiday that feels very different from the ones she remembers.",
+    "ko": "추수감사절이 다가오자 맥스와 캐럴라인은 제빵에 쓸 믹서를 보러 간다. 백화점 가격표는 두 사람이 살 수 있는 것과 사고 싶은 것의 차이를 드러낸다. 두 사람은 돈을 더 벌기 위해 매장의 산타 행사에서 일한다. 아버지를 만나고 싶은 캐럴라인의 기대와 새 역할을 맡은 맥스의 반응은 연말에 대한 두 사람의 처음 태도를 흔든다. 아버지가 면회를 취소한 뒤 캐럴라인의 실망은 행사장에서 터진다. 끝에 두 사람이 주고받는 것은 비싼 믹서 대신 쓸 숟가락이다.",
+    "en": "As Thanksgiving approaches, a shopping trip puts a mixer out of the roommates’ reach. They take department-store holiday jobs to make extra money. The work brings Max an unexpected role, while Caroline has to face a holiday that feels very different from the ones she remembers. After her father calls off the visit, Caroline loses her composure at work. A spoon ends up standing in for the mixer they wanted.",
     "characters": "맥스와 캐럴라인은 같은 물건을 사고 싶어 하지만 가격표를 읽는 습관과 연말의 기억이 다르다. 캐럴라인에게는 아버지를 만날 수 있을지가, 맥스에게는 매장에서 어떤 역할을 맡게 되는지가 중요해진다.",
     "situation": "대화를 들을 때 손님으로 쓰는 돈과 직원으로 버는 돈을 나눠 보자. 같은 백화점이 두 역할을 연결한다."
   },
   "limitations": [
-    "영어 대조는 공개 듣기 교재 두 발췌문과 회차 줄거리까지다. 장면의 시간 코드와 배우의 발음·억양은 확인하지 못했다. 예문과 상황별 연습은 자체 작성했고 재생 버튼은 합성 음성이다."
+    "회차의 처음부터 마지막까지 Reily 영어 자막 사본을 검토했다. 심화 항목에는 이 판본의 시각과 표기를 기록했다. 전체 어휘 색인은 숫자를 제외한 영어 표기를 집계한다. 방송사 공식 자막과 실제 배우 음성은 미확인이다. 재생 버튼은 미국식 합성 음성이며 스트리밍 판본에 따라 시각이 다를 수 있다.",
+    "출처에 표시한 기존 듣기 교재·줄거리·주제별 연습도 함께 제공한다. 새 예문은 전이 연습을 위해 직접 작성했다. 고유명사와 농담은 화자가 그 자리에서 암시하는 뜻과 실제 사실을 구분해 읽는다."
   ],
   "sources": [
     {
@@ -100,6 +102,22 @@
       "locator": "Government Response · People for the Ethical Treatment of Animals · 단체명과 모피 관련 활동 대조용, 극 중 사건의 증거가 아님",
       "status": "checked",
       "kind": "culture"
+    },
+    {
+      "id": "reily-en",
+      "title": "Reily · 2 Broke Girls · S1E10 영어 타임코드 자료",
+      "url": "https://github.com/Anonymous9109/Reily/blob/73386ac18b2c576889ffa3e572fde44064a1274f/subtitles/2BrokeGirls/2BrokeGirls-S1E10-English.txt",
+      "locator": "연구 저장소의 영어 자막 사본. 첫 큐 00:03, 마지막 큐 시작 20:48. 학습 행의 시각은 이 판본 기준.",
+      "kind": "episode",
+      "status": "checked"
+    },
+    {
+      "id": "wikt-snapshot",
+      "title": "English Wiktionary contributors · English–English 사전 보존본",
+      "url": "https://github.com/Vuizur/Wiktionary-Dictionaries/blob/be0cfb8d614470bc8b9d9006ddff8b921cd5c2e3/English-English%20Wiktionary%20dictionary.tsv",
+      "locator": "Vuizur/Wiktionary-Dictionaries · TSV 첫 열의 표제어 및 품사로 대조. 링크한 개별 항목의 영어 뜻과 한국어 설명은 자체 작성.",
+      "kind": "dictionary",
+      "status": "checked"
     }
   ],
   "items": [
@@ -108,7 +126,7 @@
       "lemma": "afford",
       "pos": "verb",
       "sense": "wn30-02744451-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To have enough money for something.",
       "meaning_ko": "살 형편이 되다",
       "ipa": "/əˈfɔrd/",
@@ -148,7 +166,7 @@
       "lemma": "mixer",
       "pos": "noun",
       "sense": "wn30-03775199-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A kitchen tool for combining ingredients.",
       "meaning_ko": "반죽 등을 섞는 조리 기구",
       "ipa": "/ˈmɪksɚ/",
@@ -188,7 +206,7 @@
       "lemma": "pout",
       "pos": "verb",
       "sense": "wn30-00034758-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To push out the lower lip in displeasure.",
       "meaning_ko": "입술을 삐죽 내밀다",
       "ipa": "/paʊt/",
@@ -228,7 +246,7 @@
       "lemma": "purchase",
       "pos": "verb",
       "sense": "wn30-02207206-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To acquire something by paying for it.",
       "meaning_ko": "구매하다",
       "ipa": "/ˈpɝtʃəs/",
@@ -268,7 +286,7 @@
       "lemma": "stuff",
       "pos": "verb",
       "sense": "wn30-01524871-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To push something firmly into a space.",
       "meaning_ko": "좁은 곳에 쑤셔 넣다",
       "ipa": "/stʌf/",
@@ -308,7 +326,7 @@
       "lemma": "stuff",
       "pos": "noun",
       "sense": "wn30-13251154-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Personal things considered together.",
       "meaning_ko": "소지품, 가지고 있는 것들",
       "ipa": "/stʌf/",
@@ -348,7 +366,7 @@
       "lemma": "department store",
       "pos": "noun",
       "sense": "wn30-03176763-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A large retailer with separate sections for different goods.",
       "meaning_ko": "부문별 매장이 있는 백화점",
       "ipa": "/dɪˈpɑrtmənt stɔr/",
@@ -388,7 +406,7 @@
       "lemma": "price",
       "pos": "noun",
       "sense": "wn30-13303315-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "The amount a buyer must pay.",
       "meaning_ko": "물건을 사는 데 필요한 금액",
       "ipa": "/praɪs/",
@@ -428,7 +446,7 @@
       "lemma": "point",
       "pos": "verb",
       "sense": "wn30-00923793-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To identify something by directing a finger toward it.",
       "meaning_ko": "손가락으로 가리키다",
       "ipa": "/pɔɪnt/",
@@ -468,7 +486,7 @@
       "lemma": "version",
       "pos": "noun",
       "sense": "wn30-05840650-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A variant of something with a recognizable resemblance.",
       "meaning_ko": "조금 다른 판, 변형",
       "ipa": "/ˈvɝʒən/",
@@ -508,7 +526,7 @@
       "lemma": "steak",
       "pos": "noun",
       "sense": "wn30-07657903-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A thick cut of meat.",
       "meaning_ko": "두툼하게 자른 고기, 스테이크",
       "ipa": "/steɪk/",
@@ -548,7 +566,7 @@
       "lemma": "spoon",
       "pos": "noun",
       "sense": "wn30-04284002-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A utensil with a small bowl at the end of a handle.",
       "meaning_ko": "숟가락",
       "ipa": "/spun/",
@@ -588,7 +606,7 @@
       "lemma": "better",
       "pos": "adjective",
       "sense": "wn30-00230335-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "More favorable than something else.",
       "meaning_ko": "더 나은, 더 유리한",
       "ipa": "/ˈbɛtɚ/",
@@ -628,7 +646,7 @@
       "lemma": "usually",
       "pos": "adverb",
       "sense": "wn30-00106921-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Under ordinary circumstances.",
       "meaning_ko": "대개, 보통은",
       "ipa": "/ˈjuʒuəli/",
@@ -668,7 +686,7 @@
       "lemma": "guess",
       "pos": "verb",
       "sense": "wn30-00631737-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To suppose something without full certainty.",
       "meaning_ko": "아마 …인 것 같다",
       "ipa": "/ɡɛs/",
@@ -708,7 +726,7 @@
       "lemma": "look",
       "pos": "verb",
       "sense": "wn30-02130524-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To direct one's attention with the eyes.",
       "meaning_ko": "의식해서 보다, 살피다",
       "ipa": "/lʊk/",
@@ -748,7 +766,7 @@
       "lemma": "clear",
       "pos": "verb",
       "sense": "wn30-02289134-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "For a payment to pass through the banking process.",
       "meaning_ko": "수표 결제가 처리되다",
       "ipa": "/klɪr/",
@@ -788,7 +806,7 @@
       "lemma": "check",
       "pos": "noun",
       "sense": "wn30-13381734-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A written instruction to a bank to pay money.",
       "meaning_ko": "은행에 지급을 지시하는 수표",
       "ipa": "/tʃɛk/",
@@ -828,7 +846,7 @@
       "lemma": "snap",
       "pos": "verb",
       "sense": "wn30-00355670-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To shut suddenly with a short sharp movement.",
       "meaning_ko": "딱 소리 나게 닫히다",
       "ipa": "/snæp/",
@@ -868,7 +886,7 @@
       "lemma": "wallet",
       "pos": "noun",
       "sense": "wn30-04548362-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A small case for money and cards.",
       "meaning_ko": "지갑",
       "ipa": "/ˈwɑlət/",
@@ -908,7 +926,7 @@
       "lemma": "fur",
       "pos": "noun",
       "sense": "wn30-03404149-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A garment made from animal fur.",
       "meaning_ko": "모피 옷",
       "ipa": "/fɝ/",
@@ -948,7 +966,7 @@
       "lemma": "spice",
       "pos": "verb",
       "sense": "wn30-02192570-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To flavor food or drink with spices.",
       "meaning_ko": "향신료를 넣다",
       "ipa": "/spaɪs/",
@@ -988,7 +1006,7 @@
       "lemma": "pumpkin",
       "pos": "noun",
       "sense": "wn30-07735510-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A large round squash often used as food.",
       "meaning_ko": "호박",
       "ipa": "/ˈpʌmpkɪn/",
@@ -1028,7 +1046,7 @@
       "lemma": "latte",
       "pos": "noun",
       "sense": "wn30-07920222-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A drink made with espresso and milk.",
       "meaning_ko": "우유를 넣은 에스프레소 음료",
       "ipa": "/ˈlɑteɪ/",
@@ -1068,7 +1086,7 @@
       "lemma": "paint",
       "pos": "noun",
       "sense": "wn30-03875218-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A colored substance applied to a surface.",
       "meaning_ko": "페인트, 물감",
       "ipa": "/peɪnt/",
@@ -1108,7 +1126,7 @@
       "lemma": "pile",
       "pos": "noun",
       "sense": "wn30-07961480-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A heap of things lying together.",
       "meaning_ko": "쌓여 있는 더미",
       "ipa": "/paɪl/",
@@ -1148,7 +1166,7 @@
       "lemma": "leaf",
       "pos": "noun",
       "sense": "wn30-13152742-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A flat plant part that typically grows from a stem.",
       "meaning_ko": "나뭇잎",
       "ipa": "/lif/",
@@ -1188,7 +1206,7 @@
       "lemma": "used",
       "pos": "adjective",
       "sense": "wn30-01640482-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Having already been used by someone.",
       "meaning_ko": "이미 사용한",
       "ipa": "/juzd/",
@@ -1228,7 +1246,7 @@
       "lemma": "condom",
       "pos": "noun",
       "sense": "wn30-03088164-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A protective sheath used as a contraceptive or barrier.",
       "meaning_ko": "콘돔",
       "ipa": "/ˈkɑndəm/",
@@ -1268,7 +1286,7 @@
       "lemma": "realize",
       "pos": "verb",
       "sense": "wn30-00591115-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To recognize a fact or situation mentally.",
       "meaning_ko": "상황을 깨닫다",
       "ipa": "/ˈriəˌlaɪz/",
@@ -1308,7 +1326,7 @@
       "lemma": "spend",
       "pos": "verb",
       "sense": "wn30-02267060-v",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "To pay money for something.",
       "meaning_ko": "돈을 쓰다",
       "ipa": "/spɛnd/",
@@ -1348,7 +1366,7 @@
       "lemma": "gift",
       "pos": "noun",
       "sense": "wn30-13265011-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Something given without a payment in return.",
       "meaning_ko": "선물",
       "ipa": "/ɡɪft/",
@@ -1388,7 +1406,7 @@
       "lemma": "wedding",
       "pos": "noun",
       "sense": "wn30-07452074-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "The event at which a couple gets married.",
       "meaning_ko": "결혼식",
       "ipa": "/ˈwɛdɪŋ/",
@@ -1428,7 +1446,7 @@
       "lemma": "Thanksgiving",
       "pos": "noun",
       "sense": "wn30-15201116-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "The US holiday on the fourth Thursday of November.",
       "meaning_ko": "미국 추수감사절",
       "ipa": "/ˌθæŋksˈɡɪvɪŋ/",
@@ -1468,7 +1486,7 @@
       "lemma": "earn",
       "pos": "verb",
       "sense": "wn30-02289295-v",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "To receive money for work.",
       "meaning_ko": "일해서 돈을 벌다",
       "ipa": "/ɝn/",
@@ -1508,7 +1526,7 @@
       "lemma": "extra",
       "pos": "adjective",
       "sense": "wn30-00048858-a",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "Added to what is already available.",
       "meaning_ko": "추가의",
       "ipa": "/ˈɛkstrə/",
@@ -1548,7 +1566,7 @@
       "lemma": "enthusiastic",
       "pos": "adjective",
       "sense": "wn30-00885695-a",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "Showing strong interest and excitement.",
       "meaning_ko": "열성적인, 기대에 찬",
       "ipa": "/ɪnˌθuziˈæstɪk/",
@@ -1588,7 +1606,7 @@
       "lemma": "cynical",
       "pos": "adjective",
       "sense": "wn30-02463582-a",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "Inclined to distrust people's motives or dismiss their ideals.",
       "meaning_ko": "냉소적인",
       "ipa": "/ˈsɪnɪkəl/",
@@ -1628,7 +1646,7 @@
       "lemma": "promote",
       "pos": "verb",
       "sense": "wn30-02397637-v",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "To assign someone a higher position.",
       "meaning_ko": "더 높은 역할로 올리다",
       "ipa": "/prəˈmoʊt/",
@@ -1668,7 +1686,7 @@
       "lemma": "childhood",
       "pos": "noun",
       "sense": "wn30-15147097-n",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "The period of life when someone is a child.",
       "meaning_ko": "어린 시절",
       "ipa": "/ˈtʃaɪldhʊd/",
@@ -1708,7 +1726,7 @@
       "lemma": "hope",
       "pos": "noun",
       "sense": "wn30-07511733-n",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "A particular expectation that something desired might happen.",
       "meaning_ko": "특정한 기대, 바람",
       "ipa": "/hoʊp/",
@@ -1748,7 +1766,7 @@
       "lemma": "layaway",
       "pos": "noun",
       "sense": "retail-deferred-pickup",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A purchase arrangement in which a seller holds the item while the customer pays for it over time.",
       "meaning_ko": "완납할 때까지 가게에 물건을 맡겨 두는 구매 방식",
       "ipa": "/ˈleɪəˌweɪ/",
@@ -2269,7 +2287,7 @@
       "lemma": "be used to + -ing",
       "pos": "expression",
       "sense": "be-used-to-ing",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A state of familiarity, followed by a noun or an -ing form.",
       "meaning_ko": "어떤 행동에 익숙하다",
       "ipa": "",
@@ -2304,7 +2322,7 @@
       "lemma": "There has to be…",
       "pos": "expression",
       "sense": "there-has-to-be",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "The speaker insists that something must exist.",
       "meaning_ko": "분명 …가 있을 거야",
       "ipa": "",
@@ -2343,7 +2361,7 @@
       "lemma": "look the other way",
       "pos": "expression",
       "sense": "look-the-other-way",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "To look elsewhere, sometimes deliberately overlooking something.",
       "meaning_ko": "다른 쪽을 보거나 못 본 척하다",
       "ipa": "",
@@ -2378,7 +2396,7 @@
       "lemma": "a lot of money",
       "pos": "expression",
       "sense": "a-lot-of-money",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "An amount the speaker considers substantial.",
       "meaning_ko": "감당하기엔 큰돈",
       "ipa": "",
@@ -2413,7 +2431,7 @@
       "lemma": "put something on layaway",
       "pos": "collocation",
       "sense": "put-something-on-layaway",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "To arrange for a store to hold an item while it is paid for.",
       "meaning_ko": "예약금을 걸고 완납할 때까지 맡겨 두다",
       "ipa": "",
@@ -2449,7 +2467,7 @@
       "lemma": "as soon as",
       "pos": "expression",
       "sense": "as-soon-as",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "The second event follows the first with little delay.",
       "meaning_ko": "…하는 즉시",
       "ipa": "",
@@ -2484,7 +2502,7 @@
       "lemma": "get something out",
       "pos": "phrasal verb",
       "sense": "get-something-out",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "To succeed in removing a substance from where it is lodged.",
       "meaning_ko": "묻은 것을 빼내다, 제거하다",
       "ipa": "",
@@ -3448,7 +3466,7 @@
       "lemma": "tighten one's belt",
       "pos": "idiom",
       "sense": "tighten-one-s-belt",
-      "priority": 1,
+      "priority": 9,
       "meaning_en": "To live more frugally when resources are limited.",
       "meaning_ko": "소비를 줄이고 절약하다",
       "ipa": "",
@@ -3484,7 +3502,7 @@
       "lemma": "high-end",
       "pos": "expression",
       "sense": "high-end",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "High-end positions a product near the premium end of its market.",
       "meaning_ko": "제품군에서 고급·고가에 속하는",
       "ipa": "",
@@ -3519,7 +3537,7 @@
       "lemma": "bring something out",
       "pos": "phrasal verb",
       "sense": "bring-something-out",
-      "priority": 2,
+      "priority": 6,
       "meaning_en": "To take a stored object out where it can be seen or used.",
       "meaning_ko": "보관하던 물건을 꺼내다",
       "ipa": "",
@@ -3594,7 +3612,7 @@
       "lemma": "dry cleaners",
       "pos": "noun",
       "sense": "wn30-03039827-n",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "A business that cleans garments using dry-cleaning methods.",
       "meaning_ko": "드라이클리닝 세탁소",
       "ipa": "/draɪ ˈklinɚz/",
@@ -3634,7 +3652,7 @@
       "lemma": "tight",
       "pos": "adverb",
       "sense": "wn30-00086404-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Firmly or closely shut or held.",
       "meaning_ko": "단단히, 꽉",
       "ipa": "/taɪt/",
@@ -3674,7 +3692,7 @@
       "lemma": "only",
       "pos": "adverb",
       "sense": "wn30-00028319-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Except for the qualification that follows.",
       "meaning_ko": "다만, 한 가지 다른 점은",
       "ipa": "/ˈoʊnli/",
@@ -3714,7 +3732,7 @@
       "lemma": "poor",
       "pos": "adjective",
       "sense": "wn30-02022953-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "Having little money or few possessions.",
       "meaning_ko": "경제적으로 가난한",
       "ipa": "/pʊr/",
@@ -3754,7 +3772,7 @@
       "lemma": "hard",
       "pos": "adverb",
       "sense": "wn30-00091332-a",
-      "priority": 1,
+      "priority": 5,
       "meaning_en": "With considerable effort.",
       "meaning_ko": "열심히, 많은 노력을 들여",
       "ipa": "/hɑrd/",
@@ -3794,7 +3812,7 @@
       "lemma": "dash",
       "pos": "verb",
       "sense": "wn30-02558703-v",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "To destroy a hope or expectation.",
       "meaning_ko": "기대·희망을 꺾다",
       "ipa": "/dæʃ/",
@@ -3834,7 +3852,7 @@
       "lemma": "viewpoint",
       "pos": "noun",
       "sense": "wn30-06210363-n",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "A position from which a person considers a subject.",
       "meaning_ko": "관점, 사안을 보는 입장",
       "ipa": "/ˈvjuˌpɔɪnt/",
@@ -3874,7 +3892,7 @@
       "lemma": "elf",
       "pos": "noun",
       "sense": "wn30-09540739-n",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "An imaginary being in folklore, here represented by a costumed helper.",
       "meaning_ko": "요정, 여기서는 산타의 조수 배역",
       "ipa": "/ɛlf/",
@@ -3914,7 +3932,7 @@
       "lemma": "initially",
       "pos": "adverb",
       "sense": "wn30-00103194-a",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "At the beginning of a sequence or change.",
       "meaning_ko": "처음에는",
       "ipa": "/ɪˈnɪʃəli/",
@@ -3954,7 +3972,7 @@
       "lemma": "unexpectedly",
       "pos": "adverb",
       "sense": "wn30-00040719-a",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "In a way that comes as a surprise.",
       "meaning_ko": "뜻밖에도",
       "ipa": "/ˌʌnɪkˈspɛktɪdli/",
@@ -3994,7 +4012,7 @@
       "lemma": "play",
       "pos": "verb",
       "sense": "wn30-01719302-v",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "To perform the part of a character.",
       "meaning_ko": "배역을 맡아 연기하다",
       "ipa": "/pleɪ/",
@@ -4034,7 +4052,7 @@
       "lemma": "memory",
       "pos": "noun",
       "sense": "wn30-05935060-n",
-      "priority": 3,
+      "priority": 11,
       "meaning_en": "Something recalled from one's past.",
       "meaning_ko": "특정한 기억·추억",
       "ipa": "/ˈmɛməri/",
@@ -4074,7 +4092,7 @@
       "lemma": "installment",
       "pos": "noun",
       "sense": "wn30-13301715-n",
-      "priority": 5,
+      "priority": 13,
       "meaning_en": "One of a series of partial payments.",
       "meaning_ko": "나누어 내는 한 차례의 납부금",
       "ipa": "/ɪnˈstɔlmənt/",
@@ -4113,7 +4131,7 @@
       "lemma": "deposit",
       "pos": "noun",
       "sense": "wn30-13349834-n",
-      "priority": 5,
+      "priority": 13,
       "meaning_en": "A partial payment made toward the full purchase price.",
       "meaning_ko": "구입 시 미리 내는 일부 금액",
       "ipa": "/dɪˈpɑzɪt/",
@@ -4152,7 +4170,7 @@
       "lemma": "outlay",
       "pos": "noun",
       "sense": "wn30-13275288-n",
-      "priority": 5,
+      "priority": 13,
       "meaning_en": "Money spent on a purchase or undertaking.",
       "meaning_ko": "목돈 지출, 지불한 금액",
       "ipa": "/ˈaʊtˌleɪ/",
@@ -4191,7 +4209,7 @@
       "lemma": "thrift",
       "pos": "noun",
       "sense": "wn30-04893525-n",
-      "priority": 5,
+      "priority": 13,
       "meaning_en": "Careful use of money to avoid waste.",
       "meaning_ko": "절약, 검약",
       "ipa": "/θrɪft/",
@@ -4230,7 +4248,7 @@
       "lemma": "seasonal",
       "pos": "adjective",
       "sense": "wn30-01494273-a",
-      "priority": 5,
+      "priority": 13,
       "meaning_en": "Associated with or available during a particular season.",
       "meaning_ko": "계절·특정 시기에 한정된",
       "ipa": "/ˈsizənəl/",
@@ -4269,7 +4287,7 @@
       "lemma": "dash someone's hopes",
       "pos": "collocation",
       "sense": "dash-someone-s-hopes",
-      "priority": 2,
+      "priority": 10,
       "meaning_en": "To make a hoped-for outcome seem impossible.",
       "meaning_ko": "기대를 무너뜨리다",
       "ipa": "",
@@ -4442,7 +4460,7 @@
       "lemma": "broke",
       "pos": "adjective",
       "sense": "wn30-02023287-a",
-      "priority": 1,
+      "priority": 9,
       "meaning_en": "Having little or no money available.",
       "meaning_ko": "지금 쓸 돈이 거의 없는",
       "ipa": "/broʊk/",
@@ -4476,6 +4494,3847 @@
         "wordnet",
         "cmu"
       ]
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "muff",
+      "pos": "noun",
+      "sense": "wn30-03796974-n",
+      "priority": 1,
+      "meaning_en": "A warm tube into which both hands fit.",
+      "meaning_ko": "양손을 넣는 원통형 방한구",
+      "ipa": "/mʌf/",
+      "register": "Neutral",
+      "context": "캐럴라인은 어린 시절 고급 겨울옷 차림을 떠올린다. 맥스는 muff의 여성 성기 속어 뜻을 끌어와 가게에서 쫓겨날 행동처럼 되묻는다.",
+      "attestation": "episode",
+      "evidence": "muff",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "손마다 끼는 mitten과 모양이 다르다. 옷 이야기에서는 손을 넣는 동작이 자연스럽지만 성적인 뜻으로 상대에게 되받으면 불쾌할 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-03796974-n"
+        },
+        {
+          "title": "중의어 대조",
+          "body": "English Wiktionary · muff · noun의 방한구 뜻과 vulgar, slang 표지를 단 뜻을 대조했다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The costume came with a velvet muff to keep both hands warm.",
+          "ko": "그 의상에는 양손을 따뜻하게 넣을 벨벳 토시가 딸려 있었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "muff",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:38"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "repossess",
+      "pos": "verb",
+      "sense": "wn30-02276322-v",
+      "priority": 1,
+      "meaning_en": "Take back property when the buyer fails to make payments.",
+      "meaning_ko": "할부금 미납 등으로 물건을 회수하다",
+      "ipa": "/ˌripəˈzɛs/",
+      "register": "Neutral",
+      "context": "어린이용 장난감 오븐에도 채권 회수 용어를 붙인다. 두 사람의 유년기 빈부 차이를 한 동사에 담는다.",
+      "attestation": "episode",
+      "evidence": "repossessed",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "confiscate는 교사나 당국의 압수에도 쓴다. repossess에는 원래 채권이나 소유권이 있었다는 전제가 따른다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-02276322-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The lender repossessed the delivery van.",
+          "ko": "대출 기관이 배달용 승합차를 회수했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "repossess",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:04:48"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "scurvy",
+      "pos": "noun",
+      "sense": "wn30-14201520-n",
+      "priority": 1,
+      "meaning_en": "An illness caused by a severe lack of vitamin C.",
+      "meaning_ko": "괴혈병",
+      "ipa": "/ˈskɝvi/",
+      "register": "Neutral",
+      "context": "축축하고 음침해 보이는 행사장 복도를 배 밑바닥처럼 묘사하며 긴 항해와 연결되는 병명을 붙인다.",
+      "attestation": "episode",
+      "evidence": "scurvy",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "단순한 seasickness는 멀미다. 노예선을 끌어오는 과장은 역사적 고통을 가벼운 노동 불평에 쓰는 거친 비유다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-14201520-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Fresh produce helped the crew prevent scurvy.",
+          "ko": "신선한 농산물은 선원들의 괴혈병 예방에 도움이 됐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "scurvy",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:31"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "out",
+      "pos": "verb",
+      "sense": "wn30-00935264-v",
+      "priority": 1,
+      "meaning_en": "Reveal another person's sexual orientation without their consent.",
+      "meaning_ko": "본인 동의 없이 성적 지향을 공개하다",
+      "ipa": "/aʊt/",
+      "register": "Neutral",
+      "context": "친척이 준비되기 전에 주변 사람들이 대신 밝혔다고 회상한다. outing은 이 문장에서 외출이라는 명사가 아니다.",
+      "attestation": "episode",
+      "evidence": "outing",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "come out은 당사자가 주어다. out someone은 결정권이 다른 사람에게 넘어간다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-00935264-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He asked the editor not to out his friend.",
+          "ko": "그는 편집자에게 친구의 성적 지향을 함부로 공개하지 말라고 부탁했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "out",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:04:31"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "period costume",
+      "pos": "expression",
+      "sense": "clothing-that-evokes-a-particular-historical-period",
+      "priority": 1,
+      "meaning_en": "Clothing that evokes a particular historical period.",
+      "meaning_ko": "특정 시대의 복식, 시대 의상",
+      "ipa": "/ˈpɪriəd ˌkɑstum/",
+      "register": "Neutral",
+      "context": "축제 가수 옷을 부러워할 때는 역사적 의상이다. 타이츠에 묻은 피 이야기가 나온 뒤 같은 말의 period가 월경으로 재해석된다.",
+      "attestation": "episode",
+      "evidence": "period costumes",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "period drama의 period도 시대를 뜻한다. 두 번째 뜻은 옷 이름이 바뀌어서가 아니라 직전 문맥이 바뀌어서 생긴다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The choir wore period costumes for the Victorian songs.",
+          "ko": "합창단은 빅토리아 시대 노래에 맞춰 당시 복식을 입었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "period costume",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "image": "",
+        "title": "같은 두 단어를 두 번 듣기",
+        "caption": "장면의 단서를 단계별로 대조한 자체 학습 표.",
+        "panels": [
+          {
+            "label": "가수 배역",
+            "value": "period = 시대",
+            "detail": "지금 입은 옷보다 예쁜 옛날풍 의상을 상상한다.",
+            "pin": null
+          },
+          {
+            "label": "의상 문제",
+            "value": "피 얼룩을 암시",
+            "detail": "타이츠 전 주인의 일을 완곡하게 말한다.",
+            "pin": null
+          },
+          {
+            "label": "말 되받기",
+            "value": "period = 월경",
+            "detail": "같은 자리를 다른 뜻이 채워 첫 표현 전체가 농담으로 바뀐다.",
+            "pin": null
+          }
+        ],
+        "question": "첫 언급부터 월경 농담으로 번역하면 무엇이 사라질까?",
+        "answer": "처음에는 의상을 선망한다는 평범한 해석이 필요하다. 그래야 뒤에서 청자가 뜻을 수정하는 순간이 살아난다."
+      },
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:29"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "taper off",
+      "pos": "verb",
+      "sense": "wn30-00305417-v",
+      "priority": 1,
+      "meaning_en": "Gradually diminish in intensity.",
+      "meaning_ko": "점차 시들해지다, 서서히 줄다",
+      "ipa": "/ˈteɪpər ɔf/",
+      "register": "Neutral",
+      "context": "아버지를 면회할 기대감이 검사 절차를 겪으며 가라앉을 거라는 빈정거림이다.",
+      "attestation": "episode",
+      "evidence": "taper off",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "wear off는 효과가 소진되는 데 자주 쓴다. taper off는 빈도·세기·수량이 차츰 낮아지는 모양이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-00305417-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The calls tapered off after the first week.",
+          "ko": "첫 주가 지나자 전화가 서서히 줄었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "taper off",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:07"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "body cavity search",
+      "pos": "expression",
+      "sense": "an-intrusive-security-search-involving-bodily-openings",
+      "priority": 1,
+      "meaning_en": "An intrusive security search involving bodily openings.",
+      "meaning_ko": "신체 내부 은닉물을 확인하는 체강 수색",
+      "ipa": "/ˈbɑdi ˈkævəti sɝtʃ/",
+      "register": "Neutral",
+      "context": "면회에 들뜬 마음을 가장 사적인 검사 이야기로 꺾는다. 뒤의 성적인 농담은 cavity가 충치라는 뜻이라는 데서 나오지 않는다.",
+      "attestation": "episode",
+      "evidence": "body cavity search",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "pat-down은 옷 위를 손으로 검사하는 절차다. 이 농담으로 실제 교도소의 방문자 검사 방식을 일반화하지 않는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The report distinguished a pat-down from a body cavity search.",
+          "ko": "보고서는 옷 위를 더듬는 검사와 체강 수색을 구분했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "body cavity search",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:09"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "promiscuous",
+      "pos": "adjective",
+      "sense": "wn30-00361837-a",
+      "priority": 1,
+      "meaning_en": "Having many sexual partners, often said judgmentally.",
+      "meaning_ko": "성적 상대가 많다고 평가하는 말",
+      "ipa": "/prəˈmɪskjuəs/",
+      "register": "Neutral",
+      "context": "삭막한 복도를 성병 검사 결과를 받는 장소에 빗대며 요정들의 사생활까지 지어낸다.",
+      "attestation": "episode",
+      "evidence": "promiscuous",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "sexually active와 바꿔 쓸 수 없다. promiscuous에는 상대를 함부로 평가하는 어감이 강하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-00361837-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She challenged the columnist's use of “promiscuous.”",
+          "ko": "그녀는 칼럼니스트가 사람을 ‘문란하다’고 표현한 데 이의를 제기했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "promiscuous",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:53"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "get baked",
+      "pos": "expression",
+      "sense": "become-high-on-cannabis",
+      "priority": 1,
+      "meaning_en": "Become high on cannabis.",
+      "meaning_ko": "대마에 취하다",
+      "ipa": "/ɡɛt beɪkt/",
+      "register": "Slang",
+      "context": "제빵을 가르쳐 달라는 요청에서 bake의 소리를 이어 받지만 맥스가 떠올리는 행동은 요리가 아니다.",
+      "attestation": "episode",
+      "evidence": "get baked",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "bake cookies에는 구울 대상이 있다. 사람을 주어로 한 get baked는 일상 속어로 전혀 다르게 들릴 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The writer uses “get baked” as a pun in a bakery scene.",
+          "ko": "작가는 빵집 장면에서 ‘get baked’의 두 뜻으로 말장난을 한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get baked",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:25"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "fumble",
+      "pos": "verb",
+      "sense": "wn30-01314738-v",
+      "priority": 1,
+      "meaning_en": "Feel around clumsily while trying to find something.",
+      "meaning_ko": "허둥지둥 손으로 더듬어 찾다",
+      "ipa": "/ˈfʌmbəl/",
+      "register": "Neutral",
+      "context": "한은 길에서 잔돈을 찾는 시늉만 한다. pretend가 붙어 실제 기부까지 하지는 않았다는 점이 드러난다.",
+      "attestation": "episode",
+      "evidence": "fumble for change",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "fumble for keys는 찾는 동작, fumble with a key는 이미 잡은 열쇠를 서툴게 만지는 동작이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-01314738-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I fumbled for my pass in the dark.",
+          "ko": "나는 어둠 속에서 출입증을 더듬어 찾았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "fumble",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:12"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cornstalk",
+      "pos": "noun",
+      "sense": "wn30-11678010-n",
+      "priority": 2,
+      "meaning_en": "The upright stem of a corn plant.",
+      "meaning_ko": "옥수숫대, 옥수수 줄기",
+      "ipa": "/ˈkɔrnˌstɔk/",
+      "register": "Neutral",
+      "context": "추수감사절 장식 소품을 관용구의 mouth 자리에 넣는다. 장식할 돈과 노력이 있다면 식사 제공에 쓰라는 압박이다.",
+      "attestation": "episode",
+      "evidence": "cornstalk",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "corncob는 알이 붙은 속대, cornstalk는 식물의 줄기다. 원형은 put your money where your mouth is."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-11678010-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The entrance was framed with dry cornstalks.",
+          "ko": "입구 양옆은 마른 옥수숫대로 장식돼 있었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cornstalk",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:04"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "put a price tag on",
+      "pos": "expression",
+      "sense": "assign-a-monetary-value-to-something-intangible",
+      "priority": 2,
+      "meaning_en": "Assign a monetary value to something intangible.",
+      "meaning_ko": "무형의 가치에 가격을 매기다",
+      "ipa": "/pʊt ə ˈpraɪs tæɡ ɑn/",
+      "register": "Neutral",
+      "context": "봉사의 정서적 보상을 두고 말하자 한은 바로 칠면조 원가를 센다. 가치 평가와 비용 계산을 일부러 엇갈리게 한다.",
+      "attestation": "episode",
+      "evidence": "put a price tag on",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "price tag는 실제 가격표일 수도 있다. 목적어가 신뢰나 감정이면 돈으로 환산하는 비유다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "It's hard to put a price tag on trust.",
+          "ko": "신뢰의 가치를 돈으로 매기기는 어렵다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "put a price tag on",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:19"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "rent out",
+      "pos": "phrasal verb",
+      "sense": "make-a-space-available-to-rent-or-book-the-entire-space-in-context",
+      "priority": 2,
+      "meaning_en": "Make a space available to rent, or book the entire space in context.",
+      "meaning_ko": "공간을 통째로 빌리다, 또는 세놓다",
+      "ipa": "/rɛnt aʊt/",
+      "register": "Neutral",
+      "context": "이 회상에서는 가족이 호텔 연회장을 행사 공간으로 통째로 확보한다. 가족이 호텔 주인이라는 뜻이 아니다.",
+      "attestation": "episode",
+      "evidence": "rent out",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "They rent out rooms는 집주인이 세놓는 해석이 흔하다. who pays whom과 장소의 규모를 문맥에서 확인한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We rented out the theater for the school concert.",
+          "ko": "학교 공연을 위해 극장 전체를 대관했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "rent out",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:01:34"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "ballroom",
+      "pos": "noun",
+      "sense": "wn30-02783324-n",
+      "priority": 2,
+      "meaning_en": "A large formal room for dances and receptions.",
+      "meaning_ko": "무도회·연회용 대형 홀",
+      "ipa": "/ˈbɔlˌrum/",
+      "register": "Neutral",
+      "context": "호텔 방 몇 개가 아니라 큰 연회장을 빌려 식사를 제공했다는 말이라 가족의 재력이 드러난다.",
+      "attestation": "episode",
+      "evidence": "ballrooms",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "ball은 여기서 공이 아니라 격식을 갖춘 무도회다. banquet hall은 식사 행사를 더 강조한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-02783324-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Dinner was served in the hotel ballroom.",
+          "ko": "호텔 연회장에서 만찬이 제공됐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "ballroom",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:01:34"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "festive",
+      "pos": "adjective",
+      "sense": "wn30-01367431-a",
+      "priority": 2,
+      "meaning_en": "Suggesting a joyful celebration.",
+      "meaning_ko": "축제 분위기가 나는",
+      "ipa": "/ˈfɛstɪv/",
+      "register": "Neutral",
+      "context": "선물 바구니를 연말 상품으로 만들자는 기대와 맥스의 시큰둥한 반응이 맞부딪힌다.",
+      "attestation": "episode",
+      "evidence": "festive",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "festival은 행사 명사, festive는 분위기를 묘사하는 형용사다. festive lights가 자연스럽다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-01367431-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A ribbon made the plain basket look festive.",
+          "ko": "리본 하나로 소박한 바구니에 축제 분위기가 났다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "festive",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:32"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "employee discount",
+      "pos": "expression",
+      "sense": "a-price-reduction-offered-to-people-who-work-for-a-business",
+      "priority": 2,
+      "meaning_en": "A price reduction offered to people who work for a business.",
+      "meaning_ko": "직원 할인",
+      "ipa": "/ɛmˈplɔɪi ˈdɪskaʊnt/",
+      "register": "Neutral",
+      "context": "행사장 아르바이트를 하면 믹서를 싸게 살 수 있다고 계산한다. 시급 외의 동기다.",
+      "attestation": "episode",
+      "evidence": "employee discount",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "staff discount와 뜻이 비슷하다. sale은 직원이 아닌 손님에게도 적용될 수 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Does the employee discount apply to appliances?",
+          "ko": "가전제품에도 직원 할인이 적용되나요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "employee discount",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:13"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "tights",
+      "pos": "noun",
+      "sense": "wn30-04434932-n",
+      "priority": 2,
+      "meaning_en": "A close-fitting garment covering both legs and usually the feet.",
+      "meaning_ko": "양다리를 한꺼번에 감싸는 타이츠",
+      "ipa": "/taɪts/",
+      "register": "Neutral",
+      "context": "의상을 여러 직원이 돌려 입는다는 사실이 이후 얼룩과 갈아입기 문제를 준비한다.",
+      "attestation": "episode",
+      "evidence": "tights",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "a pair of tights로 센다. socks처럼 한쪽씩 나뉘는 옷이 아니다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-04434932-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I need a new pair of tights for rehearsal.",
+          "ko": "리허설 때 입을 새 타이츠가 필요하다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "tights",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:27"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "S.T.D.",
+      "pos": "expression",
+      "sense": "short-for-sexually-transmitted-disease",
+      "priority": 2,
+      "meaning_en": "Short for sexually transmitted disease.",
+      "meaning_ko": "성매개질환의 약자",
+      "ipa": "/ˌɛs ti ˈdi/",
+      "register": "Neutral",
+      "context": "장난감 가게에 어울리지 않는 진료소 풍경을 상상하게 한다. 세 글자를 따로 읽으므로 통째로 한 단어처럼 듣기 어렵다.",
+      "attestation": "episode",
+      "evidence": "S.T.D.",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "STI의 I는 infection이다. 증상 여부와 별개로 감염을 논할 때 흔히 쓰인다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The clinic offers confidential STI testing.",
+          "ko": "그 병원에서는 비밀이 보장되는 성매개감염 검사를 한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "S.T.D.",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:55"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "trample",
+      "pos": "verb",
+      "sense": "wn30-00070439-v",
+      "priority": 2,
+      "meaning_en": "Injure someone by stepping heavily on them.",
+      "meaning_ko": "군중에게 짓밟히다",
+      "ipa": "/ˈtræmpəl/",
+      "register": "Neutral",
+      "context": "개점 인파 장면을 상상하며 사람 대신 UGG 부츠가 밟는다고 한다. 브랜드 이름이 신은 사람들을 대신한다.",
+      "attestation": "episode",
+      "evidence": "trampled",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "step on은 한 번 밟는 행동에도 쓴다. trample은 무게·격렬함·피해가 두드러진다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-00070439-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The barriers kept young fans from being trampled.",
+          "ko": "안전 울타리 덕분에 어린 팬들이 인파에 짓밟히지 않았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "trample",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:01"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "wired",
+      "pos": "adjective",
+      "sense": "wn30-02407346-a",
+      "priority": 2,
+      "meaning_en": "So stimulated that it is hard to slow down.",
+      "meaning_ko": "각성돼 안절부절못하는",
+      "ipa": "/waɪrd/",
+      "register": "Informal",
+      "context": "에너지 음료를 마신 뒤 피곤한데도 말과 생각이 멈추지 않는 역설을 설명한다.",
+      "attestation": "episode",
+      "evidence": "wired-off",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "awake는 단순히 깨어 있음. wired에는 신경이 과하게 활성화된 느낌이 있다. 소진되는 단계가 crash다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-02407346-a"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I was exhausted but too wired to nap.",
+          "ko": "나는 녹초가 됐지만 너무 들떠서 낮잠도 못 잤다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "wired",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:22"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "token blond",
+      "pos": "expression",
+      "sense": "a-blond-person-seen-as-filling-a-symbolic-slot-in-a-group",
+      "priority": 2,
+      "meaning_en": "A blond person seen as filling a symbolic slot in a group.",
+      "meaning_ko": "구색 맞추기용 금발 한 명",
+      "ipa": "/ˈtoʊkən blɑnd/",
+      "register": "Neutral",
+      "context": "합창단 구성에 자리가 있을 거라는 주장은 자신의 금발 외모를 채용상의 구색으로 계산한 농담이다.",
+      "attestation": "episode",
+      "evidence": "token blond",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "token 자체를 사람에게 붙이면 실력보다 범주 때문에 뽑혔다고 들릴 수 있다. 동전이나 표라는 명사 뜻과 다르다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He objected to being treated as the token newcomer.",
+          "ko": "그는 구색용 신입으로 취급받는 데 반발했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "token blond",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:19"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "underbelly",
+      "pos": "noun",
+      "sense": "hidden-dark-side",
+      "priority": 2,
+      "meaning_en": "The hidden, unpleasant side of an institution or activity.",
+      "meaning_ko": "번지르르한 겉모습 뒤 어두운 이면",
+      "ipa": "/ˈʌndərˌbɛli/",
+      "register": "Neutral",
+      "context": "환한 행사장 뒤에서 일하는 처지를 괴물의 배 아래처럼 묘사한다. 장소와 노동 조건이 겹친다.",
+      "attestation": "episode",
+      "evidence": "underbelly",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "underside는 물리적 아랫면만 말할 수 있다. dark underbelly는 착취·범죄 등 불편한 실상을 암시한다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · underbelly · noun · the hidden, unpleasant side of an institution or activity."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The article exposed the underbelly of holiday retail.",
+          "ko": "기사는 연말 소매업의 어두운 이면을 드러냈다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "underbelly",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:23"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "bail on",
+      "pos": "phrasal verb",
+      "sense": "leave-someone-unsupported-after-agreeing-to-be-there",
+      "priority": 2,
+      "meaning_en": "Leave someone unsupported after agreeing to be there.",
+      "meaning_ko": "함께하기로 한 사람을 두고 빠지다",
+      "ipa": "/beɪl ɑn/",
+      "register": "Informal",
+      "context": "다른 보직으로 가려는 동료에게 계약보다 관계상의 의리를 내세운다.",
+      "attestation": "episode",
+      "evidence": "bailing on",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "bail someone out은 곤경에서 구해 주다로 방향이 반대다. on 뒤에 버려지는 상대가 온다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Please don't bail on me halfway through the shift.",
+          "ko": "근무 중간에 나 혼자 두고 빠지지 마.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "bail on",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:28"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "crotch",
+      "pos": "noun",
+      "sense": "wn30-05597436-n",
+      "priority": 2,
+      "meaning_en": "The area between the legs or the part of clothing covering it.",
+      "meaning_ko": "가랑이, 바지·타이츠의 가랑이 부분",
+      "ipa": "/krɑtʃ/",
+      "register": "Neutral",
+      "context": "타이츠의 어느 부분을 뜯는지 알아야 아이들 앞에서의 난처함이 연결된다.",
+      "attestation": "episode",
+      "evidence": "crotch",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "inseam은 안쪽 다리 솔기 전체다. crotchless의 -less는 그 부분이 트였다는 뜻이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-05597436-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The costume tore at the crotch during rehearsal.",
+          "ko": "리허설 도중 의상의 가랑이 부분이 찢어졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "crotch",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:15"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "menopause",
+      "pos": "noun",
+      "sense": "wn30-15154462-n",
+      "priority": 2,
+      "meaning_en": "The stage of life when menstrual periods permanently stop.",
+      "meaning_ko": "폐경, 폐경기",
+      "ipa": "/ˈmɛnəˌpɔz/",
+      "register": "Neutral",
+      "context": "이전 직원이 자리를 떠난 이유로 언급된다. 상사의 다음 말은 몸 상태를 인정해 주기보다 자기 경험으로 깎아내린다.",
+      "attestation": "episode",
+      "evidence": "menopause",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "period는 개별 월경, menopause는 월경이 영구적으로 끝나는 전환이다. 수술명의 동의어가 아니다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-15154462-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The guide explains how menopause can affect sleep.",
+          "ko": "안내서는 폐경이 수면에 미칠 수 있는 영향을 설명한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "menopause",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:33"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "uterus",
+      "pos": "noun",
+      "sense": "wn30-05519085-n",
+      "priority": 2,
+      "meaning_en": "The muscular reproductive organ in which a fetus can develop.",
+      "meaning_ko": "자궁",
+      "ipa": "/ˈjutərəs/",
+      "register": "Neutral",
+      "context": "상사가 의료적 경험을 점심시간에 해결한 일처럼 과장한다. 장기 이름과 뒤의 거친 동사의 어조가 충돌한다.",
+      "attestation": "episode",
+      "evidence": "uterus",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "womb은 일상에서, uterus는 해부·진료에서 흔하다. ovary는 난소다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-05519085-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The nurse pointed to the uterus on the diagram.",
+          "ko": "간호사가 도표에서 자궁을 가리켰다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "uterus",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:37"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "yank out",
+      "pos": "phrasal verb",
+      "sense": "pull-something-out-abruptly-and-forcefully",
+      "priority": 2,
+      "meaning_en": "Pull something out abruptly and forcefully.",
+      "meaning_ko": "확 잡아 뽑다",
+      "ipa": "/jæŋk aʊt/",
+      "register": "Informal",
+      "context": "수술을 도구 하나 빼듯 말해 강인함을 과시한다. 환자의 실제 수술을 설명할 때는 거칠다.",
+      "attestation": "episode",
+      "evidence": "yanked out",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "remove는 힘이나 속도를 지정하지 않는다. have something yanked out에서는 주어가 직접 뽑은 것이 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He yanked the stuck plug out of the socket.",
+          "ko": "그는 끼어 있는 플러그를 콘센트에서 확 뽑았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "yank out",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:37"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "throw someone under the sled",
+      "pos": "expression",
+      "sense": "a-holiday-twist-on-sacrificing-someone-for-one-s-own-advantage",
+      "priority": 2,
+      "meaning_en": "A holiday twist on sacrificing someone for one's own advantage.",
+      "meaning_ko": "제 이익을 위해 동료를 희생시키다라는 관용구의 변형",
+      "ipa": "/θroʊ ˈsʌmwʌn ˈʌndər ðə slɛd/",
+      "register": "Neutral",
+      "context": "시급이 더 높은 역할을 얻은 맥스가 버스 대신 산타의 썰매를 택해 배신을 축제 농담으로 포장한다.",
+      "attestation": "episode",
+      "evidence": "throwing you under the sled",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "일상 관용구는 throw someone under the bus. 썰매 버전은 성탄절이라는 배경이 있어야 통한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He threw his partner under the bus to save his own job.",
+          "ko": "그는 자기 일자리를 지키려고 동료를 희생시켰다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "throw someone under the sled",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:56"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "handsy",
+      "pos": "adjective",
+      "sense": "unwanted-touch",
+      "priority": 2,
+      "meaning_en": "Inclined to touch people in an unwelcome way.",
+      "meaning_ko": "상대 몸에 자꾸 함부로 손을 대는",
+      "ipa": "/ˈhændzi/",
+      "register": "Informal · disapproving",
+      "context": "산타 역할 직원에 대한 불편을 짧은 형용사 하나로 전달한다. 친근하다는 칭찬이 아니다.",
+      "attestation": "episode",
+      "evidence": "hands-y",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "handy와 다르다. 거부 의사를 직접 말해야 할 때는 Don't touch me가 더 명확하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · handsy · adjective · inclined to touch people in an unwelcome way."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She asked to move because a guest was getting handsy.",
+          "ko": "한 손님이 자꾸 몸에 손을 대서 그녀는 자리를 옮겨 달라고 했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "handsy",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:34"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "spoon",
+      "pos": "verb",
+      "sense": "wn30-01425709-v",
+      "priority": 2,
+      "meaning_en": "Lie closely curled behind another person.",
+      "meaning_ko": "뒤에서 몸을 포개 안다 / 숟가락 선물 말장난",
+      "ipa": "/spun/",
+      "register": "Informal",
+      "context": "비싼 믹서 대신 받은 도구에서 동사 spoon을 만들어 낸다. 익숙한 포옹의 뜻이 동시에 들린다.",
+      "attestation": "episode",
+      "evidence": "spooned",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "spoon sugar into a cup처럼 목적어가 음식이면 숟가락으로 옮기다. 사람을 목적어로 쓰면 신체 접촉이 떠오른다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-01425709-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The couple spooned under the blanket to keep warm.",
+          "ko": "두 사람은 체온을 유지하려고 담요 아래에서 뒤에서 감싸 안는 자세로 누웠다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "spoon",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:20:09"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "chug",
+      "pos": "verb",
+      "sense": "drink-rapidly",
+      "priority": 2,
+      "meaning_en": "Drink a large amount quickly without pausing.",
+      "meaning_ko": "벌컥벌컥 단숨에 마시다",
+      "ipa": "/tʃʌɡ/",
+      "register": "Informal",
+      "context": "뒤늦게 음료를 얼마나 빨리 마셨는지를 되짚는다. 앞서 나온 sip과 반대되는 섭취 방식이다.",
+      "attestation": "episode",
+      "evidence": "chugging",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "sip은 한 모금씩, gulp는 한 번 크게 삼키는 동작, chug는 빠르게 연달아 마시는 모습이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · chug · verb · drink a large amount quickly without pausing."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Sip the juice slowly instead of chugging it.",
+          "ko": "주스를 벌컥 들이켜지 말고 천천히 조금씩 마셔.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "chug",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:19:22"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "break a twenty",
+      "pos": "expression",
+      "sense": "exchange-a-twenty-dollar-bill-for-smaller-denominations",
+      "priority": 2,
+      "meaning_en": "Exchange a twenty-dollar bill for smaller denominations.",
+      "meaning_ko": "20달러 지폐를 잔돈으로 바꾸다",
+      "ipa": "/breɪk ə ˈtwɛnti/",
+      "register": "Neutral",
+      "context": "지폐를 건네며 break를 쓴 직후 마음이 상했다는 break로 넘어간다.",
+      "attestation": "episode",
+      "evidence": "break this",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "break a bill에서 bill은 지폐다. break even은 손익분기점에 이르다라는 별개 표현이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could you break a twenty into two fives and a ten?",
+          "ko": "20달러를 5달러 두 장과 10달러 한 장으로 바꿔 주실래요?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "break a twenty",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:00:14"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "look sharp",
+      "pos": "expression",
+      "sense": "look-smartly-and-stylishly-dressed",
+      "priority": 2,
+      "meaning_en": "Look smartly and stylishly dressed.",
+      "meaning_ko": "옷차림이 근사하다",
+      "ipa": "/lʊk ʃɑrp/",
+      "register": "Neutral",
+      "context": "얼의 옷을 보며 특별한 약속이 있는지 묻는 칭찬이다.",
+      "attestation": "episode",
+      "evidence": "look pretty sharp",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "You look sharp는 칭찬이지만 명령형 Look sharp!는 서두르거나 정신 차리라는 뜻도 된다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "You look sharp in that navy jacket.",
+          "ko": "그 남색 재킷을 입으니 아주 근사해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "look sharp",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:00:03"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Children of the Corn",
+      "pos": "proper noun",
+      "sense": "a-horror-title-repurposed-as-a-teasing-form-of-address",
+      "priority": 3,
+      "meaning_en": "A horror title repurposed as a teasing form of address.",
+      "meaning_ko": "공포 작품 제목을 빌린 옥수수 장식 놀림",
+      "ipa": "/ˈtʃɪldrən əv ðə kɔrn/",
+      "register": "Name / cultural reference",
+      "context": "한의 장식을 본 맥스가 공포물의 제목으로 부른다. 뒤이어 등장하는 cornstalk와 함께 들어야 뜬금없는 호칭이 풀린다.",
+      "attestation": "episode",
+      "evidence": "children of the corn",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "제목을 모르면 농작물 칭찬처럼 들린다. 이때는 공포 장르와 명절 장식의 분위기 차이를 웃음거리로 삼는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The cornfield reminded the reviewer of a horror film.",
+          "ko": "그 옥수수밭을 본 평론가는 공포 영화를 떠올렸다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Children of the Corn",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:00:52"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Yom Kippur",
+      "pos": "proper noun",
+      "sense": "the-jewish-day-of-atonement",
+      "priority": 3,
+      "meaning_en": "The Jewish Day of Atonement.",
+      "meaning_ko": "유대교의 속죄일 욤키푸르",
+      "ipa": "/ˌjɑm kɪˈpʊr/",
+      "register": "Name / cultural reference",
+      "context": "부활절 토끼를 엉뚱한 명절에 내놓았다는 예다. 유대교 속죄일과 기독교 부활절의 상징을 뒤섞었다.",
+      "attestation": "episode",
+      "evidence": "Yom Kippur",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "미국 명절 달력을 하나의 종교 전통으로 보면 이 지적이 들리지 않는다. Kippur의 끝 음절을 들어 보자."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The calendar lists Yom Kippur separately from Easter.",
+          "ko": "달력은 욤키푸르와 부활절을 별도로 표시한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Yom Kippur",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "figure": {
+        "layout": "comparison",
+        "image": "",
+        "title": "장식은 어느 명절의 것일까",
+        "caption": "장면의 단서를 단계별로 대조한 자체 학습 표.",
+        "panels": [
+          {
+            "label": "부활절",
+            "value": "Easter bunny",
+            "detail": "토끼는 미국 대중문화에서 봄철 부활절 장식으로 익숙하다.",
+            "pin": null
+          },
+          {
+            "label": "속죄일",
+            "value": "Yom Kippur",
+            "detail": "유대교의 속죄일이라는 종교적 의미가 있다.",
+            "pin": null
+          },
+          {
+            "label": "추수감사절",
+            "value": "cornstalk",
+            "detail": "이번 장면의 옥수숫대는 가을 수확을 연상시킨다.",
+            "pin": null
+          }
+        ],
+        "question": "한의 예전 장식이 웃음거리가 된 이유는 무엇인가?",
+        "answer": "달만 잘못 외운 것이 아니라 한 전통의 상징을 다른 종교의 거룩한 날에 놓았다. 이번 옥수수 장식은 그 전례와 대비된다."
+      },
+      "caption": {
+        "source": "reily-en",
+        "start": "00:01:03"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Waldorf Astoria",
+      "pos": "proper noun",
+      "sense": "the-name-of-a-luxury-hotel-associated-here-with-a-formal-charity-event",
+      "priority": 3,
+      "meaning_en": "The name of a luxury hotel associated here with a formal charity event.",
+      "meaning_ko": "자선 만찬 장소로 언급되는 고급 호텔",
+      "ipa": "/ˈwɔldɔrf əˈstɔriə/",
+      "register": "Name / cultural reference",
+      "context": "연회장 대관과 급식 봉사가 한 문장에 들어가 부와 자선이 함께 드러난다.",
+      "attestation": "episode",
+      "evidence": "Waldorf Astoria",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "ballrooms가 뒤따르므로 샐러드나 학교 이름이 아니라 건물 이름으로 들어야 한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The invitation named the hotel ballroom as the venue.",
+          "ko": "초대장에는 호텔 연회장이 행사 장소로 적혀 있었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Waldorf Astoria",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:01:34"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "St. Barts",
+      "pos": "proper noun",
+      "sense": "a-caribbean-island-named-as-a-vacation-destination",
+      "priority": 3,
+      "meaning_en": "A Caribbean island named as a vacation destination.",
+      "meaning_ko": "카리브해의 휴양지 생바르텔레미",
+      "ipa": "/seɪnt bɑrts/",
+      "register": "Name / cultural reference",
+      "context": "봉사를 마친 가족이 다시 비행기로 떠나는 곳이다. 자선 일화의 인상을 호화 휴가 한마디가 바꾼다.",
+      "attestation": "episode",
+      "evidence": "St. Barts",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "Saint Barthélemy의 짧은 이름이다. fly down to와 집을 언급하는 말이 휴양지라는 단서다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The family spent January in St. Barts.",
+          "ko": "그 가족은 1월을 생바르텔레미에서 보냈다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "St. Barts",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:01:41"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "The Help",
+      "pos": "proper noun",
+      "sense": "a-story-title-that-a-speaker-mistakes-for-a-family-memory",
+      "priority": 3,
+      "meaning_en": "A story title that a speaker mistakes for a family memory.",
+      "meaning_ko": "자기 집안 일화처럼 이야기한 작품 제목",
+      "ipa": "/ðə hɛlp/",
+      "register": "Name / cultural reference",
+      "context": "초콜릿 파이 일화를 어머니 이야기처럼 시작했다가 출처가 작품이라는 걸 스스로 깨닫는다.",
+      "attestation": "episode",
+      "evidence": "the help",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "the help는 가사노동자를 집단으로 부르는 옛 표현이기도 하다. 이 대목의 from은 이야기의 출처를 가리킨다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The speaker remembered the scene but forgot which story it came from.",
+          "ko": "화자는 장면은 기억하면서 어느 이야기에서 봤는지는 잊었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "The Help",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:55"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "moving blanket",
+      "pos": "expression",
+      "sense": "a-heavy-protective-blanket-used-when-transporting-furniture",
+      "priority": 3,
+      "meaning_en": "A heavy protective blanket used when transporting furniture.",
+      "meaning_ko": "이삿짐 보호용 두꺼운 덮개",
+      "ipa": "/ˈmuvɪŋ ˌblæŋkət/",
+      "register": "Neutral",
+      "context": "말을 위해 중고 이사 덮개를 쓰면서 명품과 올해의 유행으로 포장한다.",
+      "attestation": "episode",
+      "evidence": "moving blankets",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "moving은 여기서 ‘감동적인’이 아니라 이삿짐 운반 용도다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Wrap the cabinet in a moving blanket first.",
+          "ko": "먼저 그 장식장을 이삿짐 덮개로 감싸세요.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "moving blanket",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:04"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "trendsetter",
+      "pos": "noun",
+      "sense": "set-fashion",
+      "priority": 3,
+      "meaning_en": "Someone who starts a fashion that other people follow.",
+      "meaning_ko": "유행을 만들어 내는 사람",
+      "ipa": "/ˈtrɛndˌsɛtər/",
+      "register": "Neutral",
+      "context": "싼 덮개를 쓰는 현실을 패션 선도라고 바꿔 말한다.",
+      "attestation": "episode",
+      "evidence": "trendsetter",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "follower가 이미 생긴 유행을 따른다면 trendsetter는 남들이 따를 출발점을 만든다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · trendsetter · noun · someone who starts a fashion that other people follow."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "A year later everyone copied the neighborhood trendsetter.",
+          "ko": "1년 뒤에는 모두가 동네의 유행 선도자를 따라 했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "trendsetter",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:08"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "keep up",
+      "pos": "phrasal verb",
+      "sense": "continue-to-maintain-an-attitude-or-level-of-activity",
+      "priority": 3,
+      "meaning_en": "Continue to maintain an attitude or level of activity.",
+      "meaning_ko": "태도나 기세를 계속 유지하다",
+      "ipa": "/kip ʌp/",
+      "register": "Neutral",
+      "context": "돈이 없어진 뒤에도 연말 낙관을 끝까지 유지할 수 있겠느냐는 도전이다.",
+      "attestation": "episode",
+      "evidence": "keep up",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "keep up with someone은 남의 속도를 따라가다. 여기서는 that attitude가 직접 목적어다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Could she keep up that enthusiasm all winter?",
+          "ko": "그녀가 겨우내 그 열의를 유지할 수 있을까?",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "keep up",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:55"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "trophy",
+      "pos": "noun",
+      "sense": "wn30-04487996-n",
+      "priority": 3,
+      "meaning_en": "An object awarded to recognize an achievement.",
+      "meaning_ko": "성과를 기리는 트로피·상",
+      "ipa": "/ˈtroʊfi/",
+      "register": "Neutral",
+      "context": "우유를 따르는 평범한 일을 해도 상을 기대하는 태도라고 놀린다.",
+      "attestation": "episode",
+      "evidence": "trophy",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "reward는 보상 전반, trophy는 남에게 보여 줄 수 있는 승리의 상징이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-04487996-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The team shared a trophy after the final.",
+          "ko": "팀은 결승전 뒤 트로피를 함께 받았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "trophy",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:34"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "splash out",
+      "pos": "phrasal verb",
+      "sense": "spill-outward-in-flying-drops",
+      "priority": 3,
+      "meaning_en": "Spill outward in flying drops.",
+      "meaning_ko": "액체가 튀어나오다",
+      "ipa": "/splæʃ aʊt/",
+      "register": "Neutral",
+      "context": "믹서 볼을 수건으로 덮는 이유다. 가격 이야기와 가깝지만 여기서 돈을 펑펑 쓴다는 관용적 해석은 맞지 않는다.",
+      "attestation": "episode",
+      "evidence": "splash out",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "splash out on a mixer라면 영국식으로 거금을 쓰다라는 읽기도 가능하다. 장면에서는 우유가 주어다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Cover the cup so the paint doesn't splash out.",
+          "ko": "페인트가 튀어나오지 않게 컵을 덮어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "splash out",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:39"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Grinch",
+      "pos": "proper noun",
+      "sense": "a-fictional-christmas-spoiler-used-to-label-a-killjoy",
+      "priority": 3,
+      "meaning_en": "A fictional Christmas spoiler, used to label a killjoy.",
+      "meaning_ko": "크리스마스 분위기에 찬물을 끼얹는 사람",
+      "ipa": "/ɡrɪntʃ/",
+      "register": "Name / cultural reference",
+      "context": "온통 연말 영화 이야기인 자리에서 맥스를 요약하는 별칭이다.",
+      "attestation": "episode",
+      "evidence": "Grinch",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "a Grinch라고 사람에게 쓸 수 있지만 축제를 싫어한다고 단정하는 놀림이 된다. 문맥 없는 공식 호칭은 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Call me a Grinch, but the music starts too early.",
+          "ko": "나를 흥 깨는 사람이라 해도 좋지만 캐럴이 너무 일찍 시작돼.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Grinch",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:58"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "Christmas Eve",
+      "pos": "expression",
+      "sense": "the-day-or-evening-immediately-before-christmas",
+      "priority": 3,
+      "meaning_en": "The day or evening immediately before Christmas.",
+      "meaning_ko": "크리스마스 전날·전야",
+      "ipa": "/ˈkrɪsməs iv/",
+      "register": "Neutral",
+      "context": "가족이 새 잠옷을 입고 사진 찍는 날을 특정한다.",
+      "attestation": "episode",
+      "evidence": "Christmas eve",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "eve는 evening만 줄인 말로 오해하기 쉽지만 on the eve of a decision처럼 중요한 일 직전에도 쓴다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Our family opens one gift on Christmas Eve.",
+          "ko": "우리 가족은 크리스마스 전날 선물 하나를 연다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Christmas Eve",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:09:23"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "PJs",
+      "pos": "expression",
+      "sense": "a-casual-abbreviation-for-pajamas",
+      "priority": 3,
+      "meaning_en": "A casual abbreviation for pajamas.",
+      "meaning_ko": "잠옷을 뜻하는 구어 약칭",
+      "ipa": "/ˌpiˈdʒeɪz/",
+      "register": "Informal",
+      "context": "형제자매가 맞춰 입고 계단에 줄 서는 명절 사진 이야기다.",
+      "attestation": "episode",
+      "evidence": "PJs",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "두 글자 이름을 따로 읽고 복수처럼 쓴다. a pair of PJs가 가능하다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I packed my PJs and a toothbrush.",
+          "ko": "나는 잠옷과 칫솔을 챙겼다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "PJs",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:09:28"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "Mazel",
+      "pos": "expression",
+      "sense": "a-shortened-exclamation-of-congratulations",
+      "priority": 3,
+      "meaning_en": "A shortened exclamation of congratulations.",
+      "meaning_ko": "‘축하해’에 해당하는 짧은 감탄사",
+      "ipa": "/ˈmɑzəl/",
+      "register": "Neutral",
+      "context": "요정 배역을 받았다는 발표 뒤 나온다. 사람 이름이나 근무 지시가 아니다.",
+      "attestation": "episode",
+      "evidence": "Mazel",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "mazel tov의 축약으로 들으면 뜻이 풀린다. 여기서는 합격 발표에 대한 반응이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She said “Mazel!” when she heard the news.",
+          "ko": "소식을 들은 그녀는 ‘축하해!’라고 했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Mazel",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:10:19"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Black Friday",
+      "pos": "proper noun",
+      "sense": "the-retail-shopping-day-after-us-thanksgiving",
+      "priority": 3,
+      "meaning_en": "The retail shopping day after US Thanksgiving.",
+      "meaning_ko": "미국 추수감사절 다음 금요일의 쇼핑 행사",
+      "ipa": "/blæk ˈfraɪdeɪ/",
+      "register": "Name / cultural reference",
+      "context": "새벽 출근과 개점 전 인파를 이해하는 배경이다. 가족의 저녁과 매장 노동이 사실상 한밤으로 이어진다.",
+      "attestation": "episode",
+      "evidence": "Black Friday",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "black을 우울한 금요일로 직역하면 새벽 개점 이유가 사라진다. 미국의 추수감사절은 목요일이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The store scheduled extra staff for Black Friday.",
+          "ko": "매장은 블랙프라이데이에 직원을 추가 배치했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Black Friday",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:10:23"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "freebie",
+      "pos": "noun",
+      "sense": "giveaway",
+      "priority": 3,
+      "meaning_en": "Something offered without payment.",
+      "meaning_ko": "공짜로 주는 물건이나 혜택",
+      "ipa": "/ˈfribi/",
+      "register": "Informal",
+      "context": "한이 무료 급식을 끝내며 이 단어를 수식어처럼 쓴다. 공동체 봉사를 비용 측면에서 보는 말투다.",
+      "attestation": "episode",
+      "evidence": "freebie",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "free는 형용사·부사로 폭넓게 쓰이고 freebie는 보통 셀 수 있는 비격식 명사다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · freebie · noun · something offered without payment."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The tote bag was a freebie at the opening.",
+          "ko": "그 천 가방은 개점 행사 때 받은 증정품이었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "freebie",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:10:55"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "energy shot",
+      "pos": "expression",
+      "sense": "a-small-concentrated-energy-drink",
+      "priority": 3,
+      "meaning_en": "A small concentrated energy drink.",
+      "meaning_ko": "농축된 소용량 에너지 음료",
+      "ipa": "/ˈɛnərdʒi ʃɑt/",
+      "register": "Neutral",
+      "context": "밤새 일하기 위해 꺼낸 병이다. 마시는 방식에 따라 sip과 chug의 차이가 이후 사건에 연결된다.",
+      "attestation": "episode",
+      "evidence": "energy shots",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "shot은 이 문맥에서 주사나 총성이 아니다. 작은 1회분 음료를 가리킨다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The label on the energy shot listed caffeine.",
+          "ko": "그 소용량 에너지 음료의 라벨에는 카페인이 적혀 있었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "energy shot",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:17"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "aka",
+      "pos": "expression",
+      "sense": "also-known-as-introducing-another-name",
+      "priority": 3,
+      "meaning_en": "Also known as, introducing another name.",
+      "meaning_ko": "일명, 달리 부르면",
+      "ipa": "/ˌeɪ keɪ ˈeɪ/",
+      "register": "Neutral",
+      "context": "에너지 음료에 장난스러운 별명을 붙인다. 성분 이름이 새로 소개되는 것이 아니다.",
+      "attestation": "episode",
+      "evidence": "aka",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "철자 세 글자를 이어 읽는다. 문어에서는 a.k.a. 표기도 만난다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Meet our night supervisor, aka the coffee expert.",
+          "ko": "우리 야간 책임자, 일명 커피 전문가를 소개합니다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "aka",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:17"
+      }
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "pull off",
+      "pos": "phrasal verb",
+      "sense": "succeed-in-wearing-or-doing-something-difficult-convincingly",
+      "priority": 3,
+      "meaning_en": "Succeed in wearing or doing something difficult convincingly.",
+      "meaning_ko": "까다로운 옷차림도 멋지게 소화하다",
+      "ipa": "/pʊl ɔf/",
+      "register": "Informal",
+      "context": "빨강과 초록을 함께 입고도 잘 어울린다는 칭찬이다.",
+      "attestation": "episode",
+      "evidence": "pull off",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "pull off a coat는 물리적으로 벗는 뜻도 된다. You can pull it off는 외모와 반응이 평가의 단서다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Few people could pull off that striped suit.",
+          "ko": "그 줄무늬 정장을 소화할 사람은 드물 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "pull off",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:55"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "North Pole dancer",
+      "pos": "expression",
+      "sense": "a-pun-joining-the-north-pole-with-a-pole-dancer",
+      "priority": 3,
+      "meaning_en": "A pun joining the North Pole with a pole dancer.",
+      "meaning_ko": "북극과 폴댄서를 겹친 성적 농담",
+      "ipa": "/nɔrθ poʊl ˈdænsər/",
+      "register": "Sexual wordplay",
+      "context": "요정 의상이 무엇처럼 보이는지 자조한다. North Pole의 마지막 낱말이 pole dancer의 첫 낱말이 된다.",
+      "attestation": "episode",
+      "evidence": "North Pole dancer",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "서로 다른 두 표현이 pole에서 겹친다. 행사장 어린이에게 그대로 반복하기 곤란한 이유도 여기 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The pun depends on two different meanings of “pole.”",
+          "ko": "그 농담은 pole의 두 의미에 기대고 있다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "North Pole dancer",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:48"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "caroler",
+      "pos": "noun",
+      "sense": "wn30-09896401-n",
+      "priority": 3,
+      "meaning_en": "A person who sings carols, especially at Christmas.",
+      "meaning_ko": "캐럴을 부르는 사람",
+      "ipa": "/ˈkærələr/",
+      "register": "Neutral",
+      "context": "움직이며 노래하는 팀으로 배치를 바꾸고 싶어 한다.",
+      "attestation": "episode",
+      "evidence": "carolers",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "choir는 합창단 전체, caroler는 캐럴을 부르는 개별 사람이다. 영국식 철자는 caroller도 쓴다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-09896401-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Two carolers stopped outside the shop.",
+          "ko": "캐럴을 부르던 두 사람이 가게 앞에 멈췄다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "caroler",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:17"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "old-timey",
+      "pos": "adjective",
+      "sense": "evokes-the-past",
+      "priority": 3,
+      "meaning_en": "Having the look or feel of an earlier era.",
+      "meaning_ko": "옛날 풍의, 예스러운",
+      "ipa": "/ˌoʊld ˈtaɪmi/",
+      "register": "Informal",
+      "context": "가수 역할의 시대 의상을 부러워하면서 쓴 캐주얼한 말이다.",
+      "attestation": "episode",
+      "evidence": "old-timey",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "old-fashioned는 구식이라는 불평도 되지만 old-timey는 장난스럽거나 향수 어린 분위기를 자주 싣는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · old-timey · adjective · having the look or feel of an earlier era."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "An old-timey tune drifted across the square.",
+          "ko": "광장에 옛날풍의 곡조가 흘렀다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "old-timey",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:53"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "crash",
+      "pos": "verb",
+      "sense": "lose-energy",
+      "priority": 3,
+      "meaning_en": "Suddenly lose energy after a period of stimulation.",
+      "meaning_ko": "각성 뒤 기운이 급격히 꺼지다",
+      "ipa": "/kræʃ/",
+      "register": "Informal",
+      "context": "음료 기운이 떨어질 때 혼자 남겨진다고 항의한다. 1화에서 소파를 빌려 잔다는 crash와는 다른 뜻이다.",
+      "attestation": "episode",
+      "evidence": "crashing on",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "wired가 과각성 상태라면 crash는 그 뒤의 급격한 피로다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · crash · verb · suddenly lose energy after a period of stimulation."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I was crashing by the end of the overnight shift.",
+          "ko": "밤샘 근무가 끝날 즈음 기운이 확 꺼졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "crash",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:51"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "elf control",
+      "pos": "expression",
+      "sense": "a-christmas-pun-on-self-control",
+      "priority": 3,
+      "meaning_en": "A Christmas pun on self-control.",
+      "meaning_ko": "self-control을 elf로 비튼 ‘요정의 자제력’",
+      "ipa": "/ɛlf kənˈtroʊl/",
+      "register": "Neutral",
+      "context": "아이들 앞에서 감정이 터지려 하자 산타 행사 캐릭터의 말투로 진정시키려 한다.",
+      "attestation": "episode",
+      "evidence": "elf control",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "첫 /s/만 빼면 self와 elf가 겹친다. 일반적인 자제력이라는 말은 self-control이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The elf joke only lands if you hear “self-control.”",
+          "ko": "그 요정 농담은 ‘self-control’을 떠올려야 통한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "elf control",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:18:09"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "worse off",
+      "pos": "expression",
+      "sense": "in-a-more-difficult-situation-often-financially",
+      "priority": 3,
+      "meaning_en": "In a more difficult situation, often financially.",
+      "meaning_ko": "형편이나 처지가 더 나쁜",
+      "ipa": "/wɝs ɔf/",
+      "register": "Neutral",
+      "context": "맥스는 돈뿐 아니라 가족의 존재와 지낼 집을 비교 대상으로 가져온다.",
+      "attestation": "episode",
+      "evidence": "worse off",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "worse는 품질도 비교하지만 worse off는 주로 사람이 처한 여건을 비교한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "After the rent increase we were worse off than before.",
+          "ko": "임대료가 오른 뒤 우리는 전보다 형편이 나빠졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "worse off",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:19:33"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Salvation Army",
+      "pos": "proper noun",
+      "sense": "a-charitable-organization-associated-here-with-a-christmas-collection",
+      "priority": 3,
+      "meaning_en": "A charitable organization associated here with a Christmas collection.",
+      "meaning_ko": "연말 모금 산타로 언급된 구세군",
+      "ipa": "/sælˈveɪʃən ˈɑrmi/",
+      "register": "Name / cultural reference",
+      "context": "마지막에 두 달러가 어디로 갔는지 밝힌다. 매장에서 일한 산타와 거리 모금의 산타를 구분해야 한다.",
+      "attestation": "episode",
+      "evidence": "Salvation Army",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "give money to가 나오는 문맥은 기부를 뜻한다. Army만 듣고 군사 조직의 군인으로 옮기면 어색하다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She dropped a dollar into the Salvation Army collection kettle.",
+          "ko": "그녀는 구세군 자선냄비에 1달러를 넣었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Salvation Army",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:20:43"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "crotchless",
+      "pos": "adjective",
+      "sense": "open-crotch",
+      "priority": 3,
+      "meaning_en": "Having an opening where a garment normally covers the crotch.",
+      "meaning_ko": "속옷·타이츠의 가랑이 부분이 트인",
+      "ipa": "/ˈkrɑtʃləs/",
+      "register": "Neutral",
+      "context": "아이들 앞에서 감정이 폭발한 캐럴라인의 처지를 마지막까지 따라가는 의상 단서다.",
+      "attestation": "episode",
+      "evidence": "crotchless",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "seamless는 솔기가 없는 것, crotchless는 특정 부위가 비어 있는 것. 특정 의류 묘사로 성적 함의도 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · crotchless · adjective · having an opening where a garment normally covers the crotch."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The costume designer flagged the crotchless tights as unsuitable for the event.",
+          "ko": "의상 담당자는 가랑이가 트인 타이츠가 행사에 부적절하다고 지적했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "crotchless",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:18:22"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "come",
+      "pos": "verb",
+      "sense": "achieve-orgasm",
+      "priority": 3,
+      "meaning_en": "Arrive, or experience orgasm in a sexual reading.",
+      "meaning_ko": "찾아오다 / 오르가슴에 이르다의 이중 의미",
+      "ipa": "/kʌm/",
+      "register": "Vulgar in sexual sense",
+      "context": "믹서에서 우유가 튄 다음 성탄절이 ‘온다’는 정형 문구에서 성적 뜻으로 옮긴다. 시각적 결과까지 있어야 왜 그 순간 그 말을 했는지 풀린다.",
+      "attestation": "episode",
+      "evidence": "Christmas comes",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "성적인 뜻의 come은 구어에서 문맥 의존적이다. 연말 인사 자체에 항상 성적인 뜻이 있는 것은 아니다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · come · verb · arrive, or experience orgasm in a sexual reading."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The reviewer explained how the spill changes the reading of “come.”",
+          "ko": "평론가는 액체가 튀면서 come이 어떻게 다르게 들리는지 설명했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "come",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:52"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "vibrator",
+      "pos": "noun",
+      "sense": "sexual-device",
+      "priority": 3,
+      "meaning_en": "A device used for sexual stimulation through vibration.",
+      "meaning_ko": "진동을 이용하는 성인용 기구",
+      "ipa": "/ˈvaɪbreɪtər/",
+      "register": "Neutral",
+      "context": "사탕 지팡이 모양이라는 장난감 가게 농담을 실제 물건 이야기로 밀어붙인다.",
+      "attestation": "episode",
+      "evidence": "vibrator",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "vibrate는 어떤 물체가 진동해도 쓸 수 있다. sex toy 문맥에서의 vibrator는 훨씬 좁은 용도다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · vibrator · noun · a device used for sexual stimulation through vibration."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The dictionary marks the sexual sense of “vibrator” separately.",
+          "ko": "그 사전은 vibrator의 성적인 뜻을 따로 표시한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "vibrator",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:10"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "slut",
+      "pos": "noun",
+      "sense": "sexual-insult",
+      "priority": 3,
+      "meaning_en": "A sexual insult aimed especially at a woman.",
+      "meaning_ko": "성생활을 빌미로 여성을 모욕하는 욕설",
+      "ipa": "/slʌt/",
+      "register": "Vulgar · derogatory",
+      "context": "우유를 따르라는 평범한 지시 끝에 거친 호칭을 붙인다. 가까운 인물 사이의 공격적 농담이라고 해서 일반적인 친근한 호칭이 되지 않는다.",
+      "attestation": "episode",
+      "evidence": "slut",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "성적 행동에 관한 사실을 전달하는 명칭이 아니다. 낯선 사람이나 직장 동료에게 쓰면 심한 모욕이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "English Wiktionary · slut · noun · a sexual insult aimed especially at a woman."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The workshop discussed why “slut” is a gendered insult.",
+          "ko": "워크숍에서는 그 말이 왜 성별화된 욕설인지 토론했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "slut",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wikt-snapshot"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:17"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "slave ship",
+      "pos": "noun",
+      "sense": "wn30-04235165-n",
+      "priority": 3,
+      "meaning_en": "A ship used to transport enslaved people.",
+      "meaning_ko": "노예로 강제 이송된 사람들을 태운 노예선",
+      "ipa": "/sleɪv ʃɪp/",
+      "register": "Neutral",
+      "context": "창 없는 행사장 뒤편을 배의 밑바닥에 빗댄 후 괴혈병을 덧붙인다. 두 어휘가 하나의 과장된 역사적 이미지다.",
+      "attestation": "episode",
+      "evidence": "slave ship",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "작중 노동 불평과 실제 노예 무역의 폭력은 규모와 성격이 다르다. 일상적인 불편을 말할 때 이 비유는 상처를 줄 수 있다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-04235165-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The museum labels the vessel a slave ship and explains whom it carried.",
+          "ko": "박물관은 그 선박을 노예선으로 명시하고 누구를 실었는지 설명한다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "slave ship",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:29"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "David Sedaris",
+      "pos": "proper noun",
+      "sense": "a-humor-writer-associated-with-an-account-of-working-as-a-department-store-elf",
+      "priority": 3,
+      "meaning_en": "A humor writer associated with an account of working as a department-store elf.",
+      "meaning_ko": "백화점 요정 아르바이트를 글로 쓴 유머 작가",
+      "ipa": "/ˈdeɪvɪd sɪˈdɛrɪs/",
+      "register": "Name / cultural reference",
+      "context": "캐럴라인은 손님으로 산타 행사장을 좋아했고 맥스는 글로 읽는 대상으로 좋다고 한다. 같은 ‘좋다’의 대상이 어긋난다.",
+      "attestation": "episode",
+      "evidence": "David Sedaris",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "작가 이름 뒤 story는 행사 광고가 아니라 노동 경험을 소재로 한 이야기라는 단서다. 실제 일을 하겠다는 선호와는 거리가 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She liked reading about the job more than doing it.",
+          "ko": "그녀는 그 일을 하는 것보다 그 일에 관한 글 읽기를 좋아했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "David Sedaris",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:08"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Schindler’s List",
+      "pos": "proper noun",
+      "sense": "the-title-of-a-holocaust-drama-brought-into-a-holiday-film-conversation",
+      "priority": 3,
+      "meaning_en": "The title of a Holocaust drama brought into a holiday-film conversation.",
+      "meaning_ko": "성탄절 영화 취향 대화에 끼어드는 홀로코스트 영화",
+      "ipa": "/ˈʃɪndlərz lɪst/",
+      "register": "Name / cultural reference",
+      "context": "두 사람이 따뜻한 명절 영화에 연달아 동의하는데 맥스가 전혀 다른 분위기의 영화 소장 사실을 말한다.",
+      "attestation": "episode",
+      "evidence": "Schindler's List",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "DVD나 Blu-ray 매체가 반전의 중심은 아니다. 장르·정서 차이가 대화를 끊는 효과를 낸다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Naming a grim historical drama broke the cheerful rhythm of the conversation.",
+          "ko": "무거운 역사극을 언급하자 들뜬 대화의 리듬이 끊겼다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Schindler’s List",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:45"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Miracle on 34th Street",
+      "pos": "proper noun",
+      "sense": "a-christmas-film-title-used-both-sincerely-and-sarcastically",
+      "priority": 3,
+      "meaning_en": "A Christmas film title used both sincerely and sarcastically.",
+      "meaning_ko": "영화 제목 ‘34번가의 기적’과 진짜 기적의 중의성",
+      "ipa": "/ˈmɪrəkəl ɑn ˌθɝti ˈfɔrθ strit/",
+      "register": "Name / cultural reference",
+      "context": "한 사람은 좋아하는 영화를 말하고 다른 사람은 당장 이 복도에서 빠져나가는 일 자체가 기적일 거라고 받는다.",
+      "attestation": "episode",
+      "evidence": "miracle on 34th Street",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "it'll be a miracle if…는 가능성이 낮다는 말이다. 같은 제목이 뒤에는 기대가 깨졌음을 드러낸다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "It'll be a miracle if the last bus is still here.",
+          "ko": "막차가 아직 여기 있으면 기적이겠어.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Miracle on 34th Street",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:27"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Bipolar Express",
+      "pos": "proper noun",
+      "sense": "a-mocking-substitution-of-bipolar-for-polar-in-the-polar-express",
+      "priority": 3,
+      "meaning_en": "A mocking substitution of bipolar for polar in The Polar Express.",
+      "meaning_ko": "‘폴라 익스프레스’에 bipolar를 넣은 조롱",
+      "ipa": "/baɪˈpoʊlər ɪkˈsprɛs/",
+      "register": "Stigmatizing wordplay",
+      "context": "에너지 음료의 급격한 기분 변화를 지적하며 작품 제목을 바꿔 부른다. 듣기에서는 앞에 붙은 bi-가 농담의 스위치다.",
+      "attestation": "episode",
+      "evidence": "Bipolar Express",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "단시간의 피로·흥분은 양극성 장애 진단 근거가 아니다. 진단명을 별명으로 쓰면 낙인을 강화한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The substitution adds a clinical term to a familiar film title.",
+          "ko": "그 치환은 익숙한 영화 제목에 의학 용어를 덧붙인다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Bipolar Express",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:52"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Hanukkah bush",
+      "pos": "proper noun",
+      "sense": "a-decorated-bush-associated-with-hanukkah-in-some-households",
+      "priority": 3,
+      "meaning_en": "A decorated bush associated with Hanukkah in some households.",
+      "meaning_ko": "하누카와 관련해 일부 가정에서 장식하는 나무",
+      "ipa": "/ˈhɑnəkə bʊʃ/",
+      "register": "Name / cultural reference",
+      "context": "아이들에게 들릴 말로 수습하려다 크리스마스 장식에서 유대교 명절의 장식으로 급히 말을 돌린다.",
+      "attestation": "episode",
+      "evidence": "Hanukkah bush",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "balls는 무례하게는 배짱·고환, 장식 문맥에서는 둥근 장식물이다. 모든 유대교 가정의 관습으로 일반화할 수 없다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The speaker hurried to explain that she meant the ornaments.",
+          "ko": "화자는 자기가 뜻한 건 장식품이라고 급히 설명했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Hanukkah bush",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:30"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "have balls",
+      "pos": "expression",
+      "sense": "have-nerve-or-audacity-expressed-through-a-crude-anatomical-metaphor",
+      "priority": 3,
+      "meaning_en": "Have nerve or audacity, expressed through a crude anatomical metaphor.",
+      "meaning_ko": "배짱도 좋다, 참 뻔뻔하다는 거친 말",
+      "ipa": "/hæv bɔlz/",
+      "register": "Vulgar",
+      "context": "버림받았다는 항의여서 담력을 칭찬하는 쪽보다 뻔뻔함을 질책하는 쪽에 가깝다. 곧 아이들 앞임을 의식해 장식 공으로 돌린다.",
+      "attestation": "episode",
+      "evidence": "have balls",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "have the nerve도 긍정·부정이 갈리지만 신체 은유가 덜 거칠다. 말투와 직전 불만을 함께 들어야 한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "He had the nerve to ask me for another favor.",
+          "ko": "그는 뻔뻔하게도 나에게 또 부탁했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "have balls",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:24"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Darth Caroline",
+      "pos": "proper noun",
+      "sense": "a-mock-villain-name-built-on-the-star-wars-title-darth",
+      "priority": 3,
+      "meaning_en": "A mock villain name built on the Star Wars title Darth.",
+      "meaning_ko": "스타워즈 악역처럼 지어 붙인 ‘다스 캐럴라인’",
+      "ipa": "/dɑrθ ˈkærəlaɪn/",
+      "register": "Name / cultural reference",
+      "context": "억눌렀던 불만을 꺼내라는 조언 뒤에 냉소가 폭발한다. 앞서 나온 dark side를 같은 작품의 악역 호칭으로 되받는다.",
+      "attestation": "episode",
+      "evidence": "Darth Caroline",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "Darth를 인물 이름 앞에 붙이는 작명법을 모르면 친구의 실제 이름처럼 들린다. 비교 대상은 악한 면으로 기우는 태도다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The fake villain name brings back the earlier dark-side joke.",
+          "ko": "그 가짜 악역 이름이 앞의 어두운 면 농담을 다시 불러온다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Darth Caroline",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:19:18"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "UGGs",
+      "pos": "proper noun",
+      "sense": "a-boot-brand-used-in-place-of-the-crowd-wearing-the-boots",
+      "priority": 3,
+      "meaning_en": "A boot brand used in place of the crowd wearing the boots.",
+      "meaning_ko": "인파를 대신해 등장한 어그 부츠 상표",
+      "ipa": "/ʌɡz/",
+      "register": "Name / cultural reference",
+      "context": "개점 인파에 깔리는 장면을 떠올리면서 사람 대신 발에 보일 부츠를 말한다.",
+      "attestation": "episode",
+      "evidence": "UGGs",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "trampled by boots는 행위자를 신발로 대신 부르는 환유다. boots가 스스로 움직인다는 설정은 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "All I could see in the crowd were winter boots.",
+          "ko": "인파 속에서는 겨울 부츠밖에 보이지 않았다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "UGGs",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:01"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "winter wonderland",
+      "pos": "expression",
+      "sense": "a-magical-winter-scene-repurposed-as-a-euphemism-for-what-tights-conceal",
+      "priority": 3,
+      "meaning_en": "A magical winter scene, repurposed as a euphemism for what tights conceal.",
+      "meaning_ko": "겨울 낙원 / 타이츠가 가릴 신체 부위의 완곡어",
+      "ipa": "/ˈwɪntər ˈwʌndərlænd/",
+      "register": "Sexual euphemism in context",
+      "context": "가랑이를 뜯으면 무엇이 보일지 아이들 앞에서 노골적으로 이름 붙이지 않는다. 명절 문구를 신체 완곡어로 바꾼다.",
+      "attestation": "episode",
+      "evidence": "winter wonderland",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "원래 공원·풍경에 쓰는 winter wonderland는 성적인 말이 아니다. your와 옷이 드러내는 신체라는 맥락이 두 번째 읽기를 만든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The snowy park looked like a winter wonderland.",
+          "ko": "눈 덮인 공원이 겨울 동화 속 풍경처럼 보였다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "winter wonderland",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:14:19"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "elfhole",
+      "pos": "expression",
+      "sense": "a-christmas-themed-distortion-of-the-insult-asshole",
+      "priority": 3,
+      "meaning_en": "A Christmas-themed distortion of the insult asshole.",
+      "meaning_ko": "요정 elf와 심한 욕설을 겹친 말",
+      "ipa": "/ˈɛlfhoʊl/",
+      "register": "Slang · insult",
+      "context": "메리가 상대 행동을 나무라면서도 산타 행사장 세계관을 유지하려는 순간이다.",
+      "attestation": "episode",
+      "evidence": "elfhole",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "사전에 나오는 일상 호칭이라기보다 해당 상황을 위해 만든 변형이다. 소리를 순하게 바꿔도 원래 모욕이 남는다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The elf-themed insult keeps the holiday vocabulary but still stings.",
+          "ko": "그 요정식 욕설은 명절 어휘를 쓰면서도 상대에게 상처를 준다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "elfhole",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:00"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "Mary Christmas",
+      "pos": "expression",
+      "sense": "a-play-on-the-name-mary-and-the-greeting-merry-christmas",
+      "priority": 3,
+      "meaning_en": "A play on the name Mary and the greeting Merry Christmas.",
+      "meaning_ko": "이름 메리와 성탄 인사를 포갠 별명",
+      "ipa": "/ˈmɛri ˈkrɪsməs/",
+      "register": "Neutral",
+      "context": "패트릭이 부르는 별명을 본인이 거듭 설명한다. 다른 화자의 Virgin Mary 농담이 다시 사람 이름을 성경 인물 쪽으로 꺾는다.",
+      "attestation": "episode",
+      "evidence": "Mary Christmas",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "미국의 많은 방언에서 Mary와 merry는 동음이지만 구별하는 방언도 있다. 배우의 실제 모음값은 확인되지 않았다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "In my accent, Mary and merry sound the same.",
+          "ko": "내 발음에서는 Mary와 merry가 같은 소리로 들린다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Mary Christmas",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:09:05"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "get in touch with",
+      "pos": "expression",
+      "sense": "get-in-contact-with-someone-or-become-more-aware-of-one-s-feelings",
+      "priority": 3,
+      "meaning_en": "Get in contact with someone, or become more aware of one's feelings.",
+      "meaning_ko": "감정과 접촉하다, 자기 감정을 알아차리다",
+      "ipa": "/ɡɛt ɪn tʌtʃ wɪð/",
+      "register": "Neutral",
+      "context": "맥스는 억지로 밝은 척하지 않아도 된다는 말을 되짚는다. feelings가 목적어여서 전화하라는 뜻이 아니다.",
+      "attestation": "episode",
+      "evidence": "get in touch with",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "get in touch with my father라면 연락하다다. 두 뜻은 with 다음 명사가 갈라 준다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Writing helped her get in touch with her anger.",
+          "ko": "글을 쓰며 그녀는 자기 분노를 더 잘 알아차렸다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get in touch with",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:19:15"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "spirit of Thanksgiving",
+      "pos": "expression",
+      "sense": "the-values-associated-with-celebrating-thanksgiving",
+      "priority": 3,
+      "meaning_en": "The values associated with celebrating Thanksgiving.",
+      "meaning_ko": "추수감사절을 기리는 마음과 나눔의 취지",
+      "ipa": "/ˈspɪrət əv ˌθæŋksˈɡɪvɪŋ/",
+      "register": "Neutral",
+      "context": "장식을 다는 일과 무료 식사를 대접하는 일 중 무엇이 명절 정신에 맞는지를 놓고 갈린다.",
+      "attestation": "episode",
+      "evidence": "spirit of Thanksgiving",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "spirit은 유령도 술도 아니다. the spirit of a law에서도 글자보다 취지라는 뜻이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The volunteers wanted the meal to reflect the spirit of Thanksgiving.",
+          "ko": "봉사자들은 식사에 추수감사절의 나눔 정신이 담기길 바랐다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "spirit of Thanksgiving",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:01"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Burberry",
+      "pos": "proper noun",
+      "sense": "a-luxury-fashion-label-used-as-a-point-of-comparison",
+      "priority": 3,
+      "meaning_en": "A luxury fashion label used as a point of comparison.",
+      "meaning_ko": "고급 의류를 떠올리게 하는 버버리 상표",
+      "ipa": "/ˈbɝbəri/",
+      "register": "Name / cultural reference",
+      "context": "말에게 덮어 준 중고 이삿짐 덮개를 예전의 고급 원단·의류와 대비한다. 11화에는 아기 방한복 상표로 다시 나온다.",
+      "attestation": "episode",
+      "evidence": "Burberry",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "a Burberry coat처럼 상표가 품질·가격대를 빠르게 암시한다. 캐릭터가 말하는 유행 전망이 검증된 패션 정보는 아니다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The secondhand cover cost far less than a Burberry coat.",
+          "ko": "중고 덮개는 버버리 코트보다 훨씬 쌌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Burberry",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:01"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "sip",
+      "pos": "verb",
+      "sense": "wn30-01170687-v",
+      "priority": 3,
+      "meaning_en": "Drink a little at a time in small mouthfuls.",
+      "meaning_ko": "한 모금씩 홀짝이다",
+      "ipa": "/sɪp/",
+      "register": "Neutral",
+      "context": "권장 섭취 방식을 들었을 때는 이미 한 병을 마셨다. 뒤에서 chugging이라고 평가하는 이유다.",
+      "attestation": "episode",
+      "evidence": "sipping",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "gulp는 크게 한 번 삼키는 동작, sip은 적은 양을 나눠 마시는 방식이다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-01170687-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I sipped the hot tea as it cooled.",
+          "ko": "뜨거운 차가 식는 동안 조금씩 홀짝였다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "sip",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:35"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "coming down",
+      "pos": "expression",
+      "sense": "moving-out-of-a-stimulated-state-as-its-effects-fade",
+      "priority": 3,
+      "meaning_en": "Moving out of a stimulated state as its effects fade.",
+      "meaning_ko": "각성 효과가 가시면서 처지는 중",
+      "ipa": "/ˈkʌmɪŋ daʊn/",
+      "register": "Informal in context",
+      "context": "에너지 음료의 효과를 산의 비탈에서 내려오는 모습으로 길게 비유한다.",
+      "attestation": "episode",
+      "evidence": "coming down",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "come down with a cold는 병에 걸리기 시작하다다. 여기서는 바로 앞 음료·피로 문맥이 상태 변화를 정한다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "She felt irritable while coming down from the caffeine rush.",
+          "ko": "카페인 각성이 가라앉으면서 그녀는 짜증이 났다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "coming down",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:39"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "candy cane",
+      "pos": "expression",
+      "sense": "a-cane-shaped-sweet-associated-with-christmas",
+      "priority": 3,
+      "meaning_en": "A cane-shaped sweet associated with Christmas.",
+      "meaning_ko": "지팡이 모양의 성탄절 사탕",
+      "ipa": "/ˈkændi keɪn/",
+      "register": "Neutral",
+      "context": "다른 물건을 수식하는 긴 복합형용사의 앞부분이다. 사탕을 먹는 장면으로 오해하면 성적인 반전이 사라진다.",
+      "attestation": "episode",
+      "evidence": "candy-cane-shaped",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "candy-cane-shaped는 사탕으로 만든 게 아니라 모양이 닮았다는 뜻이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The lamp had a candy-cane-shaped handle.",
+          "ko": "램프 손잡이는 지팡이 사탕 모양이었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "candy cane",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:10"
+      }
+    },
+    {
+      "kind": "culture",
+      "lemma": "Speed Racer",
+      "pos": "proper noun",
+      "sense": "a-racing-character-s-name-used-as-a-teasing-nickname-for-someone-moving-too-fast",
+      "priority": 3,
+      "meaning_en": "A racing character's name used as a teasing nickname for someone moving too fast.",
+      "meaning_ko": "너무 빨라진 사람을 부르는 레이싱 캐릭터 이름",
+      "ipa": "/spid ˈreɪsər/",
+      "register": "Name / cultural reference",
+      "context": "카페인을 마시고 말이 쏟아지자 맥스가 속도를 낮추라며 호칭으로 부른다. 실제 운전 장면이 아니다.",
+      "attestation": "episode",
+      "evidence": "Speed Racer",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "slow down 직후 이름을 부르는 구조는 속도가 지나치다는 농담을 만든다. 차분해지라는 실용적 의미가 있다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Slow down and tell me one thing at a time.",
+          "ko": "천천히 한 번에 한 가지씩 말해 줘.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "Speed Racer",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:12:59"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "cavity",
+      "pos": "noun",
+      "sense": "wn30-05303402-n",
+      "priority": 3,
+      "meaning_en": "A naturally occurring hollow space within the body.",
+      "meaning_ko": "신체 내부의 빈 공간, 체강",
+      "ipa": "/ˈkævəti/",
+      "register": "Neutral",
+      "context": "검사 용어에서 나온 cavity를 다음 말에서는 몸 안을 구석구석 살피는 성적 암시로 되받는다.",
+      "attestation": "episode",
+      "evidence": "cavities",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "치과에서 a cavity는 충치지만 body cavity search에서는 충치 검사라는 해석이 성립하지 않는다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-05303402-n"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "The diagram shows the location of the chest cavity.",
+          "ko": "도표는 흉강의 위치를 보여 준다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "cavity",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:05:13"
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "lemma": "overhear",
+      "pos": "verb",
+      "sense": "wn30-02189168-v",
+      "priority": 3,
+      "meaning_en": "Hear speech that was not specifically addressed to you.",
+      "meaning_ko": "남의 대화를 곁에서 우연히 듣다",
+      "ipa": "/ˌoʊvərˈhɪr/",
+      "register": "Neutral",
+      "context": "캐럴라인은 캐럴 팀의 인원 구성이 어떤지 옆에서 들은 말에 기대어 보직 변경을 꿈꾼다.",
+      "attestation": "episode",
+      "evidence": "overheard",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "eavesdrop은 몰래 엿들으려는 의도가 더 강하다. overhear는 의도하지 않은 청취도 가능하다."
+        },
+        {
+          "title": "사전 위치",
+          "body": "Princeton WordNet 3.0 · wn30-02189168-v"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "I overheard the singers discussing their schedule.",
+          "ko": "나는 가수들이 일정을 의논하는 말을 우연히 들었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "overhear",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en",
+        "wordnet"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:19"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "get knocked out",
+      "pos": "expression",
+      "sense": "be-eliminated-from-a-selection-process-or-competition",
+      "priority": 3,
+      "meaning_en": "Be eliminated from a selection process or competition.",
+      "meaning_ko": "선발 심사에서 탈락하다",
+      "ipa": "/ɡɛt nɑkt aʊt/",
+      "register": "Neutral",
+      "context": "농담 섞인 지원서를 고치지 않았다면 첫 단계에서 탈락할 뻔했다는 말이다.",
+      "attestation": "episode",
+      "evidence": "knocked out of the first round",
+      "notes": [
+        {
+          "title": "비슷한 말과 구별",
+          "body": "knocked unconscious는 의식을 잃는 것. of the first round가 오면 경쟁에서 제외된 것이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "One missing form nearly got us knocked out of the first round.",
+          "ko": "서류 하나를 빠뜨려 첫 심사에서 탈락할 뻔했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get knocked out",
+      "audio_basis": "general-us",
+      "sources": [
+        "reily-en"
+      ],
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:00"
+      }
+    },
+    {
+      "kind": "expression",
+      "lemma": "get used to",
+      "pos": "expression",
+      "sense": "become-accustomed-to-something-that-was-initially-unusual",
+      "priority": 3,
+      "meaning_en": "Become accustomed to something that was initially unusual.",
+      "meaning_ko": "어떤 상황이 익숙해지다",
+      "context": "팁이 잘 들어온 밤에 맥스는 그 수입을 앞으로의 기준으로 기대하지 말라고 한다.",
+      "ipa": "/ɡɛt just tə/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "don't get used to it",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:00:22"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "be used to는 이미 익숙한 상태, get used to는 익숙해지는 변화, used to tip은 과거에 팁을 주곤 했다는 습관이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Don't get used to having the shop to yourself.",
+          "ko": "가게를 혼자 쓰는 데 너무 익숙해지지는 마.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get used to",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "a check clears",
+      "pos": "expression",
+      "sense": "a-check-passes-through-the-banking-process-so-the-money-becomes-available",
+      "priority": 3,
+      "meaning_en": "A check passes through the banking process so the money becomes available.",
+      "meaning_ko": "수표 결제가 정상 처리되다",
+      "context": "팁이 줄어들 것이라는 비유에 유명인의 결혼식 대금이 나오는 농담이다. clear의 목적어가 테이블일 때와 문장 구조가 다르다.",
+      "ipa": "/ə tʃɛk klɪrz/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "wedding check cleared",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:00:29"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "The bank cleared the check는 은행이 처리한 것이고 the check cleared는 수표가 결제됐다는 결과다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Wait until the check clears before ordering the oven.",
+          "ko": "수표 결제가 끝난 뒤 오븐을 주문해.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "a check clears",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "be in",
+      "pos": "expression",
+      "sense": "be-fashionable-at-a-particular-time",
+      "priority": 3,
+      "meaning_en": "Be fashionable at a particular time.",
+      "meaning_ko": "옷·물건이 유행 중이다",
+      "context": "이삿짐 덮개를 말에게 씌우면서 올해 유행이라고 한다. 장소를 나타내는 in 뒤에 명사가 생략된 것이 아니다.",
+      "ipa": "/bi ɪn/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "gonna be in this year",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:03:06"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "be in stock은 재고가 있다는 뜻이다. this year와 trendsetter가 유행이라는 읽기를 만든다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "According to the shop window, wide stripes are in again.",
+          "ko": "가게 진열을 보니 넓은 줄무늬가 다시 유행이래.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "be in",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "get into the spirit",
+      "pos": "expression",
+      "sense": "begin-to-feel-or-share-the-mood-of-a-celebration",
+      "priority": 3,
+      "meaning_en": "Begin to feel or share the mood of a celebration.",
+      "meaning_ko": "명절 분위기에 마음으로 동참하다",
+      "context": "맥스의 성적 농담이 계속되자 캐럴라인이 업무 준비 이상의 감정적 참여를 요청한다.",
+      "ipa": "/ɡɛt ˈɪntu ðə ˈspɪrət/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "get into the holiday spirit",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:08:20"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "be in good spirits는 기분이 좋다는 상태. get into the spirit of something은 특정 활동에 정서적으로 들어가는 변화다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Decorating the lobby helped us get into the holiday spirit.",
+          "ko": "로비를 꾸미면서 우리도 연말 기분이 나기 시작했다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get into the spirit",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "get dressed up",
+      "pos": "expression",
+      "sense": "put-on-clothes-that-are-unusually-smart-or-festive",
+      "priority": 3,
+      "meaning_en": "Put on clothes that are unusually smart or festive.",
+      "meaning_ko": "특별한 자리를 위해 한껏 차려입다",
+      "context": "어린 캐럴라인이 산타를 만나러 갈 때 입던 코트와 모자를 떠올린다. all은 남김없이가 아니라 공들인 정도를 높인다.",
+      "ipa": "/ɡɛt drɛst ʌp/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "get all dressed up",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:07:33"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "get dressed는 일어나서 옷을 입는 일에도 쓴다. up이 붙으면 평소보다 격식을 갖춘 차림이다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We got dressed up for the small family dinner.",
+          "ko": "작은 가족 저녁 모임인데도 우리는 한껏 차려입었다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "get dressed up",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "phrasal-verb",
+      "lemma": "hold up",
+      "pos": "phrasal verb",
+      "sense": "interrupt-an-account-in-order-to-pause-or-correct-it",
+      "priority": 3,
+      "meaning_en": "Interrupt an account in order to pause or correct it.",
+      "meaning_ko": "잠깐, 말을 멈추고 다시 생각해 보자",
+      "context": "얼이 파이 이야기를 하다가 이야기의 출처를 스스로 바로잡는다. 물건을 받쳐 달라는 뜻이 아니다.",
+      "ipa": "/hoʊld ʌp/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "hold up",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:02:55"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "Hold up!은 상대의 말이나 자기 이야기를 모두 끊을 수 있다. a hold-up은 지연이나 강도 사건이라는 명사다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Hold up, I think I heard that story in a podcast.",
+          "ko": "잠깐만, 나 그 얘기 팟캐스트에서 들은 것 같아.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "hold up",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "be short a person",
+      "pos": "expression",
+      "sense": "lack-someone-needed-to-complete-a-group-or-lineup",
+      "priority": 3,
+      "meaning_en": "Lack someone needed to complete a group or lineup.",
+      "meaning_ko": "필요한 인원이 한 명 모자라다",
+      "context": "캐럴 팀의 구성에 금발 한 명이 부족하다고 듣고 빈자리를 노린다. 키가 작다는 뜻으로 해석하면 제안 동기가 빠진다.",
+      "ipa": "/bi ʃɔrt ə ˈpɝsən/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "short a token blond",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:13:19"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "short on staff는 인력이 전반적으로 부족함, short one singer는 특정한 한 자리가 비었음을 나타낸다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "We're short one singer for the late performance.",
+          "ko": "늦은 공연에 가수가 한 명 모자라.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "be short a person",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "leave someone with someone",
+      "pos": "expression",
+      "sense": "go-away-while-someone-stays-behind-in-another-person-s-company",
+      "priority": 3,
+      "meaning_en": "Go away while someone stays behind in another person's company.",
+      "meaning_ko": "어떤 사람과 남겨 두고 떠나다",
+      "context": "맥스가 다른 배역을 맡는 바람에 캐럴라인이 불편한 동료와 남는 상황이다. with는 남은 동료를 소개한다.",
+      "ipa": "/liv ˈsʌmwʌn wɪð ˈsʌmwʌn/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "leave me here with",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:16:36"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "leave something with reception은 물건을 맡기다. 목적어가 사람이고 here까지 있으면 자리와 인간관계가 강조된다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Please don't leave the new hire here with an angry customer.",
+          "ko": "화를 내는 손님과 신입을 이곳에 둘만 두지는 말아 줘.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "leave someone with someone",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "come crashing down",
+      "pos": "expression",
+      "sense": "fall-violently-with-a-figurative-extension-to-hopes-or-circumstances",
+      "priority": 3,
+      "meaning_en": "Fall violently, with a figurative extension to hopes or circumstances.",
+      "meaning_ko": "와르르 무너지다, 현실이 한꺼번에 덮치다",
+      "context": "선물이 무너지는 물리적 장면과 그보다 먼저 닥친 재정·가족의 현실을 같은 동작으로 설명한다.",
+      "ipa": "/kʌm ˈkræʃɪŋ daʊn/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "came crashing down",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:19:26"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "crash on the couch처럼 자는 뜻과 다르다. down은 무너지는 방향과 감정의 하강을 겹친다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "When the loan fell through, their plan came crashing down.",
+          "ko": "대출이 무산되자 두 사람의 계획이 와르르 무너졌다.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "come crashing down",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
+    },
+    {
+      "kind": "expression",
+      "lemma": "keep this up",
+      "pos": "expression",
+      "sense": "continue-a-pattern-often-with-an-implied-warning-about-its-consequences",
+      "priority": 3,
+      "meaning_en": "Continue a pattern, often with an implied warning about its consequences.",
+      "meaning_ko": "이 행동을 계속하다가는",
+      "context": "숟가락을 어떻게 마련했는지 알게 된 맥스가 감옥 면회 농담을 한다. 격려가 아니라 계속 훔치면 벌어질 일에 대한 경고다.",
+      "ipa": "/kip ðɪs ʌp/",
+      "register": "Conversational",
+      "attestation": "episode",
+      "evidence": "keep this up",
+      "caption": {
+        "source": "reily-en",
+        "start": "00:20:36"
+      },
+      "notes": [
+        {
+          "title": "문장 속에서 구별하기",
+          "body": "Keep it up!은 칭찬일 수 있다. 조건절과 부정적인 결과가 이어지면 똑같은 구조가 경고가 된다."
+        }
+      ],
+      "examples": [
+        {
+          "kind": "original",
+          "en": "Keep this up and the store will ban us.",
+          "ko": "이런 행동을 계속하다가는 가게에서 우리를 출입 금지할 거야.",
+          "source": "",
+          "locator": ""
+        }
+      ],
+      "audio_text": "keep this up",
+      "sources": [
+        "reily-en"
+      ],
+      "audio_basis": "general-us"
     }
   ],
   "quiz": [
@@ -4658,6 +8517,54 @@
       "answer": 0,
       "explanation": "the dry cleaner’s는 shop을 생략한 장소 표현이다.",
       "audio": "Take this coat to the dry cleaner's."
+    },
+    {
+      "kind": "nuance",
+      "prompt": "친척이 본인 의사와 무관하게 outing을 당했다면 누가 공개를 결정했을까?",
+      "choices": [
+        "그 친척 본인",
+        "다른 사람",
+        "공개된 바 없다"
+      ],
+      "answer": 1,
+      "explanation": "out someone은 타인이 공개하는 행동이고 come out은 주어 본인의 행동이다.",
+      "audio": ""
+    },
+    {
+      "kind": "choice",
+      "prompt": "연체로 할부 차량을 채권자가 회수했다. 가장 구체적인 동사는?",
+      "choices": [
+        "borrowed",
+        "misplaced",
+        "repossessed"
+      ],
+      "answer": 2,
+      "explanation": "repossess는 이미 잡혀 있는 권리에 근거해 물건을 되찾아 가는 맥락이다.",
+      "audio": ""
+    },
+    {
+      "kind": "listening",
+      "prompt": "음성을 듣고 카페인 효과가 어떻게 변하는지 고르세요.",
+      "choices": [
+        "서서히 줄어든다",
+        "갑자기 시작된다",
+        "계속 세진다"
+      ],
+      "answer": 0,
+      "explanation": "taper off는 강도·양이 점진적으로 감소하는 변화다.",
+      "audio": "The effect gradually tapered off."
+    },
+    {
+      "kind": "vocabulary",
+      "prompt": "긴 항해와 식단을 이야기하며 scurvy라고 했다. 어느 것인가?",
+      "choices": [
+        "뱃멀미",
+        "비타민 C 결핍 질환",
+        "선실의 습기"
+      ],
+      "answer": 1,
+      "explanation": "괴혈병이다. 배에 탄 움직임과 장기간 영양 섭취의 문제를 구분한다.",
+      "audio": ""
     }
   ],
   "lexical_review": [
@@ -4702,6 +8609,996 @@
         "unexpectedly",
         "broke"
       ]
+    },
+    {
+      "source": "reily-en",
+      "scope": "episode",
+      "lemmas": [
+        "muff",
+        "repossess",
+        "scurvy",
+        "out",
+        "period costume",
+        "taper off",
+        "body cavity search",
+        "promiscuous",
+        "get baked",
+        "fumble",
+        "cornstalk",
+        "put a price tag on",
+        "rent out",
+        "ballroom",
+        "festive",
+        "employee discount",
+        "tights",
+        "S.T.D.",
+        "trample",
+        "wired",
+        "token blond",
+        "underbelly",
+        "bail on",
+        "crotch",
+        "menopause",
+        "uterus",
+        "yank out",
+        "throw someone under the sled",
+        "handsy",
+        "spoon",
+        "chug",
+        "break a twenty",
+        "look sharp",
+        "Children of the Corn",
+        "Yom Kippur",
+        "Waldorf Astoria",
+        "St. Barts",
+        "The Help",
+        "moving blanket",
+        "trendsetter",
+        "keep up",
+        "trophy",
+        "splash out",
+        "Grinch",
+        "Christmas Eve",
+        "PJs",
+        "Mazel",
+        "Black Friday",
+        "freebie",
+        "energy shot",
+        "aka",
+        "pull off",
+        "North Pole dancer",
+        "caroler",
+        "old-timey",
+        "crash",
+        "elf control",
+        "worse off",
+        "Salvation Army",
+        "crotchless",
+        "come",
+        "vibrator",
+        "slut",
+        "slave ship",
+        "David Sedaris",
+        "Schindler’s List",
+        "Miracle on 34th Street",
+        "Bipolar Express",
+        "Hanukkah bush",
+        "have balls",
+        "Darth Caroline",
+        "UGGs",
+        "winter wonderland",
+        "elfhole",
+        "Mary Christmas",
+        "get in touch with",
+        "spirit of Thanksgiving",
+        "Burberry",
+        "sip",
+        "coming down",
+        "candy cane",
+        "Speed Racer",
+        "cavity",
+        "overhear",
+        "get knocked out",
+        "get used to",
+        "a check clears",
+        "be in",
+        "get into the spirit",
+        "get dressed up",
+        "hold up",
+        "be short a person",
+        "leave someone with someone",
+        "come crashing down",
+        "keep this up"
+      ]
     }
-  ]
+  ],
+  "caption_index": {
+    "source": "reily-en",
+    "counts": {
+      "'cause": 3,
+      "a": 58,
+      "a.m": 4,
+      "abandon": 2,
+      "abandons": 1,
+      "about": 12,
+      "absolute": 1,
+      "according": 1,
+      "acting": 1,
+      "actual": 1,
+      "actually": 2,
+      "adult": 1,
+      "afford": 6,
+      "after": 4,
+      "again": 1,
+      "ah": 1,
+      "ahead": 1,
+      "aka": 1,
+      "all": 29,
+      "allowing": 1,
+      "almost": 2,
+      "alone": 1,
+      "always": 4,
+      "am": 7,
+      "american": 1,
+      "an": 13,
+      "and": 71,
+      "announcement": 1,
+      "another": 1,
+      "answer": 1,
+      "any": 2,
+      "anymore": 3,
+      "anything": 2,
+      "anywhere": 1,
+      "apartment": 1,
+      "application": 1,
+      "applying": 1,
+      "are": 21,
+      "aren't": 1,
+      "army": 1,
+      "around": 3,
+      "as": 6,
+      "ask": 2,
+      "assigned": 1,
+      "astoria": 2,
+      "at": 19,
+      "attitude": 1,
+      "aw": 1,
+      "aware": 2,
+      "awful": 5,
+      "baby": 1,
+      "back": 2,
+      "bad": 3,
+      "bahamas": 1,
+      "bailing": 1,
+      "bake": 2,
+      "baked": 1,
+      "ballrooms": 1,
+      "balls": 2,
+      "barbie": 1,
+      "barts": 1,
+      "baskets": 2,
+      "bathroom": 2,
+      "be": 26,
+      "bears": 1,
+      "beast": 1,
+      "beating": 1,
+      "beautiful": 2,
+      "because": 8,
+      "been": 4,
+      "before": 4,
+      "beginning": 1,
+      "being": 1,
+      "believe": 1,
+      "bells": 2,
+      "best": 1,
+      "better": 3,
+      "beyonce": 1,
+      "big": 4,
+      "bigger": 1,
+      "bipolar": 1,
+      "bitch": 1,
+      "bitches": 2,
+      "black": 4,
+      "blamed": 1,
+      "blankets": 1,
+      "bless": 1,
+      "blond": 2,
+      "blu-ray": 1,
+      "booth": 1,
+      "both": 2,
+      "bottom": 2,
+      "bowl": 1,
+      "brand-new": 1,
+      "break": 1,
+      "bring": 3,
+      "bringing": 2,
+      "broke": 2,
+      "brother": 2,
+      "brothers": 1,
+      "bunnies": 1,
+      "burberry": 1,
+      "bush": 1,
+      "but": 15,
+      "buy": 5,
+      "by": 4,
+      "cake": 1,
+      "cakes": 1,
+      "calculations": 1,
+      "call": 2,
+      "calls": 1,
+      "calm": 1,
+      "came": 3,
+      "can": 9,
+      "can't": 10,
+      "candy-cane-shaped": 1,
+      "cannot": 1,
+      "card": 1,
+      "care": 1,
+      "carolers": 1,
+      "caroline": 7,
+      "cavities": 1,
+      "cavity": 1,
+      "center": 1,
+      "challenging": 1,
+      "chance": 4,
+      "change": 2,
+      "channing": 1,
+      "check": 1,
+      "children": 5,
+      "chimney": 1,
+      "chocolate": 2,
+      "chosen": 1,
+      "christmas": 27,
+      "christmas-y": 1,
+      "christmastime": 1,
+      "chugging": 1,
+      "cigarettes": 1,
+      "claus": 6,
+      "cleaner's": 1,
+      "clear": 1,
+      "cleared": 1,
+      "closer": 1,
+      "closest": 1,
+      "coat": 3,
+      "cocaine": 2,
+      "cold": 1,
+      "college": 1,
+      "come": 11,
+      "comes": 1,
+      "coming": 2,
+      "comment": 1,
+      "condom": 1,
+      "control": 1,
+      "cool": 2,
+      "corazon": 1,
+      "corn": 1,
+      "cornstalk": 1,
+      "corridor": 1,
+      "costume": 2,
+      "costumes": 1,
+      "could": 5,
+      "couldn't": 2,
+      "count": 1,
+      "couple": 1,
+      "cousin": 1,
+      "cover": 1,
+      "crack": 1,
+      "crap": 2,
+      "crashing": 2,
+      "crotch": 1,
+      "crotchless": 2,
+      "cup": 2,
+      "cupcake-fund": 1,
+      "cupcakes": 1,
+      "cute": 2,
+      "cynical": 1,
+      "daddy": 1,
+      "dancer": 1,
+      "dark": 5,
+      "darth": 2,
+      "david": 1,
+      "day": 2,
+      "dealing": 1,
+      "death": 1,
+      "decorate": 1,
+      "decorated": 1,
+      "decorations": 1,
+      "definitely-a-virgin-mary": 1,
+      "department": 1,
+      "depressed": 1,
+      "depressing": 2,
+      "desk": 1,
+      "desperate": 1,
+      "diaper": 1,
+      "did": 7,
+      "didn't": 8,
+      "die": 1,
+      "diner": 3,
+      "dinner": 1,
+      "dinners": 1,
+      "dirty": 1,
+      "disagree": 1,
+      "disconnect": 1,
+      "discount": 1,
+      "disgusting": 1,
+      "do": 7,
+      "does": 1,
+      "doesn't": 3,
+      "doing": 7,
+      "doll": 1,
+      "don't": 13,
+      "done": 1,
+      "doors": 2,
+      "double-check": 1,
+      "down": 6,
+      "dream": 1,
+      "dressed": 1,
+      "drink": 2,
+      "drive": 1,
+      "drug": 1,
+      "dry": 1,
+      "dude": 1,
+      "each": 1,
+      "earl": 1,
+      "easter": 1,
+      "easy-bake": 3,
+      "eat": 1,
+      "edited": 1,
+      "either": 1,
+      "elf": 15,
+      "elfed": 1,
+      "elfhole": 1,
+      "elves": 4,
+      "embarrassing": 1,
+      "emotional": 1,
+      "employee": 1,
+      "employees": 1,
+      "energy": 2,
+      "enough": 2,
+      "especially": 1,
+      "ethnic": 1,
+      "eve": 1,
+      "even": 4,
+      "every": 2,
+      "everyone": 2,
+      "everything": 2,
+      "ew": 1,
+      "excitement": 1,
+      "exciting": 1,
+      "experience": 1,
+      "express": 1,
+      "extra": 2,
+      "fa-la-la-la-la": 1,
+      "face": 2,
+      "family": 1,
+      "fanciest": 1,
+      "far": 2,
+      "father": 11,
+      "father's": 1,
+      "fault": 1,
+      "favorite": 5,
+      "fed": 1,
+      "feed": 2,
+      "feel": 5,
+      "feeling": 2,
+      "feelings": 2,
+      "feels": 1,
+      "festive": 2,
+      "few": 1,
+      "fights": 1,
+      "find": 1,
+      "finding": 1,
+      "fine": 2,
+      "fire": 1,
+      "first": 7,
+      "fly": 2,
+      "follow": 1,
+      "foot": 1,
+      "for": 26,
+      "forget": 1,
+      "found": 1,
+      "freaking": 2,
+      "free": 2,
+      "freebie": 1,
+      "friday": 2,
+      "friend": 1,
+      "from": 7,
+      "front": 1,
+      "full-body": 1,
+      "fumble": 1,
+      "fun": 1,
+      "furs": 2,
+      "gave": 3,
+      "gay": 2,
+      "get": 24,
+      "gets": 1,
+      "giant": 1,
+      "gift": 2,
+      "gifts": 1,
+      "girl": 1,
+      "give": 2,
+      "giving": 1,
+      "global": 1,
+      "go": 20,
+      "god": 2,
+      "going": 3,
+      "gonna": 8,
+      "good": 7,
+      "got": 15,
+      "grabbed": 1,
+      "great": 4,
+      "green": 2,
+      "grinch": 1,
+      "gross": 1,
+      "guess": 3,
+      "guy": 1,
+      "had": 11,
+      "hair": 1,
+      "hallway": 1,
+      "hampshire": 1,
+      "han": 1,
+      "hands": 1,
+      "hands-y": 1,
+      "hanukkah": 1,
+      "happened": 1,
+      "happy": 2,
+      "hard": 3,
+      "has": 2,
+      "hat": 2,
+      "have": 22,
+      "having": 2,
+      "he": 8,
+      "he'd": 1,
+      "he's": 2,
+      "heart": 1,
+      "hello": 2,
+      "help": 5,
+      "helper": 1,
+      "her": 8,
+      "here": 13,
+      "here's": 1,
+      "hi": 7,
+      "high-end": 1,
+      "him": 2,
+      "hired": 2,
+      "hiring": 1,
+      "hold": 2,
+      "hole": 2,
+      "holes": 3,
+      "holiday": 11,
+      "holidays": 5,
+      "home": 5,
+      "homeless": 5,
+      "honor": 1,
+      "hope": 1,
+      "hoping": 1,
+      "horse": 1,
+      "hour": 4,
+      "house": 3,
+      "how": 10,
+      "how's": 1,
+      "hung": 1,
+      "husband": 1,
+      "i": 98,
+      "i'd": 2,
+      "i'll": 3,
+      "i'm": 29,
+      "i've": 9,
+      "idea": 1,
+      "if": 15,
+      "important": 1,
+      "in": 39,
+      "incredibly": 1,
+      "ingredients": 1,
+      "into": 10,
+      "involved": 1,
+      "is": 35,
+      "isn't": 3,
+      "issue": 1,
+      "it": 40,
+      "it'd": 1,
+      "it'll": 1,
+      "it's": 32,
+      "jeez": 2,
+      "jewish": 1,
+      "jingle": 1,
+      "jingles": 6,
+      "job": 2,
+      "jobs": 1,
+      "juice": 3,
+      "jumping": 1,
+      "just": 17,
+      "kardashian's": 1,
+      "keep": 2,
+      "kids": 2,
+      "kim": 1,
+      "kind": 6,
+      "kippur": 1,
+      "knees": 1,
+      "knife": 1,
+      "knock": 1,
+      "knocked": 1,
+      "know": 11,
+      "knows": 1,
+      "la-la-la-la": 1,
+      "lady": 1,
+      "last": 2,
+      "late": 1,
+      "lattes": 1,
+      "lay": 1,
+      "layaway": 1,
+      "least": 1,
+      "leave": 2,
+      "leaves": 2,
+      "leaving": 2,
+      "left": 1,
+      "legs": 1,
+      "let": 2,
+      "let's": 4,
+      "life": 7,
+      "light": 1,
+      "like": 19,
+      "line": 4,
+      "list": 3,
+      "listen": 2,
+      "little": 5,
+      "living": 2,
+      "look": 17,
+      "looking": 2,
+      "looks": 1,
+      "lost": 1,
+      "lot": 4,
+      "love": 2,
+      "loved": 2,
+      "loving": 1,
+      "lucky": 3,
+      "lunch": 1,
+      "mad": 2,
+      "made": 1,
+      "make": 3,
+      "makes": 1,
+      "man's": 1,
+      "many": 3,
+      "married": 3,
+      "mary": 9,
+      "matter": 1,
+      "max": 16,
+      "maybe": 1,
+      "mazel": 1,
+      "me": 38,
+      "mean": 1,
+      "men": 2,
+      "menopause": 2,
+      "mention": 1,
+      "merry": 1,
+      "middle": 2,
+      "might": 2,
+      "milk": 3,
+      "millions": 1,
+      "mine": 3,
+      "miracle": 5,
+      "miss": 3,
+      "mix": 1,
+      "mixer": 7,
+      "mixers": 2,
+      "money": 14,
+      "money's": 1,
+      "monkey": 1,
+      "month": 1,
+      "more": 2,
+      "morning": 1,
+      "mother": 1,
+      "mountain": 2,
+      "moved": 1,
+      "movie": 1,
+      "moving": 1,
+      "mrs": 6,
+      "much": 6,
+      "muff": 1,
+      "muy": 1,
+      "my": 44,
+      "name": 2,
+      "named": 1,
+      "near": 1,
+      "need": 8,
+      "never": 3,
+      "new": 4,
+      "next": 1,
+      "night": 6,
+      "nine-hour": 2,
+      "no": 21,
+      "normal": 1,
+      "north": 1,
+      "not": 24,
+      "nothing": 4,
+      "november": 1,
+      "now": 14,
+      "number-one": 1,
+      "o'brien": 1,
+      "of": 53,
+      "off": 3,
+      "officially": 1,
+      "oh": 17,
+      "oh-ho-ho": 1,
+      "okay": 16,
+      "old-school": 1,
+      "old-timey": 1,
+      "on": 31,
+      "once": 3,
+      "one": 11,
+      "only": 5,
+      "ooh": 4,
+      "open": 3,
+      "option": 1,
+      "or": 4,
+      "other": 4,
+      "our": 7,
+      "out": 15,
+      "outing": 1,
+      "oven": 3,
+      "over": 3,
+      "overhear": 1,
+      "overheard": 1,
+      "own": 1,
+      "paint": 1,
+      "pair": 1,
+      "pants": 1,
+      "patrick": 2,
+      "pay": 1,
+      "people": 7,
+      "people's": 2,
+      "period": 2,
+      "permission": 1,
+      "person": 1,
+      "peta": 1,
+      "picture": 1,
+      "pie": 3,
+      "pile": 1,
+      "pjs": 1,
+      "place": 1,
+      "plans": 1,
+      "playing": 1,
+      "please": 3,
+      "plugged": 1,
+      "point": 2,
+      "polar": 1,
+      "pole": 1,
+      "pool": 1,
+      "poor": 2,
+      "pop-pop": 1,
+      "potential": 1,
+      "pound": 1,
+      "pour": 2,
+      "pout": 1,
+      "present": 1,
+      "presents": 1,
+      "pretend": 1,
+      "prettier": 1,
+      "pretty": 4,
+      "price": 2,
+      "prices": 2,
+      "prison": 6,
+      "probably": 2,
+      "problems": 1,
+      "profit": 1,
+      "promiscuous": 1,
+      "proud": 1,
+      "pull": 1,
+      "pumpkin": 1,
+      "purchased": 1,
+      "put": 5,
+      "quiet": 1,
+      "racer": 1,
+      "rapido": 1,
+      "ready": 2,
+      "real-life": 1,
+      "reality": 1,
+      "realize": 1,
+      "really": 7,
+      "recover": 1,
+      "red": 3,
+      "reindeer": 1,
+      "remaining": 1,
+      "remember": 1,
+      "reminds": 1,
+      "rent": 1,
+      "report": 1,
+      "repossessed": 1,
+      "requested": 1,
+      "results": 1,
+      "rewards": 1,
+      "rich": 3,
+      "right": 19,
+      "rip": 1,
+      "risk": 1,
+      "round": 1,
+      "rudolph's": 1,
+      "ruin": 2,
+      "run": 1,
+      "s.t.d": 1,
+      "sad": 2,
+      "safely": 1,
+      "said": 3,
+      "salvation": 1,
+      "same": 3,
+      "santa": 12,
+      "santa's": 3,
+      "santaland": 2,
+      "santaworld": 3,
+      "saw": 2,
+      "say": 2,
+      "saying": 1,
+      "says": 1,
+      "schindler's": 1,
+      "schoolkids": 1,
+      "scurvy": 1,
+      "search": 1,
+      "searched": 1,
+      "season": 2,
+      "second": 1,
+      "secondly": 1,
+      "sedaris": 1,
+      "see": 9,
+      "sell": 1,
+      "sends": 1,
+      "serious": 1,
+      "seriously": 1,
+      "served": 1,
+      "seven": 1,
+      "sex": 1,
+      "sharp": 1,
+      "she": 6,
+      "she's": 1,
+      "ship": 1,
+      "shop": 1,
+      "short": 1,
+      "shots": 1,
+      "should": 5,
+      "should've": 1,
+      "showing": 1,
+      "side": 5,
+      "silent": 2,
+      "since": 4,
+      "singer": 1,
+      "sipped": 1,
+      "sipping": 1,
+      "sister": 1,
+      "sisters": 1,
+      "six-year-olds": 1,
+      "slave": 1,
+      "sled": 1,
+      "slight": 1,
+      "slow": 1,
+      "slut": 1,
+      "smile": 1,
+      "snap": 1,
+      "so": 22,
+      "someone": 2,
+      "someplace": 1,
+      "something": 2,
+      "somewhere": 1,
+      "song": 2,
+      "sons": 1,
+      "soon": 1,
+      "sorry": 1,
+      "spanish": 1,
+      "speaking": 1,
+      "special": 3,
+      "speed": 1,
+      "spend": 1,
+      "spending": 1,
+      "spiced": 1,
+      "spirit": 7,
+      "splash": 1,
+      "spoon": 1,
+      "spooned": 1,
+      "spreading": 1,
+      "sstreet": 1,
+      "st": 1,
+      "staircase": 1,
+      "stand": 1,
+      "standing": 1,
+      "stay": 1,
+      "stayed": 1,
+      "steaks": 1,
+      "steal": 1,
+      "steven": 1,
+      "stick": 2,
+      "stolen": 1,
+      "stop": 2,
+      "store": 2,
+      "story": 1,
+      "street": 5,
+      "strolling": 1,
+      "students": 1,
+      "studio": 1,
+      "stuff": 7,
+      "subway": 2,
+      "such": 1,
+      "suck": 1,
+      "sucking": 1,
+      "suggest": 1,
+      "sure": 2,
+      "surprised": 1,
+      "sweet": 1,
+      "tables": 1,
+      "tag": 2,
+      "taken": 1,
+      "talk": 3,
+      "talking": 3,
+      "taper": 1,
+      "taught": 1,
+      "teach": 2,
+      "teasing": 1,
+      "tell": 6,
+      "telling": 1,
+      "ten": 2,
+      "test": 2,
+      "than": 3,
+      "thank": 2,
+      "thanks": 1,
+      "thanksgiving": 12,
+      "that": 34,
+      "that's": 7,
+      "the": 97,
+      "their": 3,
+      "them": 7,
+      "then": 6,
+      "there": 15,
+      "there'd": 1,
+      "there's": 1,
+      "these": 7,
+      "they": 12,
+      "they'd": 1,
+      "they'll": 1,
+      "they're": 2,
+      "thing": 3,
+      "things": 3,
+      "think": 5,
+      "thinks": 1,
+      "this": 34,
+      "those": 10,
+      "though": 1,
+      "thought": 2,
+      "three": 1,
+      "through": 1,
+      "throw": 1,
+      "throwing": 2,
+      "tighter": 1,
+      "tights": 6,
+      "time": 9,
+      "times": 1,
+      "tipped": 1,
+      "tired": 1,
+      "to": 86,
+      "together": 4,
+      "token": 1,
+      "told": 3,
+      "tomorrow": 1,
+      "tonight": 4,
+      "too": 9,
+      "took": 2,
+      "totally": 1,
+      "touch": 1,
+      "towel": 2,
+      "toy": 1,
+      "tradition": 2,
+      "trampled": 1,
+      "tree": 2,
+      "trendsetter": 1,
+      "trophy": 1,
+      "truth": 1,
+      "try": 1,
+      "turkey": 2,
+      "turkeys": 1,
+      "turn": 2,
+      "twenty": 1,
+      "two": 4,
+      "type": 1,
+      "types": 1,
+      "uggs": 1,
+      "ugh": 1,
+      "uh": 5,
+      "uh-uh": 1,
+      "um": 1,
+      "under": 1,
+      "underbelly": 1,
+      "unexpectedly": 1,
+      "unless": 1,
+      "up": 9,
+      "us": 9,
+      "use": 1,
+      "used": 9,
+      "usually": 1,
+      "uterus": 1,
+      "version": 1,
+      "very": 3,
+      "vibrator": 1,
+      "visit": 1,
+      "visited": 1,
+      "wait": 1,
+      "waiting": 1,
+      "waldorf": 2,
+      "wallet": 2,
+      "wallets": 1,
+      "want": 12,
+      "wanted": 1,
+      "warm": 1,
+      "warming": 1,
+      "was": 17,
+      "wasn't": 1,
+      "watch": 1,
+      "way": 6,
+      "we": 30,
+      "we'd": 4,
+      "we'll": 2,
+      "we're": 8,
+      "wear": 1,
+      "wedding": 1,
+      "weeks": 3,
+      "well": 16,
+      "went": 1,
+      "were": 4,
+      "what": 12,
+      "what's": 6,
+      "when": 7,
+      "where": 4,
+      "where'd": 1,
+      "where's": 1,
+      "while": 1,
+      "white": 1,
+      "who": 5,
+      "who's": 2,
+      "whoa": 5,
+      "whole": 1,
+      "why": 8,
+      "wikipedia": 1,
+      "will": 13,
+      "winter": 4,
+      "wired": 1,
+      "wired-off-their-asses": 1,
+      "with": 18,
+      "without": 4,
+      "woman": 1,
+      "won't": 1,
+      "wonder": 2,
+      "wonderful": 4,
+      "wonderland": 1,
+      "wonders": 1,
+      "word": 1,
+      "work": 6,
+      "worked": 1,
+      "worse": 1,
+      "would": 3,
+      "wouldn't": 1,
+      "wow": 3,
+      "wrong": 2,
+      "y'all": 1,
+      "yanked": 1,
+      "yay": 2,
+      "yeah": 12,
+      "year": 7,
+      "years": 2,
+      "yep": 1,
+      "yes": 5,
+      "yet": 1,
+      "yo": 1,
+      "yom": 1,
+      "york": 1,
+      "you": 99,
+      "you'd": 3,
+      "you'll": 1,
+      "you're": 11,
+      "your": 25
+    },
+    "glosses": {
+      "crash": "각성 뒤 기운이 꺼지다; come crashing down은 와르르 떨어지다",
+      "check": "수표, 확인하다; a check clears는 수표 결제가 완료되다",
+      "out": "밖으로; outing은 남의 성적 지향을 본인 동의 없이 알리기",
+      "broke": "무일푼인 / broke my heart는 마음을 아프게 했다",
+      "spoon": "구입을 고민하는 숟가락, 마지막에는 포옹을 암시하는 동사",
+      "period": "시대 의상의 시대 → 타이츠의 얼룩이 암시하는 월경",
+      "stuff": "물건 전반 / 좁은 안쪽에 물건을 쑤셔 넣다"
+    }
+  }
 }

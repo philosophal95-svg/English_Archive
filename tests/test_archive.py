@@ -1,12 +1,13 @@
 import copy
 import json
+from io import StringIO
 import os
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
 
-from archive import library, research
+from archive import captions, library, research
 from archive.__main__ import episode
 from types import SimpleNamespace
 
@@ -87,6 +88,47 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(len(lib["index"][key]), 2)
         self.assertEqual(len(set(x["episode"] for x in lib["index"][key])), 2)
 
+    def test_caption_counts_and_source_locators(self):
+        timed = """WEBVTT
+
+00:00:02.100 --> 00:00:03.500
+She’s in.
+
+00:00:03.500 --> 00:00:04.000
+In a three-legged race on 34th Street.
+"""
+        _, counts = captions.read_cues(StringIO(timed))
+        self.assertEqual(
+            counts,
+            {
+                "she's": 1,
+                "in": 2,
+                "a": 1,
+                "three-legged": 1,
+                "race": 1,
+                "on": 1,
+                "street": 1,
+            },
+        )
+        doc = {
+            "sources": [{"id": "s", "kind": "episode"}],
+            "items": [
+                {
+                    "lemma": "she is",
+                    "evidence": "she's",
+                    "caption": {"start": "00:00:02", "source": "s"},
+                }
+            ],
+            "caption_index": {"source": "s", "counts": dict(counts)},
+        }
+        captions.audit(doc, "s", StringIO(timed))
+        doc["items"][0]["caption"]["start"] = "00:00:03"
+        with self.assertRaisesRegex(ValueError, "did not match"):
+            captions.audit(doc, "s", StringIO(timed))
+        del doc["caption_index"]["counts"]["three-legged"]
+        with self.assertRaisesRegex(ValueError, "incorrect form counts"):
+            captions.audit(doc, "s", StringIO(timed))
+
     def test_attestation_requires_evidence(self):
         d = copy.deepcopy(PILOT)
         d["items"][0]["attestation"] = "episode"
@@ -121,6 +163,9 @@ class ArchiveTests(unittest.TestCase):
             )
             published = library.read(
                 library.DATA / "episodes/2-broke-girls-s01e01.json"
+            )
+            (data / "caption-words.json").write_bytes(
+                (library.DATA / "caption-words.json").read_bytes()
             )
             library.atomic_json(args.file, published)
             with patch.object(library, "DATA", data), patch(

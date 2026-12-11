@@ -124,7 +124,32 @@ const button = (op, v, t, cls = "btn") =>
 const tts = (t) =>
   button("audio", t, icon("volume") + "<span>미국식 합성 음성</span>");
 const inCat = (i, cat) => cat?.[3]?.includes(i.kind);
-const catOf = (i) => menus.find((m) => inCat(i, m));
+const captionMenu = ["word-index", "자막 전체 어휘"];
+const catOf = (i) =>
+  i.kind === "caption-word" ? captionMenu : menus.find((m) => inCat(i, m));
+const lexicalKinds = new Set([
+  "expression",
+  "idiom",
+  "phrasal-verb",
+  "collocation",
+  "culture",
+]);
+function listedInCategory(item, menu, episodeId = "") {
+  if (inCat(item, menu)) return true;
+  if (menu?.[0] === "vocabulary" && item.kind === "caption-word") {
+    const occurrences = library.index[item.key];
+    return episodeId
+      ? occurrences.some((o) => o.episode === episodeId && !o.coveredByLesson)
+      : !occurrences.some((o) => o.coveredByLesson);
+  }
+  if (menu?.[0] !== "vocabulary" || !lexicalKinds.has(item.kind)) return false;
+  return library.index[item.key].some(
+    (o) =>
+      o.lexical_target &&
+      o.attestation === "episode" &&
+      (!episodeId || o.episode === episodeId),
+  );
+}
 const scopes = {
   theme: "주제 연습",
   episode: "회차 본문·발췌문",
@@ -186,7 +211,7 @@ function tiles(entries) {
             "</div><div><h3>" +
             esc(m[1]) +
             "</h3><small>" +
-            senses.filter((i) => inCat(i, m)).length +
+            senses.filter((i) => listedInCategory(i, m)).length +
             "개 학습 항목</small></div>",
           "card",
         ),
@@ -469,7 +494,137 @@ function viewingGuide(id, d) {
     "</div></section>"
   );
 }
+const normalWord = (word) => word.toLowerCase().replaceAll("’", "'").trim();
+function attachCaptionWords(data) {
+  const catalog = data.caption_words;
+  if (!catalog) return;
+  for (const [eid, d] of Object.entries(data.episodes)) {
+    const inventory = d.caption_index;
+    if (!inventory) continue;
+    const groups = new Map(),
+      related = new Map();
+    for (const i of d.items) {
+      if (i.attestation !== "episode") continue;
+      for (const text of [i.lemma, i.evidence]) {
+        for (const word of normalWord(text).match(/[a-z]+(?:['-][a-z]+)*/g) ||
+          []) {
+          const base = catalog.forms[word]?.base || word;
+          if (!related.has(base)) related.set(base, new Set());
+          related.get(base).add(i);
+        }
+      }
+    }
+    for (const [form, count] of Object.entries(inventory.counts)) {
+      const { base, ipa } = catalog.forms[form];
+      if (!groups.has(base)) groups.set(base, []);
+      groups.get(base).push({ form, ipa, count });
+    }
+    const indexed = [];
+    for (const [base, spellings] of groups) {
+      const word = catalog.entries[base],
+        key = "caption-word|" + base;
+      const evidence = spellings.map((x) => x.form).join(" · ");
+      const links = [...(related.get(base) || [])].sort((a, b) => {
+        const exact = (i) =>
+          normalWord(i.lemma) === base || normalWord(i.evidence) === base;
+        return Number(exact(b)) - Number(exact(a)) || a.priority - b.priority;
+      });
+      const entry = {
+        kind: "caption-word",
+        key,
+        lemma: word.label,
+        ipa: word.ipa,
+        meaning_ko: inventory.glosses?.[base] || word.ko,
+        evidence,
+        attestation: "episode",
+        priority: 75 + Math.min(links[0]?.priority ?? 10, 20),
+        spellings,
+        related: links.map((i) => i.key),
+        dictionary: word.dictionary,
+        audio_text: word.label,
+        sources: [inventory.source],
+      };
+      const headwordNotes = links.filter(
+        (i) =>
+          normalWord(i.lemma) === base &&
+          (i.kind === "vocabulary" || lexicalKinds.has(i.kind)),
+      );
+      for (const i of headwordNotes) i.captionForms = evidence;
+      indexed.push(entry);
+      (data.index[key] ||= []).push({
+        episode: eid,
+        evidence,
+        attestation: "episode",
+        sources: entry.sources,
+        coveredByLesson: headwordNotes.length > 0,
+      });
+    }
+    indexed.sort(
+      (a, b) => a.priority - b.priority || a.lemma.localeCompare(b.lemma, "en"),
+    );
+    d.items.push(...indexed);
+  }
+}
+function captionStudy(i, d, full, inline) {
+  const related = i.related.map((k) => d.items.find((item) => item.key === k));
+  return (
+    '<article class="study-item">' +
+    (inline
+      ? ""
+      : "<h3>" + esc(i.lemma) + "</h3><p>" + esc(i.meaning_ko) + "</p>") +
+    "<dl><dt>이 화의 자막 표기 · 일반 발음</dt>" +
+    i.spellings
+      .map(
+        (s) =>
+          "<dd>" +
+          esc(s.form) +
+          " " +
+          esc(s.ipa) +
+          " · " +
+          s.count +
+          "회 " +
+          (normalWord(s.form) === normalWord(i.lemma) ? "" : tts(s.form)) +
+          "</dd>",
+      )
+      .join("") +
+    "</dl>" +
+    controls(i) +
+    (related.length
+      ? "<h4>이 단어가 쓰인 표현과 장면</h4>" +
+        related
+          .map(
+            (r) =>
+              '<details class="reading-row"><summary>' +
+              esc(r.lemma) +
+              " · " +
+              esc(r.meaning_ko) +
+              "</summary>" +
+              study(r, d, false, true) +
+              "</details>",
+          )
+          .join("")
+      : "") +
+    (i.dictionary
+      ? link(
+          "https://en.wiktionary.org/wiki/" +
+            encodeURIComponent(i.dictionary) +
+            "#English",
+          "영영사전에서 " + esc(i.dictionary) + " 찾기 ↗",
+        )
+      : "") +
+    '<p class="source">' +
+    link(
+      "./ipa-dict-license.txt",
+      "IPA 자료 · CMUdict / ipa-dict 및 편집 전사",
+    ) +
+    "</p>" +
+    sourceList(d, i.sources) +
+    (full ? "" : link(url("item", i.key), "통합 항목 및 등장 기록 →")) +
+    "</article>"
+  );
+}
 function study(i, d, full = false, inline = false) {
+  if (i.kind === "caption-word") return captionStudy(i, d, full, inline);
   return (
     '<article class="study-item" tabindex="-1"' +
     (full || inline ? "" : ' id="study-' + attr(i.key) + '"') +
@@ -495,7 +650,14 @@ function study(i, d, full = false, inline = false) {
     "</p><p>" +
     esc(i.context) +
     "</p>" +
-    (i.evidence ? "<small>" + esc(i.evidence) + "</small>" : "") +
+    (i.evidence
+      ? "<small>" +
+        (i.caption
+          ? "영어 자막 " + esc(i.caption.start.slice(3)) + " · "
+          : "") +
+        esc(i.evidence) +
+        "</small>"
+      : "") +
     studyFigure(i.figure) +
     "<dl>" +
     i.notes
@@ -532,6 +694,26 @@ function study(i, d, full = false, inline = false) {
         "</p>"
       : "") +
     controls(i) +
+    (library.index["caption-word|" + normalWord(i.lemma)]
+      ? link(
+          url("item", "caption-word|" + normalWord(i.lemma)),
+          "전체 자막에서 이 표제어 찾기",
+        ) + "<br>"
+      : "") +
+    (i.kind === "vocabulary" && i.sense.startsWith("wn30-")
+      ? link(
+          "https://wordnetweb.princeton.edu/perl/webwn?s=" +
+            encodeURIComponent(i.lemma),
+          "WordNet 표제어 열기 ↗",
+        )
+      : i.sources.includes("wikt-snapshot")
+        ? link(
+            "https://en.wiktionary.org/wiki/" +
+              encodeURIComponent(i.lemma) +
+              "#English",
+            "Wiktionary 표제어 열기 ↗",
+          )
+        : "") +
     sourceList(d, i.sources) +
     (!full ? link(url("item", i.key), "통합 항목 및 등장 기록 →") : "") +
     "</article>"
@@ -581,9 +763,9 @@ function entryList(entries, episodeId = "") {
     const evidence = episodeId
       ? i.evidence
       : records.map((o) => o.evidence || "").join(" ");
-    const searchText = [i.lemma, i.ipa, i.meaning_ko, evidence]
-      .join(" ")
-      .toLocaleLowerCase();
+    const searchText = normalWord(
+      [i.lemma, i.ipa, i.meaning_ko, evidence, i.captionForms || ""].join(" "),
+    );
     const illustration = i.figure?.image
       ? '<img class="entry-thumb" loading="lazy" alt="" src="./' +
         attr(i.figure.image) +
@@ -648,7 +830,8 @@ function filterEntries(list) {
   const query = list
     .querySelector(".word-query")
     .value.trim()
-    .toLocaleLowerCase();
+    .toLocaleLowerCase()
+    .replaceAll("’", "'");
   const scope = list.querySelector(".word-scope").value;
   let count = 0;
   for (const row of list.querySelectorAll(".vocab-row")) {
@@ -693,7 +876,7 @@ document.addEventListener(
   true,
 );
 function category(m, kind) {
-  const all = senses.filter((i) => inCat(i, m));
+  const all = senses.filter((i) => listedInCategory(i, m));
   const kinds = [...new Set(all.map((i) => i.kind))];
   return (
     subtitle(
@@ -702,7 +885,10 @@ function category(m, kind) {
     ) +
     (kinds.length > 1
       ? '<div class="bar">' +
-        [["", "전체"], ...kinds.map((k) => [k, k])]
+        [
+          ["", "전체"],
+          ...kinds.map((k) => [k, k === "caption-word" ? "자막 색인" : k]),
+        ]
           .map(([k, t]) => link(url(m[0], k), esc(t), "chip"))
           .join("") +
         "</div>"
@@ -758,7 +944,11 @@ function episodePage(id, tab = "overview") {
   ];
   const m = menus.find((m) => m[0] === tab),
     items = d.items.filter((i) =>
-      tab === "scene" ? i.kind === "scene" : inCat(i, m),
+      tab === "scene"
+        ? i.kind === "scene"
+        : tab === "word-index"
+          ? i.kind === "caption-word"
+          : listedInCategory(i, m, id),
     );
   let panel;
   if (tab === "overview")
@@ -803,8 +993,27 @@ function episodePage(id, tab = "overview") {
   else
     panel =
       "<h2>" +
-      esc(tabs.find((t) => t[0] === tab)?.[1] || "Study notes") +
+      esc(
+        tab === "word-index"
+          ? "자막 전체 어휘"
+          : tabs.find((t) => t[0] === tab)?.[1] || "Study notes",
+      ) +
       "</h2>" +
+      (d.caption_index && ["vocabulary", "word-index"].includes(tab)
+        ? '<div class="bar">' +
+          link(url("episode", id, "vocabulary"), "우선순위로 보기", "chip") +
+          link(
+            url("episode", id, "word-index"),
+            "자막 전체 어휘 · " +
+              Object.keys(d.caption_index.counts).length +
+              "가지 표기",
+            "chip",
+          ) +
+          "</div>" +
+          (tab === "word-index"
+            ? '<p class="sub">같은 단어의 활용형을 한 행에 모았습니다. 검색하면 자막에 나온 철자와 횟수를 확인할 수 있습니다.</p>'
+            : "")
+        : "") +
       entryList(items, id);
   return (
     '<div class="eyebrow accent">' +
@@ -825,7 +1034,7 @@ function episodePage(id, tab = "overview") {
       .map(
         ([k, t]) =>
           '<a class="chip" aria-current="' +
-          (k === tab) +
+          (k === tab || (k === "vocabulary" && tab === "word-index")) +
           '" href="' +
           url("episode", id, k) +
           '">' +
@@ -945,15 +1154,30 @@ function search() {
           d.title,
           short(d) + " · " + tab,
         ]);
-    for (const i of d.items)
-      if (
-        JSON.stringify(i).toLowerCase().includes(q) &&
-        !results.some((x) => x[0] === url("item", i.key))
-      )
-        results.push([url("item", i.key), i.lemma, i.meaning_ko]);
+    for (const i of d.items) {
+      const text =
+        i.kind === "caption-word"
+          ? [i.lemma, i.evidence, i.meaning_ko].join(" ")
+          : JSON.stringify(i);
+      if (normalWord(text).includes(normalWord(q)))
+        results.push([
+          url("item", i.key),
+          i.lemma,
+          i.meaning_ko,
+          normalWord(i.lemma) === normalWord(q)
+            ? 0
+            : normalWord(i.lemma).startsWith(normalWord(q))
+              ? 1
+              : 2,
+        ]);
+    }
   }
+  results.sort((a, b) => (a[3] ?? 2) - (b[3] ?? 2));
+  const hits = new Map();
+  for (const result of results)
+    if (!hits.has(result[0])) hits.set(result[0], result);
   $("#results").innerHTML =
-    results
+    [...hits.values()]
       .map(([u, t, s]) =>
         link(u, esc(t) + "<small>" + esc(s) + "</small>", "hit"),
       )
@@ -1079,6 +1303,7 @@ fetch("./library.json")
     return r.json();
   })
   .then((d) => {
+    attachCaptionWords(d);
     library = d;
     episodes = Object.entries(d.episodes);
     senses = Object.keys(d.index)
