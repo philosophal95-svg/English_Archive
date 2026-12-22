@@ -129,6 +129,66 @@ In a three-legged race on 34th Street.
         with self.assertRaisesRegex(ValueError, "incorrect form counts"):
             captions.audit(doc, "s", StringIO(timed))
 
+    def test_exact_phrases_across_cues_and_failed_recount(self):
+        timed = """00:00:01.000 --> 00:00:02.000
+Look
+
+00:00:02.000 --> 00:00:04.000
+up. Look up! Look down.
+"""
+        doc = {
+            "sources": [{"id": "s", "kind": "episode"}],
+            "items": [
+                {
+                    "kind": "phrasal-verb",
+                    "lemma": "look something up",
+                    "evidence": "look up",
+                    "caption": {"source": "s", "start": "00:00:01"},
+                },
+                {"kind": "idiom", "lemma": "look sharp", "evidence": "lesson 2"},
+            ],
+            "caption_index": {
+                "source": "s",
+                "counts": {"look": 3, "up": 2, "down": 1},
+            },
+        }
+        captions.audit(doc, "s", StringIO(timed), update_phrases=True)
+        counts = doc["caption_index"]["phrases"]
+        self.assertEqual(counts, {"look up": 2, "look sharp": 0})
+        counts["look up"] = 3
+        with self.assertRaisesRegex(ValueError, "Incorrect phrase"):
+            captions.audit(doc, "s", StringIO(timed))
+        doc["items"][0]["caption"]["start"] = "00:00:03"
+        with self.assertRaisesRegex(ValueError, "did not match"):
+            captions.audit(doc, "s", StringIO(timed), update_phrases=True)
+        self.assertEqual(doc["caption_index"]["phrases"]["look up"], 3)
+
+    def test_learner_metrics_distinguish_senses_and_sources(self):
+        from archive.metrics import add_metrics
+
+        lib = library.compile_library()
+        add_metrics(lib)
+        for episode in (1, 10, 11):
+            items = lib["episodes"][f"2-broke-girls-s01e{episode:02}"]["items"]
+            for i in items:
+                if i["kind"] in library.LEXICAL:
+                    self.assertTrue(i["difficulty"])
+                    self.assertTrue(i["importance"])
+                    self.assertIn("counted", i)
+            if episode == 1:
+                phrase = next(i for i in items if i["lemma"] == "go with")
+                self.assertIsNone(phrase["zipf"])
+                self.assertEqual(phrase["counted"], {"go with": 4})
+                self.assertEqual(
+                    next(i for i in items if i["lemma"] == "freeze")["counted"],
+                    {"froze": 1},
+                )
+            if episode == 10:
+                spoons = [i for i in items if i["lemma"] == "spoon"]
+                self.assertEqual({i["difficulty"] for i in spoons}, {"basic", "advanced"})
+                self.assertEqual(spoons[0]["zipf"], spoons[1]["zipf"])
+                self.assertGreater(spoons[0]["zipf"], 0)
+
     def test_attestation_requires_evidence(self):
         d = copy.deepcopy(PILOT)
         d["items"][0]["attestation"] = "episode"

@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 SCHEMA = json.loads((ROOT / "schema/episode.json").read_text())
 VALIDATOR = Draft202012Validator(SCHEMA)
+LEXICAL = {"vocabulary", "idiom", "phrasal-verb", "expression", "collocation"}
 
 
 def read(path):
@@ -238,6 +239,11 @@ def validate_coverage(doc):
     )
     require(doc.get("lexical_review"), "Record the lexical review for this lesson")
     for i in items:
+        if i["kind"] in LEXICAL:
+            require(
+                i.get("difficulty") and i.get("importance"),
+                f"Assess difficulty and learning importance for {i['lemma']}",
+            )
         require(i["notes"], f"Add an explanatory note for {i['lemma']}")
         if i["kind"] not in {"culture", "scene"}:
             require(i["examples"], f"Add a translated example for {i['lemma']}")

@@ -1,0 +1,25 @@
+일반 영어 빈도 자료
+
+Margin Notes uses English word frequency estimates from wordfreq 3.1.1 by
+Robyn Speer. The library selects individual English headwords and displays
+their Zipf scores in four frequency bands. The frequency data and this
+adaptation of those data are available under CC BY-SA 4.0.
+
+https://github.com/rspeer/wordfreq
+https://doi.org/10.5281/zenodo.7199437
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Data sources acknowledged by wordfreq include
+
+* Google Books Ngram Viewer, https://books.google.com/ngrams
+* Leeds Internet Corpus, University of Leeds, http://corpus.leeds.ac.uk/list.html
+* Wikipedia, https://www.wikipedia.org/
+* ParaCrawl, https://paracrawl.eu/
+* OPUS OpenSubtitles 2018, https://opus.nlpl.eu/OpenSubtitles.php
+  and OpenSubtitles, https://www.opensubtitles.org/
+* Freely available SUBTLEX data by Marc Brysbaert and colleagues,
+  http://crr.ugent.be/programs-data/subtitle-frequencies
+
+Episode counts are calculated separately from the edition listed in
+each episode's Sources. Difficulty and learning importance are editorial
+estimates for lesson items and frequency-based estimates for index rows.

@@ -4,7 +4,7 @@ import re
 from collections import Counter, defaultdict
 from html import unescape
 
-from .library import require
+from .library import LEXICAL, require
 
 TIMING = re.compile(r"^(?:(\d+):)?([0-5]\d):([0-5]\d)[.,]\d{3}\s+-->")
 TOKEN = re.compile(r"[^\W_]+(?:'[^\W_]+)*", re.UNICODE)
@@ -51,18 +51,53 @@ def read_cues(stream):
     return cues, frequencies
 
 
-def audit(doc, source, stream, candidates=False):
+def count_form(item, source):
+    """Use the attested spelling when available, never the prose locator."""
+    if (item.get("caption") or {}).get("source") == source:
+        return item["evidence"]
+    return item["lemma"]
+
+
+def phrase_counts(doc, source, cues):
+    """Count only the short forms already in the lesson. Keep no cue text."""
+    words = [word for _, cue in cues for word in cue]
+    starts = defaultdict(list)
+    for j, word in enumerate(words):
+        starts[word].append(j)
+    counts = {}
+    for item in doc["items"]:
+        if item.get("kind") not in LEXICAL and not (
+            item.get("kind") == "culture" and item.get("difficulty")
+        ):
+            continue
+        form = count_form(item, source)
+        phrase = tokens(form)
+        if len(phrase) < 2 or len(word_forms(form)) == 1:
+            continue
+        counts[form] = sum(
+            words[j : j + len(phrase)] == phrase for j in starts[phrase[0]]
+        )
+    return counts
+
+
+def audit(doc, source, stream, candidates=False, update_phrases=False):
     require(
         any(s["id"] == source and s["kind"] == "episode" for s in doc["sources"]),
         "Unknown episode source",
     )
     cues, frequencies = read_cues(stream)
     inventory = doc.get("caption_index", {})
+    if update_phrases:
+        require(inventory.get("source") == source, "Use the caption index source")
     if inventory.get("source") == source:
         require(
             frequencies == inventory["counts"],
             "Full caption inventory has missing or incorrect form counts",
         )
+        if "phrases" in inventory or update_phrases:
+            counts = phrase_counts(doc, source, cues)
+            if not update_phrases:
+                require(counts == inventory["phrases"], "Incorrect phrase counts")
     starts = defaultdict(list)
     for j, (time, _) in enumerate(cues):
         starts[time].append(j)
@@ -85,6 +120,8 @@ def audit(doc, source, stream, candidates=False):
                 break
         require(matched, f"{item['lemma']}: surface form did not match cue at {time}")
     print(f"Matched {len(reviewed)} entries across {len(cues)} caption cues.")
+    if update_phrases:
+        inventory["phrases"] = counts
     if candidates:
         covered = set()
         for i in doc["items"]:

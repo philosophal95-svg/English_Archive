@@ -71,17 +71,18 @@ let library,
   senses,
   cardNo = 0,
   flipped = false,
-  reviewFilter = "all",
+  reviewFilter = "saved",
   formAnswers = {};
 let state = {
   done: [],
   saved: [],
   review: [],
+  known: [],
   theme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
 };
 try {
   const saved = JSON.parse(localStorage.getItem("margin-notes-v1")) || {};
-  for (const k of ["done", "saved", "review"])
+  for (const k of ["done", "saved", "review", "known"])
     if (Array.isArray(saved[k]))
       state[k] = saved[k].filter((s) => typeof s === "string");
   if (["dark", "light"].includes(saved.theme)) state.theme = saved.theme;
@@ -118,6 +119,9 @@ const button = (op, v, t, cls = "btn") =>
   op +
   '" data-v="' +
   attr(v) +
+  (op === "saved" || op === "review"
+    ? '" aria-pressed="' + state[op].includes(v)
+    : "") +
   '">' +
   t +
   "</button>";
@@ -371,6 +375,7 @@ function seriesPage() {
 }
 function sourceList(d, ids) {
   return ids
+    .filter((id) => id !== d.caption_index?.source)
     .map((id) => d.sources.find((s) => s.id === id))
     .filter(Boolean)
     .map(
@@ -399,6 +404,12 @@ function markLabel(op, key) {
   return op === "saved"
     ? icon("star") + (marked ? "즐겨찾기 해제" : "즐겨찾기")
     : icon("bookmark") + (marked ? "복습 해제" : "복습 대상");
+}
+function marks(key) {
+  return (
+    (state.saved.includes(key) ? icon("star") : "") +
+    (state.review.includes(key) ? icon("bookmark") : "")
+  );
 }
 function controls(i) {
   return (
@@ -534,6 +545,8 @@ function attachCaptionWords(data) {
         key,
         lemma: word.label,
         ipa: word.ipa,
+        zipf: word.zipf,
+        counted: Object.fromEntries(spellings.map((s) => [s.form, s.count])),
         meaning_ko: inventory.glosses?.[base] || word.ko,
         evidence,
         attestation: "episode",
@@ -549,6 +562,10 @@ function attachCaptionWords(data) {
           normalWord(i.lemma) === base &&
           (i.kind === "vocabulary" || lexicalKinds.has(i.kind)),
       );
+      if (headwordNotes.length === 1) {
+        entry.difficulty = headwordNotes[0].difficulty;
+        entry.importance = headwordNotes[0].importance;
+      }
       for (const i of headwordNotes) i.captionForms = evidence;
       indexed.push(entry);
       (data.index[key] ||= []).push({
@@ -645,6 +662,13 @@ function study(i, d, full = false, inline = false) {
     esc(i.register) +
     "</span></div>" +
     (inline ? "" : "<p><strong>" + esc(i.meaning_ko) + "</strong></p>") +
+    (i.counted
+      ? '<p class="count-basis">자막 표기별 빈도 · ' +
+        Object.entries(i.counted)
+          .map(([form, n]) => esc(form) + " " + n + "회")
+          .join(" · ") +
+        "</p>"
+      : "") +
     "<p>" +
     esc(i.meaning_en) +
     "</p><p>" +
@@ -748,10 +772,146 @@ function itemPage(k) {
       .join("")
   );
 }
-function entryList(entries, episodeId = "") {
+const levels = { basic: "초급", intermediate: "중급", advanced: "고급" };
+const importance = {
+  essential: "필수",
+  scene: "장면 핵심",
+  useful: "추천",
+  reference: "참고",
+};
+const lexicalTabs = ["vocabulary", "expressions", "word-index"];
+
+function prepareWords(data) {
+  const byLemma = new Map();
+  const totals = new Map();
+  for (const d of Object.values(data.episodes)) {
+    for (const i of d.items) {
+      if (i.counted) {
+        const n = Object.values(i.counted).reduce((a, b) => a + b, 0);
+        i.count = n;
+        totals.set(i.key, (totals.get(i.key) ?? 0) + n);
+      }
+      if (i.kind === "caption-word" || !("zipf" in i)) continue;
+      const lemma = normalWord(i.lemma);
+      if (!byLemma.has(lemma)) byLemma.set(lemma, new Set());
+      byLemma.get(lemma).add(i.key);
+    }
+  }
+  // Share the known mark only when a caption headword has a single sense.
+  for (const d of Object.values(data.episodes)) {
+    for (const i of d.items) {
+      i.total = totals.get(i.key);
+      if (i.kind !== "caption-word") continue;
+      const keys = byLemma.get(normalWord(i.lemma));
+      if (keys?.size === 1) i.knownKey = keys.values().next().value;
+    }
+  }
+}
+
+function wordMetrics(i, episodeId) {
+  if (!("zipf" in i)) return "";
+  const z = i.zipf;
+  const difficulty =
+    i.difficulty || (z >= 5 ? "basic" : z >= 3.5 ? "intermediate" : "advanced");
+  const value =
+    i.importance || (z >= 5 ? "essential" : z >= 4 ? "useful" : "reference");
+  const freq =
+    z >= 5 ? "매우 흔함" : z >= 4 ? "흔함" : z >= 3 ? "보통" : z ? "드묾" : "";
+  const count = episodeId ? i.count : i.total;
+  const times = count == null ? "" : count + "회";
+  const caption = episodeId ? "이 화 자막" : "연결된 회차 자막 합계";
+  const hint = [
+    z ? "일반 영어 Zipf " + z.toFixed(2) : "",
+    times ? caption + " " + times : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return (
+    '<span class="word-metrics"><span class="word-level">' +
+    levels[difficulty] +
+    '</span><span class="word-frequency" title="' +
+    attr(hint) +
+    '">' +
+    ([freq, times].filter(Boolean).join(" · ") || "미집계") +
+    '</span><span class="word-value ' +
+    value +
+    '">' +
+    importance[value] +
+    "</span></span>"
+  );
+}
+
+function rankGuide(episodeId) {
+  return (
+    '<div class="rank-guide"><span>왼쪽에 체크하면 아는 단어가 맨 아래로 이동합니다.</span>' +
+    "<details><summary>순위와 표시 기준</summary>" +
+    "<p>순위는 장면 이해와 응용 가치에 따른 학습 순서입니다. 같은 순위 안에서는 편집 순서를 따릅니다. 번호는 검색하거나 체크해도 유지됩니다.</p>" +
+    "<p>난이도는 한국어 학습자가 이 뜻을 유추하기 얼마나 어려운지에 대한 편집 추정입니다. 중요도는 일상에서 꼭 알아둘 <b>필수</b>, 해당 장면에 필요한 <b>장면 핵심</b>, 응용하기 좋은 <b>추천</b>, 알아들으면 충분한 <b>참고</b>로 표시합니다.</p>" +
+    "<p>일반 영어 빈도는 표제어의 모든 뜻을 합친 wordfreq 추정치입니다. 100만 단어당 100회 이상은 매우 흔함, 10회 이상은 흔함, 1회 이상은 보통, 그 미만은 드묾입니다. 구문과 미수록어는 일반 빈도를 생략합니다. 별도 해설이 없는 색인 항목은 빈도로 난이도와 중요도를 추정합니다. " +
+    link("./frequency-credits.txt", "빈도 자료 출처 ↗") +
+    "</p>" +
+    "<p>횟수는 " +
+    (episodeId ? "이 화" : "이 항목에 연결된 회차 전체") +
+    "의 자막에서 센 표기 횟수입니다. 단어는 색인에 묶인 활용형을 합산합니다. 표현은 확인한 어구 기준이며, 다른 뜻으로 쓰인 경우도 포함합니다. 펼치면 집계한 표기를 볼 수 있습니다.</p></details></div>"
+  );
+}
+
+function rankedRows(groups) {
+  return (
+    '<div class="rank-head" aria-hidden="true"><span>암기</span><span>번호</span><span>단어·표현</span><span>발음</span><span>뜻</span><span>난이도</span><span>빈도 · 자막</span><span>중요도</span></div>' +
+    [...groups]
+      .map(([group, lines]) => {
+        const label =
+          group === "known"
+            ? "아는 단어"
+            : group === "index"
+              ? "자막 색인"
+              : group === "review"
+                ? ""
+                : group + "순위";
+        return (
+          '<div class="rank-group" data-group="' +
+          group +
+          '">' +
+          (label ? '<h3 class="rank-heading">' + label + "</h3>" : "") +
+          lines.join("") +
+          "</div>"
+        );
+      })
+      .join("")
+  );
+}
+
+function knownLine(i, rank, group, details, known) {
+  const key = i.knownKey || i.key;
+  return (
+    '<div class="ranked-line" data-group="' +
+    group +
+    '" data-rank="' +
+    rank +
+    '">' +
+    '<label class="known-toggle" title="아는 단어 표시 또는 해제">' +
+    '<input type="checkbox" value="' +
+    attr(key) +
+    '" aria-label="' +
+    attr(i.lemma) +
+    ' 아는 단어"' +
+    (known ? " checked" : "") +
+    "></label>" +
+    details +
+    "</div>"
+  );
+}
+
+function entryList(entries, episodeId = "", tab = "") {
+  const ranked = lexicalTabs.includes(tab) || tab === "review";
   if (!entries.length) return empty("게시된 학습 항목이 없습니다.");
   let hasTargets = false;
-  const rows = entries.map((i) => {
+  const groups = new Map(),
+    known = [],
+    rows = [];
+  const knownOrder = new Map(state.known.map((key, n) => [key, n]));
+  entries.forEach((i, index) => {
     const records = library.index[i.key].filter(
       (o) => !episodeId || o.episode === episodeId,
     );
@@ -779,7 +939,8 @@ function entryList(entries, episodeId = "") {
           scene: "삽화",
         }[i.figure.layout]
       : "";
-    return (
+    const rank = index + 1;
+    const details =
       '<details class="vocab-row' +
       (i.ipa ? "" : " no-ipa") +
       '" data-key="' +
@@ -789,23 +950,50 @@ function entryList(entries, episodeId = "") {
       '" data-search="' +
       attr(searchText) +
       '">' +
-      '<summary><span class="entry-title">' +
+      "<summary>" +
+      (ranked ? '<span class="word-rank">' + rank + "</span>" : "") +
+      '<span class="entry-title">' +
       illustration +
       "<strong>" +
       esc(i.lemma) +
       "</strong>" +
+      '<span class="word-flags">' +
+      marks(i.key) +
+      "</span>" +
       (visualLabel ? "<small>" + esc(visualLabel) + "</small>" : "") +
       '</span><span class="word-ipa">' +
       esc(i.ipa) +
       '</span><span class="word-gloss">' +
       esc(i.meaning_ko) +
       "</span>" +
+      (ranked ? wordMetrics(i, episodeId) : "") +
       icon("next") +
-      '</summary><div class="word-detail"></div></details>'
-    );
+      '</summary><div class="word-detail"></div></details>';
+    if (!ranked) {
+      rows.push(details);
+      return;
+    }
+    const group =
+      tab === "review"
+        ? "review"
+        : i.kind === "caption-word"
+          ? "index"
+          : i.priority;
+    if (!groups.has(group)) groups.set(group, []);
+    const order = knownOrder.get(i.knownKey || i.key);
+    const line = knownLine(i, rank, group, details, order !== undefined);
+    if (order === undefined) groups.get(group).push(line);
+    else known.push({ order, line });
   });
+  if (ranked)
+    groups.set(
+      "known",
+      known.sort((a, b) => a.order - b.order).map((x) => x.line),
+    );
   return (
-    '<section class="word-list" data-episode="' +
+    '<section class="word-list' +
+    (ranked ? " ranked" : "") +
+    '" data-episode="' +
     attr(episodeId) +
     '"><div class="word-toolbar">' +
     '<input type="search" class="word-query" aria-label="목록에서 표현 또는 뜻 찾기" placeholder="표현 또는 뜻 찾기">' +
@@ -818,11 +1006,18 @@ function entryList(entries, episodeId = "") {
         ([k, v]) => '<option value="' + attr(k) + '">' + esc(v) + "</option>",
       )
       .join("") +
-    '</select><small aria-live="polite" class="word-count">' +
+    "</select>" +
+    (ranked
+      ? '<select class="known-filter" aria-label="암기 상태"><option value="">전체 상태</option><option value="new">학습할 단어</option><option value="known">아는 단어</option></select>'
+      : "") +
+    '<small aria-live="polite" class="word-count">' +
     entries.length +
-    "개 항목</small></div>" +
+    "개 항목" +
+    (ranked ? " · 아는 단어 " + known.length : "") +
+    "</small></div>" +
+    (ranked ? rankGuide(episodeId) : "") +
     '<div class="word-rows">' +
-    rows.join("") +
+    (ranked ? rankedRows(groups) : rows.join("")) +
     '</div><p class="word-empty" hidden>일치하는 항목이 없습니다.</p></section>'
   );
 }
@@ -833,18 +1028,60 @@ function filterEntries(list) {
     .toLocaleLowerCase()
     .replaceAll("’", "'");
   const scope = list.querySelector(".word-scope").value;
-  let count = 0;
+  const filter = list.querySelector(".known-filter");
+  let count = 0,
+    knownCount = 0;
   for (const row of list.querySelectorAll(".vocab-row")) {
+    const known = row.closest(".rank-group")?.dataset.group === "known";
     row.hidden =
+      (filter?.value && known !== (filter.value === "known")) ||
       !row.dataset.search.includes(query) ||
       (scope !== "" && !row.dataset.scopes.split(" ").includes(scope));
-    if (!row.hidden) count++;
+    if (!row.hidden) {
+      count++;
+      if (known) knownCount++;
+    }
   }
-  list.querySelector(".word-count").textContent = count + "개 항목";
+  list.querySelector(".word-count").textContent =
+    count + "개 항목" + (filter ? " · 아는 단어 " + knownCount : "");
   list.querySelector(".word-empty").hidden = count > 0;
 }
+function moveKnown(input) {
+  const list = input.closest(".word-list");
+  const current = input.closest(".ranked-line");
+  const checked = input.checked;
+  const key = input.value;
+  state.known = state.known.filter((k) => k !== key);
+  if (checked) state.known.push(key);
+  save();
+  const visible = [
+    ...list.querySelectorAll(".ranked-line:has(.vocab-row:not([hidden]))"),
+  ];
+  const index = visible.indexOf(current);
+  const next = visible[index + 1] || visible[index - 1];
+  for (const box of list.querySelectorAll(".known-toggle input")) {
+    if (box.value !== key) continue;
+    box.checked = checked;
+    const line = box.closest(".ranked-line");
+    line.querySelector("details").open = false;
+    const group = checked ? "known" : line.dataset.group;
+    const target = list.querySelector(
+      '.rank-group[data-group="' + group + '"]',
+    );
+    const before = checked
+      ? null
+      : [...target.querySelectorAll(".ranked-line")].find(
+          (other) => Number(other.dataset.rank) > Number(line.dataset.rank),
+        );
+    target.insertBefore(line, before || null);
+  }
+  filterEntries(list);
+  const focus =
+    next?.querySelector("input") || list.querySelector(".known-filter");
+  focus.focus({ preventScroll: true });
+}
 document.addEventListener("input", (e) => {
-  if (e.target.matches(".word-query, .word-scope"))
+  if (e.target.matches(".word-query, .word-scope, .known-filter"))
     filterEntries(e.target.closest(".word-list"));
 });
 document.addEventListener(
@@ -893,7 +1130,11 @@ function category(m, kind) {
           .join("") +
         "</div>"
       : "") +
-    entryList(all.filter((i) => !kind || i.kind === kind))
+    entryList(
+      all.filter((i) => !kind || i.kind === kind),
+      "",
+      m[0],
+    )
   );
 }
 function quizFeedback(q, value) {
@@ -1014,7 +1255,7 @@ function episodePage(id, tab = "overview") {
             ? '<p class="sub">같은 단어의 활용형을 한 행에 모았습니다. 검색하면 자막에 나온 철자와 횟수를 확인할 수 있습니다.</p>'
             : "")
         : "") +
-      entryList(items, id);
+      entryList(items, id, tab);
   return (
     '<div class="eyebrow accent">' +
     esc(seriesName(d)) +
@@ -1047,18 +1288,13 @@ function episodePage(id, tab = "overview") {
   );
 }
 function reviewPage() {
-  const items = senses.filter(
-    (i) => reviewFilter === "all" || state[reviewFilter].includes(i.key),
-  );
-  cardNo = ((cardNo % items.length) + items.length) % items.length || 0;
-  const i = items[cardNo];
-  return (
-    subtitle("Review", "플래시카드를 넘기며 표현과 뜻을 떠올려 보세요.") +
+  const top =
+    subtitle("Review", "저장한 항목을 검색하고 목록에서 바로 펼쳐 보세요.") +
     '<div class="bar">' +
     [
-      ["all", "전체"],
       ["saved", "즐겨찾기"],
       ["review", "복습 대상"],
+      ["cards", "플래시카드"],
     ]
       .map(
         ([k, t]) =>
@@ -1071,7 +1307,25 @@ function reviewPage() {
           "</button>",
       )
       .join("") +
-    "</div>" +
+    "</div>";
+  if (reviewFilter !== "cards") {
+    const items = senses.filter((i) => state[reviewFilter].includes(i.key));
+    return (
+      top +
+      (items.length
+        ? entryList(items, "", "review")
+        : empty(
+            reviewFilter === "saved"
+              ? "즐겨찾기가 비어 있습니다. 학습 항목을 펼쳐 별을 눌러 보세요."
+              : "복습 대상이 없습니다. 학습 항목을 펼쳐 북마크를 눌러 보세요.",
+          ))
+    );
+  }
+  const items = senses;
+  cardNo = ((cardNo % items.length) + items.length) % items.length || 0;
+  const i = items[cardNo];
+  return (
+    top +
     (i
       ? '<section class="box flash"><div class="eyebrow">Flashcards · ' +
         (cardNo + 1) +
@@ -1087,7 +1341,7 @@ function reviewPage() {
         "</div>" +
         link(url("item", i.key), "학습 노트 열기") +
         "</section>"
-      : empty("해당하는 카드가 없습니다. 학습 항목에서 추가할 수 있습니다."))
+      : empty("해당하는 카드가 없습니다."))
   );
 }
 function render() {
@@ -1238,6 +1492,7 @@ document.addEventListener("keydown", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
+  if (e.target.matches(".known-toggle input")) moveKnown(e.target);
   if (e.target.id === "series-filter" || e.target.id === "season-filter")
     location.hash = url(
       "episodes",
@@ -1260,11 +1515,28 @@ document.addEventListener("click", (e) => {
       ? state[op].filter((x) => x !== v)
       : [...state[op], v];
     save();
-    if (el.closest(".vocab-row") && (op === "saved" || op === "review")) {
+    if (op === "saved" || op === "review") {
       for (const control of document.querySelectorAll(
-        '.vocab-row button[data-op="' + op + '"]',
+        'button[data-op="' + op + '"]',
       )) {
-        if (control.dataset.v === v) control.innerHTML = markLabel(op, v);
+        if (control.dataset.v !== v) continue;
+        control.innerHTML = markLabel(op, v);
+        control.setAttribute("aria-pressed", state[op].includes(v));
+      }
+      const list = el.closest(".word-list");
+      if (!list) return;
+      for (const row of list.querySelectorAll(".vocab-row")) {
+        if (row.dataset.key !== v) continue;
+        row.querySelector(".word-flags").innerHTML = marks(v);
+        if (
+          route()[0] === "review" &&
+          reviewFilter === op &&
+          !state[op].includes(v)
+        ) {
+          row.closest(".ranked-line").remove();
+          if (list.querySelector(".vocab-row")) filterEntries(list);
+          else render();
+        }
       }
       return;
     }
@@ -1304,6 +1576,7 @@ fetch("./library.json")
   })
   .then((d) => {
     attachCaptionWords(d);
+    prepareWords(d);
     library = d;
     episodes = Object.entries(d.episodes);
     senses = Object.keys(d.index)

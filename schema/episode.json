@@ -149,6 +149,14 @@
           "priority": {
             "type": "integer"
           },
+          "difficulty": {
+            "type": ["string", "null"],
+            "enum": ["basic", "intermediate", "advanced", null]
+          },
+          "importance": {
+            "type": ["string", "null"],
+            "enum": ["essential", "scene", "useful", "reference", null]
+          },
           "meaning_en": {
             "type": "string"
           },
@@ -431,6 +439,10 @@
           "type": "object",
           "minProperties": 1,
           "additionalProperties": {"type": "integer", "minimum": 1}
+        },
+        "phrases": {
+          "type": "object",
+          "additionalProperties": {"type": "integer", "minimum": 0}
         },
         "glosses": {
           "type": "object",

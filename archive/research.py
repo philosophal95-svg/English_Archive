@@ -211,7 +211,7 @@ def generate(series, season, episode, budget, report):
     item_schema = response_schema["properties"]["items"]["items"]
     # A cue locator is added only when an editor can check a timed caption source.
     del item_schema["properties"]["caption"]
-    item_schema["required"].append("figure")
+    item_schema["required"].extend(["figure", "difficulty", "importance"])
     figure_schema = item_schema["properties"]["figure"]["anyOf"][0]
     figure_schema["properties"]["panels"]["items"]["required"].append("pin")
     response = call(

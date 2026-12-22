@@ -45,7 +45,10 @@ def episode(args, season, number, report):
 
 
 def build():
+    from .metrics import add_metrics
+
     lib = compile_library()
+    add_metrics(lib)
     dest = ROOT / "dist"
     with tempfile.TemporaryDirectory(dir=ROOT) as temp:
         stage = Path(temp) / "site"
@@ -74,6 +77,11 @@ def run():
     captions.add_argument("--season", type=int, required=True)
     captions.add_argument("--episode", type=int, required=True)
     captions.add_argument("--source", required=True, help="Source ID in the episode")
+    captions.add_argument(
+        "--update-phrases",
+        action="store_true",
+        help="Store fresh phrase counts after verifying caption forms and locators",
+    )
     captions.add_argument(
         "--candidates",
         action="store_true",
@@ -123,9 +131,13 @@ def run():
                 print(json.dumps(counts, ensure_ascii=False, sort_keys=True, indent=2))
             elif args.command == "audit-captions":
                 eid = identity(args.series, args.season, args.episode)
-                doc = read(DATA / "episodes" / (eid + ".json"))
+                path = DATA / "episodes" / (eid + ".json")
+                doc = read(path)
                 validate(doc)
-                audit(doc, args.source, sys.stdin, args.candidates)
+                audit(doc, args.source, sys.stdin, args.candidates, args.update_phrases)
+                if args.update_phrases:
+                    validate(doc)
+                    atomic_json(path, doc)
             elif args.command == "generate":
                 episode(args, args.season, args.episode, report)
             else:
