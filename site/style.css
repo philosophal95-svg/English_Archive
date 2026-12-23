@@ -1065,6 +1065,7 @@ footer span {
   border-color: var(--accent);
 }
 .btn[aria-pressed="true"] svg,
+.quick-mark[aria-pressed="true"] svg,
 .vocab-row > summary .word-flags svg {
   fill: currentColor;
   color: var(--accent);
@@ -1083,7 +1084,31 @@ footer span {
   margin: 6px 0;
 }
 .ranked {
+  --mark-space: 140px;
   container-type: inline-size;
+}
+.rank-guide svg {
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+}
+.mark-key {
+  white-space: nowrap;
+}
+.usage-guide {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 5px 12px;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--tile);
+}
+.usage-guide dt {
+  color: var(--accent);
+  font-weight: 600;
+}
+.usage-guide dd {
+  margin: 0;
 }
 .rank-guide {
   display: flex;
@@ -1106,20 +1131,50 @@ footer span {
 .ranked-line {
   position: relative;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 80px;
 }
 .ranked-line:has(> .vocab-row[hidden]),
 .rank-group:not(:has(.vocab-row:not([hidden]))) {
   display: none;
 }
-.known-toggle {
+.mark-head,
+.row-actions {
+  display: grid;
+  grid-template-columns: 3fr 4fr 3fr;
+  align-items: center;
+}
+.row-actions {
   position: absolute;
   top: 0;
   left: 0;
-  width: 42px;
+  width: var(--mark-space);
+}
+.known-toggle,
+.quick-mark {
   height: 44px;
   display: grid;
   place-items: center;
   cursor: pointer;
+}
+.quick-mark {
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: 0;
+  outline-offset: -4px;
+}
+.quick-mark:hover,
+.quick-mark:focus-visible {
+  color: var(--accent);
+  background: var(--tile);
+}
+.quick-mark svg {
+  width: 18px;
+  height: 18px;
+}
+.quick-mark[data-op="saved"] svg {
+  width: 20px;
+  height: 20px;
 }
 .known-toggle input {
   margin: 0;
@@ -1134,6 +1189,14 @@ footer span {
   background: var(--tile);
   border-top: 1px solid var(--line);
   padding: 5px 13px;
+  position: sticky;
+  top: 36px;
+  z-index: 1;
+}
+.rank-heading span {
+  font-weight: 400;
+  color: var(--muted);
+  margin-left: 3px;
 }
 .rank-group[data-group="known"] .rank-heading {
   background: var(--pale);
@@ -1146,19 +1209,20 @@ footer span {
 .ranked .vocab-row > summary {
   display: grid;
   grid-template-columns:
-    42px 34px minmax(110px, 1.12fr) minmax(92px, 0.92fr)
-    minmax(140px, 1.65fr) 44px 114px 74px 15px;
+    var(--mark-space) 32px minmax(104px, 1.12fr) minmax(92px, 0.92fr)
+    minmax(138px, 1.65fr) 50px 110px 82px 15px;
   gap: 8px;
   padding: 8px 12px 8px 0;
 }
 .rank-head {
+  height: 36px;
   font-size: 12px;
   font-weight: 600;
   background: var(--pale);
   color: var(--note-ink);
   position: sticky;
   top: 0;
-  z-index: 1;
+  z-index: 2;
 }
 .rank-head > :first-child,
 .rank-head > :nth-child(2),
@@ -1184,6 +1248,14 @@ footer span {
 .word-metrics {
   display: contents;
 }
+.word-meaning {
+  display: contents;
+}
+@container (min-width: 850px) {
+  .ranked-line:has(> .vocab-row:not([open])) .row-actions {
+    bottom: 0;
+  }
+}
 .word-value {
   color: var(--muted);
   background: var(--tile);
@@ -1197,49 +1269,65 @@ footer span {
   background: var(--accent);
   color: var(--paper);
 }
-.word-value.scene {
+.word-value.scene,
+.word-value.practical {
   color: var(--accent);
   background: var(--pale);
+}
+.word-value.polished {
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.word-value.caution {
+  color: var(--ink);
+  border: 1px dashed var(--muted);
+  padding-block: 1px;
 }
 .word-value.reference {
   background: transparent;
   font-weight: 400;
 }
-@container (max-width: 815px) {
+@container (max-width: 849px) {
   .rank-head {
     display: none;
   }
+  .rank-heading {
+    top: 0;
+  }
+  .ranked-line {
+    --mark-space: 120px;
+  }
+  .row-actions {
+    grid-template-columns: repeat(3, 1fr);
+  }
   .ranked .vocab-row > summary {
-    grid-template-columns: auto minmax(0, 1fr) 15px;
-    gap: 3px 9px;
-    min-height: 70px;
-    padding: 8px 10px 8px 44px;
+    grid-template-columns: var(--mark-space) 32px minmax(0, 1fr) 15px;
+    grid-template-rows: minmax(44px, auto) auto;
+    gap: 0 7px;
+    padding: 0 10px 8px 0;
   }
-  .ranked .vocab-row > summary::before {
-    display: none;
-  }
-  .ranked .vocab-row > summary .word-rank {
-    position: absolute;
-    top: 38px;
-    left: 0;
-    width: 42px;
-    font-size: 11px;
-  }
-  .ranked .no-ipa > summary .entry-title,
-  .ranked .vocab-row > summary .word-gloss {
-    grid-column: 1 / 3;
-  }
-  .ranked .vocab-row > summary .word-gloss {
-    grid-row: 2;
+  .ranked .vocab-row > summary .entry-title {
+    grid-column: 3;
+    padding-block: 7px;
   }
   .ranked .vocab-row > summary > svg {
-    grid-row: 1 / 4;
+    grid-row: 1;
+    grid-column: 4;
+  }
+  .word-meaning {
+    grid-column: 1 / 4;
+    padding-left: 12px;
+    display: block;
+  }
+  .word-meaning .word-ipa {
+    margin-right: 9px;
   }
   .word-metrics {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    grid-column: 1 / 3;
+    grid-column: 1 / -1;
+    padding: 4px 0 0 12px;
     gap: 3px 10px;
   }
   .word-frequency::before {
@@ -1265,18 +1353,23 @@ footer span {
   .ranked .word-count {
     flex-basis: 100%;
   }
+  .ranked-line {
+    --mark-space: 108px;
+  }
   .ranked .vocab-row > summary {
-    display: flex;
-    flex-wrap: wrap;
-    padding-right: 29px;
+    grid-template-columns: var(--mark-space) 27px minmax(0, 1fr) 15px;
+    column-gap: 4px;
+    padding-right: 7px;
   }
-  .ranked .vocab-row > summary .word-gloss,
-  .ranked .word-metrics {
-    flex-basis: 100%;
+  .ranked .vocab-row > summary strong {
+    font-size: 16px;
   }
-  .ranked .vocab-row > summary > svg {
-    position: absolute;
-    top: 15px;
-    right: 9px;
+  .ranked .word-meaning {
+    grid-column: 1 / -1;
+  }
+}
+@container (max-width: 340px) {
+  .ranked .entry-title small {
+    display: none;
   }
 }

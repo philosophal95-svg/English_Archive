@@ -323,6 +323,13 @@ def compile_library(candidate=None):
     ]
     if inventories:
         words = read(DATA / "caption-words.json")
+        fields = SCHEMA["properties"]["items"]["items"]["properties"]
+        for base, entry in words["entries"].items():
+            for field in ("difficulty", "importance"):
+                require(
+                    entry.get(field) in fields[field]["enum"],
+                    f"Invalid caption {field}: {base}",
+                )
         for inventory in inventories:
             bases = set()
             for form in inventory["counts"]:

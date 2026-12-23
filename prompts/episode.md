@@ -25,4 +25,28 @@ In generated lessons, required_lexical_targets comes from the independent resear
 
 For timed materials, work through the entire accessible episode before selecting priority items. Review low-frequency forms, proper names, contractions, multiword constructions and ordinary words whose meaning changes in context. Offline editors can run inventory-captions to account for every observed alphabetic spelling with a Korean lookup gloss. Keep the full word index separate from the detailed lesson count. Document exactly which edition was reviewed. Link new detailed entries to the source cue and run audit-captions on that edition. An excerpt-only source cannot support a claim of complete subtitle coverage.
 
-For each word, phrase and lexical cultural reference, assess the particular sense for a Korean learner. Set difficulty to basic for transparent everyday meanings, intermediate for meanings requiring context or a learned pattern, or advanced for opaque, specialized, idiomatic or culturally loaded uses. Assign importance independently from priority and difficulty. Use essential for widely transferable core language, scene for clues to a situation or joke, useful for other reusable language and reference for recognition only. Set both to null for nonlexical material. Never invent corpus numbers or episode counts. The build uses wordfreq for general English and audited caption data for episode counts.
+## Vocabulary and expression lists
+
+For words, phrases and lexical cultural references assign priority by the role of the item in the viewing lesson. The headings show these reasons next to their numbers. Leave empty groups unused. Within a group, order items by viewing value.
+
+| Priority | Selection criterion |
+| --- | --- |
+| 1 | A meaning needed to follow a scene or understand the joke |
+| 2 | A literal reading could mislead the viewer about intent or situation |
+| 3 | Dialogue detail, allusion or cultural context that adds meaning |
+| 4 | A central object, occupation or goal in the plot |
+| 5 | Everyday usage in a verified scene |
+| 6 | A reusable phrase or sentence pattern from a verified scene |
+| 7 | Attested language to connect sound and spelling |
+| 8 | Attested language to contrast with a similar expression |
+| 9 | An expression capturing the title or the theme |
+| 10 | Language for retelling events or describing a character's situation |
+| 11 | Vocabulary for reading the synopsis or series description |
+| 12 | Practical extension vocabulary for work and business |
+| 13 | Further topic-specific or specialized vocabulary |
+
+Use groups 1–8 for evidence of episode usage and 9–13 for supplementary vocabulary. Preserve the exact attestation and source. For each sense assess difficulty and importance independently. Set both fields to null for nonlexical material.
+
+- Difficulty for Korean learners progresses from basic (transparent core vocabulary) through elementary (familiar everyday uses), intermediate (context or a learned pattern required), upper (subtle register, figurative meanings or specific domain knowledge) and advanced (opaque idioms, specialist terms or layered allusions).
+- Importance describes the best use of the item. Choose essential for must-know conversational language, practical for reusable conversational turns, polished for precise or nuanced expression, scene for understanding the action or joke, listening for reductions or easily missed forms, caution for socially risky language, useful for broader transferable vocabulary and reference for recognition only. Reserve polished for expressions that improve precision. A rare technical word alone does not qualify.
+- Never invent corpus numbers or episode counts. The build uses wordfreq for general English and audited caption data for episode counts.

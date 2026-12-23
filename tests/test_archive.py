@@ -170,6 +170,15 @@ up. Look up! Look down.
         add_metrics(lib)
         for episode in (1, 10, 11):
             items = lib["episodes"][f"2-broke-girls-s01e{episode:02}"]["items"]
+            self.assertEqual(
+                {i["difficulty"] for i in items if i.get("difficulty")},
+                {"basic", "elementary", "intermediate", "upper", "advanced"},
+            )
+            self.assertEqual(
+                {i["importance"] for i in items if i.get("importance")},
+                {"essential", "practical", "polished", "scene",
+                 "listening", "caution", "useful", "reference"},
+            )
             for i in items:
                 if i["kind"] in library.LEXICAL:
                     self.assertTrue(i["difficulty"])
@@ -188,6 +197,10 @@ up. Look up! Look down.
                 self.assertEqual({i["difficulty"] for i in spoons}, {"basic", "advanced"})
                 self.assertEqual(spoons[0]["zipf"], spoons[1]["zipf"])
                 self.assertGreater(spoons[0]["zipf"], 0)
+            if episode == 11:
+                uses = {i["lemma"]: i.get("importance") for i in items}
+                self.assertEqual(uses["in light of"], "polished")
+                self.assertEqual(uses["take a hike"], "caution")
 
     def test_attestation_requires_evidence(self):
         d = copy.deepcopy(PILOT)

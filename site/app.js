@@ -112,13 +112,14 @@ const subtitle = (h, p) =>
   "<h1>" + esc(h) + '</h1><p class="sub">' + esc(p) + "</p>";
 const link = (href, t, cls = "") =>
   '<a href="' + attr(href) + '" class="' + attr(cls) + '">' + t + "</a>";
-const button = (op, v, t, cls = "btn") =>
+const button = (op, v, t, cls = "btn", label = "") =>
   '<button class="' +
   cls +
   '" data-op="' +
   op +
   '" data-v="' +
   attr(v) +
+  (label ? '" aria-label="' + attr(label) + '" title="' + attr(label) : "") +
   (op === "saved" || op === "review"
     ? '" aria-pressed="' + state[op].includes(v)
     : "") +
@@ -562,10 +563,9 @@ function attachCaptionWords(data) {
           normalWord(i.lemma) === base &&
           (i.kind === "vocabulary" || lexicalKinds.has(i.kind)),
       );
-      if (headwordNotes.length === 1) {
-        entry.difficulty = headwordNotes[0].difficulty;
-        entry.importance = headwordNotes[0].importance;
-      }
+      const note = headwordNotes.length === 1 ? headwordNotes[0] : null;
+      entry.difficulty = note?.difficulty || word.difficulty;
+      entry.importance = note?.importance || word.importance;
       for (const i of headwordNotes) i.captionForms = evidence;
       indexed.push(entry);
       (data.index[key] ||= []).push({
@@ -772,12 +772,47 @@ function itemPage(k) {
       .join("")
   );
 }
-const levels = { basic: "초급", intermediate: "중급", advanced: "고급" };
+const levels = {
+  basic: "기초",
+  elementary: "초급",
+  intermediate: "중급",
+  upper: "중상급",
+  advanced: "고급",
+};
 const importance = {
-  essential: "필수",
+  essential: "회화 필수",
+  practical: "실전 회화",
+  polished: "세련된 표현",
   scene: "장면 핵심",
-  useful: "추천",
-  reference: "참고",
+  listening: "듣기 핵심",
+  caution: "사용 주의",
+  useful: "확장 추천",
+  reference: "참고용",
+};
+const usageHints = {
+  essential: "일상에서 바로 말할 수 있어야 하는 기본 표현",
+  practical: "부탁·제안·거절 등 상황에 맞춰 통째로 써 보기 좋은 표현",
+  polished: "생각이나 판단의 미묘한 차이를 더 정교하게 전달하는 표현",
+  scene: "인물의 의도나 줄거리, 농담을 이해하는 열쇠",
+  listening: "축약·연결·낯선 발음 때문에 듣고 놓치기 쉬운 말",
+  caution: "모욕·성적 암시 등으로 상대나 상황을 가려야 하는 말",
+  useful: "다른 주제나 장면에서도 이해의 폭을 넓혀 주는 어휘",
+  reference: "필요할 때 알아보는 정도로 충분한 이름·용어",
+};
+const rankReasons = {
+  1: "장면이나 농담을 이해하는 데 꼭 필요한 말",
+  2: "직역하면 화자의 의도나 상황을 오해하기 쉬운 말",
+  3: "대화의 세부 의미와 문화적 맥락을 살려 주는 말",
+  4: "인물의 일과 목표를 이해하는 데 필요한 핵심 소재",
+  5: "실제 장면에서 뜻과 쓰임을 익힐 생활 어휘",
+  6: "장면에서 배워 다른 상황에도 응용할 표현과 문장 패턴",
+  7: "대사에서 소리와 철자를 연결해 익힐 표현",
+  8: "대사 속 유사어와 비교해 익힐 표현",
+  9: "제목이나 이번 화의 주제를 한마디로 담은 표현",
+  10: "인물의 처지와 사건을 영어로 다시 설명할 때 쓸 표현",
+  11: "작품 소개와 줄거리를 읽는 데 도움이 되는 어휘",
+  12: "일터와 사업 상황에 응용할 실무 어휘",
+  13: "이번 화의 주제를 더 깊이 공부할 때 유용한 세부 용어",
 };
 const lexicalTabs = ["vocabulary", "expressions", "word-index"];
 
@@ -786,6 +821,28 @@ function prepareWords(data) {
   const totals = new Map();
   for (const d of Object.values(data.episodes)) {
     for (const i of d.items) {
+      if ("zipf" in i && (!i.difficulty || !i.importance)) {
+        const z = i.zipf;
+        i.estimated = true;
+        i.difficulty ||=
+          z >= 5.5
+            ? "basic"
+            : z >= 4.8
+              ? "elementary"
+              : z >= 4
+                ? "intermediate"
+                : z >= 3
+                  ? "upper"
+                  : "advanced";
+        i.importance ||=
+          z >= 5.5
+            ? "essential"
+            : z >= 4.8
+              ? "practical"
+              : z >= 3.5
+                ? "useful"
+                : "reference";
+      }
       if (i.counted) {
         const n = Object.values(i.counted).reduce((a, b) => a + b, 0);
         i.count = n;
@@ -810,11 +867,10 @@ function prepareWords(data) {
 
 function wordMetrics(i, episodeId) {
   if (!("zipf" in i)) return "";
-  const z = i.zipf;
-  const difficulty =
-    i.difficulty || (z >= 5 ? "basic" : z >= 3.5 ? "intermediate" : "advanced");
-  const value =
-    i.importance || (z >= 5 ? "essential" : z >= 4 ? "useful" : "reference");
+  const { zipf: z, difficulty, importance: value } = i;
+  const basis = i.estimated
+    ? "빈도에 따른 자동 추정"
+    : "문맥과 쓰임에 따른 편집 평가";
   const freq =
     z >= 5 ? "매우 흔함" : z >= 4 ? "흔함" : z >= 3 ? "보통" : z ? "드묾" : "";
   const count = episodeId ? i.count : i.total;
@@ -827,14 +883,18 @@ function wordMetrics(i, episodeId) {
     .filter(Boolean)
     .join(" · ");
   return (
-    '<span class="word-metrics"><span class="word-level">' +
+    '<span class="word-metrics"><span class="word-level" title="' +
+    basis +
+    '">' +
     levels[difficulty] +
     '</span><span class="word-frequency" title="' +
     attr(hint) +
     '">' +
     ([freq, times].filter(Boolean).join(" · ") || "미집계") +
     '</span><span class="word-value ' +
-    value +
+    attr(value) +
+    '" title="' +
+    attr(usageHints[value] + " · " + basis) +
     '">' +
     importance[value] +
     "</span></span>"
@@ -843,11 +903,23 @@ function wordMetrics(i, episodeId) {
 
 function rankGuide(episodeId) {
   return (
-    '<div class="rank-guide"><span>왼쪽에 체크하면 아는 단어가 맨 아래로 이동합니다.</span>' +
+    '<div class="rank-guide"><span>체크하면 맨 아래로 이동합니다. <span class="mark-key">' +
+    icon("star") +
+    " 즐겨찾기 · " +
+    icon("bookmark") +
+    " 복습 대상</span></span>" +
     "<details><summary>순위와 표시 기준</summary>" +
-    "<p>순위는 장면 이해와 응용 가치에 따른 학습 순서입니다. 같은 순위 안에서는 편집 순서를 따릅니다. 번호는 검색하거나 체크해도 유지됩니다.</p>" +
-    "<p>난이도는 한국어 학습자가 이 뜻을 유추하기 얼마나 어려운지에 대한 편집 추정입니다. 중요도는 일상에서 꼭 알아둘 <b>필수</b>, 해당 장면에 필요한 <b>장면 핵심</b>, 응용하기 좋은 <b>추천</b>, 알아들으면 충분한 <b>참고</b>로 표시합니다.</p>" +
-    "<p>일반 영어 빈도는 표제어의 모든 뜻을 합친 wordfreq 추정치입니다. 100만 단어당 100회 이상은 매우 흔함, 10회 이상은 흔함, 1회 이상은 보통, 그 미만은 드묾입니다. 구문과 미수록어는 일반 빈도를 생략합니다. 별도 해설이 없는 색인 항목은 빈도로 난이도와 중요도를 추정합니다. " +
+    "<p>순위는 이번 화를 공부할 때 먼저 볼 순서입니다. 1~8순위는 장면에서 확인한 말, 9~13순위는 제목·줄거리와 주제에서 확장한 말입니다. 해당 항목이 없는 순위는 건너뜁니다. 같은 순위 안에서는 편집 순서를 따릅니다.</p>" +
+    "<p>난이도는 한국어 학습자가 해당 의미를 알아듣는 데 필요한 지식에 따라 <b>기초 → 초급 → 중급 → 중상급 → 고급</b>으로 나눕니다.</p>" +
+    '<p>중요도는 이 표현을 어떤 목적으로 익힐지 알려 줍니다.</p><dl class="usage-guide">' +
+    Object.entries(importance)
+      .map(
+        ([key, label]) =>
+          "<dt>" + label + "</dt><dd>" + usageHints[key] + "</dd>",
+      )
+      .join("") +
+    "</dl>" +
+    "<p>일반 영어 빈도는 표제어의 모든 뜻을 합친 wordfreq 추정치입니다. 100만 단어당 100회 이상은 매우 흔함, 10회 이상은 흔함, 1회 이상은 보통, 그 미만은 드묾입니다. 구문과 미수록어는 일반 빈도를 생략합니다. 편집 평가가 없는 색인 항목은 빈도로 난이도와 중요도를 추정합니다. " +
     link("./frequency-credits.txt", "빈도 자료 출처 ↗") +
     "</p>" +
     "<p>횟수는 " +
@@ -858,7 +930,7 @@ function rankGuide(episodeId) {
 
 function rankedRows(groups) {
   return (
-    '<div class="rank-head" aria-hidden="true"><span>암기</span><span>번호</span><span>단어·표현</span><span>발음</span><span>뜻</span><span>난이도</span><span>빈도 · 자막</span><span>중요도</span></div>' +
+    '<div class="rank-head" aria-hidden="true"><span class="mark-head"><span>암기</span><span>즐겨찾기</span><span>복습</span></span><span>번호</span><span>단어·표현</span><span>발음</span><span>뜻</span><span>난이도</span><span>빈도 · 자막</span><span>중요도</span></div>' +
     [...groups]
       .map(([group, lines]) => {
         const label =
@@ -868,7 +940,10 @@ function rankedRows(groups) {
               ? "자막 색인"
               : group === "review"
                 ? ""
-                : group + "순위";
+                : group +
+                  "순위 <span>(" +
+                  (rankReasons[group] || "추가 학습 어휘") +
+                  ")</span>";
         return (
           '<div class="rank-group" data-group="' +
           group +
@@ -890,7 +965,7 @@ function knownLine(i, rank, group, details, known) {
     '" data-rank="' +
     rank +
     '">' +
-    '<label class="known-toggle" title="아는 단어 표시 또는 해제">' +
+    '<div class="row-actions"><label class="known-toggle" title="아는 단어 표시 또는 해제">' +
     '<input type="checkbox" value="' +
     attr(key) +
     '" aria-label="' +
@@ -898,8 +973,32 @@ function knownLine(i, rank, group, details, known) {
     ' 아는 단어"' +
     (known ? " checked" : "") +
     "></label>" +
+    button("saved", i.key, icon("star"), "quick-mark", i.lemma + " 즐겨찾기") +
+    button(
+      "review",
+      i.key,
+      icon("bookmark"),
+      "quick-mark",
+      i.lemma + " 복습 대상",
+    ) +
+    "</div>" +
     details +
     "</div>"
+  );
+}
+
+function metricOptions(group, prefix, labels) {
+  return (
+    '<optgroup label="' +
+    group +
+    '">' +
+    Object.entries(labels)
+      .map(
+        ([key, label]) =>
+          '<option value="' + prefix + key + '">' + label + "</option>",
+      )
+      .join("") +
+    "</optgroup>"
   );
 }
 
@@ -916,6 +1015,8 @@ function entryList(entries, episodeId = "", tab = "") {
       (o) => !episodeId || o.episode === episodeId,
     );
     const recordScopes = records.map((o) => o.attestation);
+    if (ranked && i.difficulty)
+      recordScopes.push("level-" + i.difficulty, "importance-" + i.importance);
     if (records.some((o) => o.lexical_target)) {
       hasTargets = true;
       recordScopes.push("lexical-target");
@@ -957,16 +1058,16 @@ function entryList(entries, episodeId = "", tab = "") {
       "<strong>" +
       esc(i.lemma) +
       "</strong>" +
-      '<span class="word-flags">' +
-      marks(i.key) +
-      "</span>" +
+      (ranked ? "" : '<span class="word-flags">' + marks(i.key) + "</span>") +
       (visualLabel ? "<small>" + esc(visualLabel) + "</small>" : "") +
-      '</span><span class="word-ipa">' +
+      "</span>" +
+      (ranked ? '<span class="word-meaning">' : "") +
+      '<span class="word-ipa">' +
       esc(i.ipa) +
       '</span><span class="word-gloss">' +
       esc(i.meaning_ko) +
       "</span>" +
-      (ranked ? wordMetrics(i, episodeId) : "") +
+      (ranked ? "</span>" + wordMetrics(i, episodeId) : "") +
       icon("next") +
       '</summary><div class="word-detail"></div></details>';
     if (!ranked) {
@@ -1001,11 +1102,11 @@ function entryList(entries, episodeId = "", tab = "") {
     (hasTargets
       ? '<option value="lexical-target">난어·놓치기 쉬운 뜻</option>'
       : "") +
-    Object.entries(scopes)
-      .map(
-        ([k, v]) => '<option value="' + attr(k) + '">' + esc(v) + "</option>",
-      )
-      .join("") +
+    (ranked
+      ? metricOptions("난이도", "level-", levels) +
+        metricOptions("중요도", "importance-", importance)
+      : "") +
+    metricOptions("출처 범위", "", scopes) +
     "</select>" +
     (ranked
       ? '<select class="known-filter" aria-label="암기 상태"><option value="">전체 상태</option><option value="new">학습할 단어</option><option value="known">아는 단어</option></select>'
@@ -1516,18 +1617,21 @@ document.addEventListener("click", (e) => {
       : [...state[op], v];
     save();
     if (op === "saved" || op === "review") {
+      const match = CSS.escape(v);
       for (const control of document.querySelectorAll(
-        'button[data-op="' + op + '"]',
+        'button[data-op="' + op + '"][data-v="' + match + '"]',
       )) {
-        if (control.dataset.v !== v) continue;
-        control.innerHTML = markLabel(op, v);
+        if (!control.classList.contains("quick-mark"))
+          control.innerHTML = markLabel(op, v);
         control.setAttribute("aria-pressed", state[op].includes(v));
       }
       const list = el.closest(".word-list");
       if (!list) return;
-      for (const row of list.querySelectorAll(".vocab-row")) {
-        if (row.dataset.key !== v) continue;
-        row.querySelector(".word-flags").innerHTML = marks(v);
+      for (const row of list.querySelectorAll(
+        '.vocab-row[data-key="' + match + '"]',
+      )) {
+        const flags = row.querySelector(".word-flags");
+        if (flags) flags.innerHTML = marks(v);
         if (
           route()[0] === "review" &&
           reviewFilter === op &&

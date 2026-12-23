@@ -151,11 +151,11 @@
           },
           "difficulty": {
             "type": ["string", "null"],
-            "enum": ["basic", "intermediate", "advanced", null]
+            "enum": ["basic", "elementary", "intermediate", "upper", "advanced", null]
           },
           "importance": {
             "type": ["string", "null"],
-            "enum": ["essential", "scene", "useful", "reference", null]
+            "enum": ["essential", "practical", "polished", "scene", "listening", "caution", "useful", "reference", null]
           },
           "meaning_en": {
             "type": "string"

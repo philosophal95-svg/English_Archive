@@ -3,12 +3,16 @@
     "'cause": {
       "label": "'cause",
       "ko": "because의 약형 · 왜냐하면",
-      "ipa": "/kəz/"
+      "ipa": "/kəz/",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "'em": {
       "label": "'em",
       "ko": "them의 약형 · 그것들을",
-      "ipa": "/əm/"
+      "ipa": "/əm/",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "a": {
       "label": "a",
@@ -19,7 +23,9 @@
     "a.m": {
       "label": "a.m.",
       "ko": "오전",
-      "ipa": "/ˌeɪˈɛm/"
+      "ipa": "/ˌeɪˈɛm/",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "aa": {
       "label": "AA",
@@ -185,7 +191,9 @@
     "al": {
       "label": "Al",
       "ko": "알 · 알 파치노의 이름",
-      "ipa": "/ˈæɫ/"
+      "ipa": "/ˈæɫ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "alcoholic": {
       "label": "alcoholic",
@@ -268,7 +276,9 @@
     "angelina": {
       "label": "Angelina",
       "ko": "앤젤리나 · 쌍둥이 중 한 아이의 이름",
-      "ipa": "/ændʒɛˈɫinə/"
+      "ipa": "/ændʒɛˈɫinə/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "animal": {
       "label": "animal",
@@ -339,13 +349,17 @@
       "label": "apartment",
       "ko": "아파트 한 세대, 거주 공간",
       "ipa": "/əˈpɑɹtmənt/",
-      "dictionary": "apartment"
+      "dictionary": "apartment",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "apple": {
       "label": "apple",
       "ko": "애플 · 장면에서 전자제품 매장 이름",
       "ipa": "/ˈæpəɫ/",
-      "dictionary": "apple"
+      "dictionary": "apple",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "application": {
       "label": "application",
@@ -423,7 +437,9 @@
       "label": "ass",
       "ko": "엉덩이, 사람을 낮추는 속어",
       "ipa": "/ˈæs/",
-      "dictionary": "ass"
+      "dictionary": "ass",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "asset": {
       "label": "asset",
@@ -572,7 +588,9 @@
       "label": "bake",
       "ko": "굽다, 제과하다",
       "ipa": "/ˈbeɪk/",
-      "dictionary": "bake"
+      "dictionary": "bake",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "balcony": {
       "label": "balcony",
@@ -602,23 +620,31 @@
       "label": "bank",
       "ko": "은행",
       "ipa": "/ˈbæŋk/",
-      "dictionary": "bank"
+      "dictionary": "bank",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "bar": {
       "label": "bar",
       "ko": "술집, 넘어서야 할 기준",
       "ipa": "/ˈbɑɹ/",
-      "dictionary": "bar"
+      "dictionary": "bar",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "barbie": {
       "label": "Barbie",
       "ko": "바비 인형, 외모를 빗댄 별명",
-      "ipa": "/ˈbɑɹbi/"
+      "ipa": "/ˈbɑɹbi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "barts": {
       "label": "Barts",
       "ko": "St. Barts · 생바르텔레미 섬",
-      "ipa": "/ˈbɑɹts/"
+      "ipa": "/ˈbɑɹts/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "basic": {
       "label": "basic",
@@ -636,7 +662,9 @@
       "label": "bathroom",
       "ko": "화장실, 욕실",
       "ipa": "/ˈbæˌθɹum/",
-      "dictionary": "bathroom"
+      "dictionary": "bathroom",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "be": {
       "label": "be",
@@ -690,19 +718,25 @@
       "label": "bed",
       "ko": "침대",
       "ipa": "/ˈbɛd/",
-      "dictionary": "bed"
+      "dictionary": "bed",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "bedroom": {
       "label": "bedroom",
       "ko": "침실",
       "ipa": "/ˈbɛˌdɹum/",
-      "dictionary": "bedroom"
+      "dictionary": "bedroom",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "bedside": {
       "label": "bedside",
       "ko": "침대 곁",
       "ipa": "/ˈbɛdˌsaɪd/",
-      "dictionary": "bedside"
+      "dictionary": "bedside",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "before": {
       "label": "before",
@@ -779,7 +813,9 @@
     "beyonce": {
       "label": "Beyoncé",
       "ko": "비욘세 · 가수의 이름",
-      "ipa": "/bɪˌjɔnˈseɪ/"
+      "ipa": "/bɪˌjɔnˈseɪ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "big": {
       "label": "big",
@@ -790,7 +826,9 @@
     "bigger": {
       "label": "bigger",
       "ko": "더 큰",
-      "ipa": "/ˈbɪɡɝ/"
+      "ipa": "/ˈbɪɡɝ/",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "billionaire": {
       "label": "billionaire",
@@ -808,13 +846,17 @@
       "label": "birthday",
       "ko": "생일",
       "ipa": "/ˈbɝθˌdeɪ/",
-      "dictionary": "birthday"
+      "dictionary": "birthday",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "bitch": {
       "label": "bitch",
       "ko": "여성을 공격하는 거친 욕설",
       "ipa": "/ˈbɪtʃ/",
-      "dictionary": "bitch"
+      "dictionary": "bitch",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "bitchy": {
       "label": "bitchy",
@@ -826,7 +868,9 @@
       "label": "black",
       "ko": "검은색의, 흑인인",
       "ipa": "/ˈbɫæk/",
-      "dictionary": "black"
+      "dictionary": "black",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "blame": {
       "label": "blame",
@@ -880,13 +924,17 @@
       "label": "blu-ray",
       "ko": "블루레이 영상 디스크",
       "ipa": "/ˈbluˌreɪ/",
-      "dictionary": "Blu-ray"
+      "dictionary": "Blu-ray",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "blue": {
       "label": "blue",
       "ko": "파란색의",
       "ipa": "/ˈbɫu/",
-      "dictionary": "blue"
+      "dictionary": "blue",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "bodega": {
       "label": "bodega",
@@ -904,7 +952,9 @@
       "label": "boob",
       "ko": "가슴을 가리키는 구어·속어",
       "ipa": "/ˈbub/",
-      "dictionary": "boob"
+      "dictionary": "boob",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "boom": {
       "label": "boom",
@@ -922,7 +972,9 @@
       "label": "borrow",
       "ko": "빌리다",
       "ipa": "/ˈbɑˌɹoʊ/",
-      "dictionary": "borrow"
+      "dictionary": "borrow",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "boss": {
       "label": "boss",
@@ -963,12 +1015,16 @@
     "brad": {
       "label": "Brad",
       "ko": "브래드 · 쌍둥이 중 한 아이의 이름",
-      "ipa": "/ˈbɹæd/"
+      "ipa": "/ˈbɹæd/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "brand-new": {
       "label": "brand-new",
       "ko": "갓 산, 완전히 새것인",
-      "ipa": "/ˈbɹændˌnu/"
+      "ipa": "/ˈbɹændˌnu/",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "brangelina": {
       "label": "Brangelina",
@@ -1015,13 +1071,17 @@
       "label": "Brooklyn",
       "ko": "뉴욕 브루클린",
       "ipa": "/ˈbɹʊkɫən/, /ˈbɹʊkɫɪn/",
-      "dictionary": "Brooklyn"
+      "dictionary": "Brooklyn",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "brother": {
       "label": "brother",
       "ko": "형제 중 남자, 오빠·형·남동생",
       "ipa": "/ˈbɹəðɝ/",
-      "dictionary": "brother"
+      "dictionary": "brother",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "brown": {
       "label": "brown",
@@ -1038,7 +1098,9 @@
     "bruno": {
       "label": "Bruno",
       "ko": "브루노 · 가수 Bruno Mars의 이름",
-      "ipa": "/ˈbɹunoʊ/"
+      "ipa": "/ˈbɹunoʊ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "bryce": {
       "label": "Bryce",
@@ -1073,7 +1135,9 @@
       "label": "bunny",
       "ko": "토끼; Easter bunny는 부활절 토끼",
       "ipa": "/ˈbəni/",
-      "dictionary": "bunny"
+      "dictionary": "bunny",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "burberry": {
       "label": "Burberry",
@@ -1115,7 +1179,9 @@
       "label": "buy",
       "ko": "사다",
       "ipa": "/ˈbaɪ/",
-      "dictionary": "buy"
+      "dictionary": "buy",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "by": {
       "label": "by",
@@ -1133,7 +1199,9 @@
       "label": "calculation",
       "ko": "계산, 산출",
       "ipa": "/ˌkæɫkjəˈɫeɪʃən/",
-      "dictionary": "calculation"
+      "dictionary": "calculation",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "call": {
       "label": "call",
@@ -1151,7 +1219,9 @@
       "label": "camera",
       "ko": "카메라",
       "ipa": "/ˈkæmɝə/, /ˈkæmɹə/",
-      "dictionary": "camera"
+      "dictionary": "camera",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "can": {
       "label": "can",
@@ -1163,12 +1233,16 @@
       "label": "can't",
       "ko": "cannot · 할 수 없다",
       "ipa": "/ˈkænt/",
-      "dictionary": "can't"
+      "dictionary": "can't",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "candy-cane-shaped": {
       "label": "candy-cane-shaped",
       "ko": "지팡이 사탕 모양의",
-      "ipa": "/ˈkændi ˌkeɪn ʃeɪpt/"
+      "ipa": "/ˈkændi ˌkeɪn ʃeɪpt/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "cannot": {
       "label": "cannot",
@@ -1197,18 +1271,24 @@
     "carolers": {
       "label": "carolers",
       "ko": "캐럴을 부르는 사람들",
-      "ipa": "/ˈkærələrz/"
+      "ipa": "/ˈkærələrz/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "caroline": {
       "label": "Caroline",
       "ko": "캐럴라인 · 등장인물",
-      "ipa": "/ˈkɛɹəˌɫaɪn/"
+      "ipa": "/ˈkɛɹəˌɫaɪn/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "carrot": {
       "label": "carrot",
       "ko": "당근",
       "ipa": "/ˈkæɹət/, /ˈkɛɹət/",
-      "dictionary": "carrot"
+      "dictionary": "carrot",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "carry": {
       "label": "carry",
@@ -1298,7 +1378,9 @@
       "label": "Chanel",
       "ko": "샤넬 · 유니폼과 비교하는 명품 상표",
       "ipa": "/ʃəˈnɛɫ/",
-      "dictionary": "Chanel"
+      "dictionary": "Chanel",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "change": {
       "label": "change",
@@ -1309,7 +1391,9 @@
     "channing": {
       "label": "Channing",
       "ko": "채닝 · 캐럴라인의 성",
-      "ipa": "/ˈtʃænɪŋ/"
+      "ipa": "/ˈtʃænɪŋ/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "chase": {
       "label": "chase",
@@ -1338,7 +1422,9 @@
     "chesty": {
       "label": "chesty",
       "ko": "가슴을 강조하는 말 · 모욕적인 별명에 사용",
-      "ipa": "/ˈtʃɛsti/"
+      "ipa": "/ˈtʃɛsti/",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "child": {
       "label": "child",
@@ -1362,7 +1448,9 @@
       "label": "chocolate",
       "ko": "초콜릿",
       "ipa": "/ˈtʃɔkɫət/",
-      "dictionary": "chocolate"
+      "dictionary": "chocolate",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "choose": {
       "label": "choose",
@@ -1374,7 +1462,9 @@
       "label": "chopstick",
       "ko": "젓가락 한 짝",
       "ipa": "/ˈtʃɑpˌstɪk/",
-      "dictionary": "chopstick"
+      "dictionary": "chopstick",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "chowder": {
       "label": "chowder",
@@ -1391,12 +1481,16 @@
     "christmas-y": {
       "label": "christmas-y",
       "ko": "크리스마스 분위기가 나는",
-      "ipa": "/ˈkrɪsməsi/"
+      "ipa": "/ˈkrɪsməsi/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "christmastime": {
       "label": "christmastime",
       "ko": "성탄절 무렵",
-      "ipa": "/ˈkɹɪstməˌstaɪm/"
+      "ipa": "/ˈkɹɪstməˌstaɪm/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "chug": {
       "label": "chug",
@@ -1450,7 +1544,9 @@
       "label": "claus",
       "ko": "클로스 · Santa/Mrs. Claus의 성",
       "ipa": "/ˈkɫɔz/",
-      "dictionary": "Claus"
+      "dictionary": "Claus",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "clean": {
       "label": "clean",
@@ -1514,7 +1610,9 @@
       "label": "clothes",
       "ko": "입는 옷",
       "ipa": "/ˈkɫoʊðz/, /ˈkɫoʊz/",
-      "dictionary": "clothes"
+      "dictionary": "clothes",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "clothing": {
       "label": "clothing",
@@ -1666,12 +1764,16 @@
     "corazon": {
       "label": "corazon",
       "ko": "스페인어 corazón · 심장, 마음",
-      "ipa": "/ˈkɔɹəˌzoʊn/"
+      "ipa": "/ˈkɔɹəˌzoʊn/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "corduroys": {
       "label": "corduroys",
       "ko": "골덴 바지",
-      "ipa": "/ˈkɔrdəˌrɔɪz/"
+      "ipa": "/ˈkɔrdəˌrɔɪz/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "corgi": {
       "label": "corgi",
@@ -1724,7 +1826,9 @@
       "label": "couldn't",
       "ko": "could not · 할 수 없었다",
       "ipa": "/ˈkʊdən/, /ˈkʊdənt/",
-      "dictionary": "couldn't"
+      "dictionary": "couldn't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "count": {
       "label": "count",
@@ -1760,7 +1864,9 @@
       "label": "crap",
       "ko": "쓰레기 같은 것, 헛소리 · 거친 말",
       "ipa": "/ˈkɹæp/",
-      "dictionary": "crap"
+      "dictionary": "crap",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "crash": {
       "label": "crash",
@@ -1778,7 +1884,9 @@
       "label": "crazy",
       "ko": "터무니없는, 몹시, 제정신이 아닌",
       "ipa": "/ˈkɹeɪzi/",
-      "dictionary": "crazy"
+      "dictionary": "crazy",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "criminal": {
       "label": "criminal",
@@ -1848,13 +1956,17 @@
     "cupcake-fund": {
       "label": "cupcake-fund",
       "ko": "컵케이크 사업을 위해 모으는 돈",
-      "ipa": "/ˈkʌpkeɪk fʌnd/"
+      "ipa": "/ˈkʌpkeɪk fʌnd/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "customer": {
       "label": "customer",
       "ko": "손님",
       "ipa": "/ˈkəstəmɝ/",
-      "dictionary": "customer"
+      "dictionary": "customer",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "cut": {
       "label": "cut",
@@ -1884,7 +1996,9 @@
       "label": "dad",
       "ko": "아빠",
       "ipa": "/ˈdæd/",
-      "dictionary": "dad"
+      "dictionary": "dad",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "daddy": {
       "label": "daddy",
@@ -1902,7 +2016,9 @@
       "label": "damn",
       "ko": "젠장, 강조하는 거친 감탄사",
       "ipa": "/ˈdæm/",
-      "dictionary": "damn"
+      "dictionary": "damn",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "dancer": {
       "label": "dancer",
@@ -1919,7 +2035,9 @@
     "darth": {
       "label": "Darth",
       "ko": "스타워즈 악역 이름 앞에 붙는 호칭",
-      "ipa": "/ˈdɑɹθ/"
+      "ipa": "/ˈdɑɹθ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "daughter": {
       "label": "daughter",
@@ -1930,7 +2048,9 @@
     "david": {
       "label": "David",
       "ko": "데이비드 · 남성 이름",
-      "ipa": "/ˈdeɪvɪd/"
+      "ipa": "/ˈdeɪvɪd/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "day": {
       "label": "day",
@@ -1977,7 +2097,9 @@
     "definitely-a-virgin-mary": {
       "label": "definitely-a-virgin-mary",
       "ko": "‘분명 처녀인 메리’와 성모 마리아를 겹친 별명",
-      "ipa": "/ˈdɛfənətli ə ˈvɝdʒɪn ˈmɛri/"
+      "ipa": "/ˈdɛfənətli ə ˈvɝdʒɪn ˈmɛri/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "degree": {
       "label": "degree",
@@ -2031,7 +2153,9 @@
       "label": "diaper",
       "ko": "기저귀",
       "ipa": "/ˈdaɪpɝ/",
-      "dictionary": "diaper"
+      "dictionary": "diaper",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "didn't": {
       "label": "didn't",
@@ -2073,13 +2197,17 @@
       "label": "diner",
       "ko": "미국식 간이식당, 다이너",
       "ipa": "/ˈdaɪnɝ/",
-      "dictionary": "diner"
+      "dictionary": "diner",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "dinner": {
       "label": "dinner",
       "ko": "저녁 식사, 만찬",
       "ipa": "/ˈdɪnɝ/",
-      "dictionary": "dinner"
+      "dictionary": "dinner",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "dirty": {
       "label": "dirty",
@@ -2169,7 +2297,9 @@
       "label": "doesn't",
       "ko": "does not · 현재 부정",
       "ipa": "/ˈdəzən/, /ˈdəzənt/",
-      "dictionary": "doesn't"
+      "dictionary": "doesn't",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "doll": {
       "label": "doll",
@@ -2187,19 +2317,25 @@
       "label": "don't",
       "ko": "do not · ~하지 않는다, ~하지 마",
       "ipa": "/ˈdoʊn/, /ˈdoʊnt/",
-      "dictionary": "don't"
+      "dictionary": "don't",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "door": {
       "label": "door",
       "ko": "문",
       "ipa": "/ˈdɔɹ/",
-      "dictionary": "door"
+      "dictionary": "door",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "doorbell": {
       "label": "doorbell",
       "ko": "초인종",
       "ipa": "/ˈdɔɹˌbɛɫ/",
-      "dictionary": "doorbell"
+      "dictionary": "doorbell",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "doorman": {
       "label": "doorman",
@@ -2210,7 +2346,9 @@
     "double-check": {
       "label": "double-check",
       "ko": "한 번 더 꼼꼼히 확인하다",
-      "ipa": "/ˈdəbəɫˌtʃɛk/"
+      "ipa": "/ˈdəbəɫˌtʃɛk/",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "down": {
       "label": "down",
@@ -2252,7 +2390,9 @@
       "label": "drink",
       "ko": "마시다, 음료",
       "ipa": "/ˈdɹɪŋk/",
-      "dictionary": "drink"
+      "dictionary": "drink",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "drive": {
       "label": "drive",
@@ -2282,7 +2422,9 @@
       "label": "dump",
       "ko": "버리다; take a dump는 거칠게 ‘똥을 누다’",
       "ipa": "/ˈdəmp/",
-      "dictionary": "dump"
+      "dictionary": "dump",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "during": {
       "label": "during",
@@ -2299,7 +2441,9 @@
     "earl": {
       "label": "Earl",
       "ko": "얼 · 다이너에서 일하는 인물",
-      "ipa": "/ˈɝɫ/"
+      "ipa": "/ˈɝɫ/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "early": {
       "label": "early",
@@ -2339,18 +2483,24 @@
     "easy-bake": {
       "label": "easy-bake",
       "ko": "이지베이크 · 장난감 오븐 브랜드",
-      "ipa": "/ˈizi beɪk/"
+      "ipa": "/ˈizi beɪk/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "eat": {
       "label": "eat",
       "ko": "먹다",
       "ipa": "/ˈit/",
-      "dictionary": "eat"
+      "dictionary": "eat",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "edgar": {
       "label": "Edgar",
       "ko": "에드거 · J. Edgar Hoover의 이름",
-      "ipa": "/ˈɛdɡɝ/"
+      "ipa": "/ˈɛdɡɝ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "edit": {
       "label": "edit",
@@ -2379,7 +2529,9 @@
     "elfed": {
       "label": "elfed",
       "ko": "요정 차림을 시켰다는 즉석 동사형",
-      "ipa": "/ɛlft/"
+      "ipa": "/ɛlft/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "elfhole": {
       "label": "elfhole",
@@ -2552,7 +2704,9 @@
       "label": "exaggerate",
       "ko": "과장하다",
       "ipa": "/ɪɡˈzædʒɝˌeɪt/",
-      "dictionary": "exaggerate"
+      "dictionary": "exaggerate",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "exam": {
       "label": "exam",
@@ -2576,7 +2730,9 @@
       "label": "excuse",
       "ko": "실례하다; excuse me는 주의를 끌거나 양해를 구하는 말",
       "ipa": "/ɪkˈskjus/, /ɪkˈskjuz/",
-      "dictionary": "excuse"
+      "dictionary": "excuse",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "executive": {
       "label": "executive",
@@ -2635,7 +2791,9 @@
     "fa-la-la-la-la": {
       "label": "fa-la-la-la-la",
       "ko": "캐럴의 뜻 없는 후렴 음절",
-      "ipa": "/fɑ lɑ lɑ lɑ lɑ/"
+      "ipa": "/fɑ lɑ lɑ lɑ lɑ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "fabulous": {
       "label": "fabulous",
@@ -2671,12 +2829,16 @@
       "label": "family",
       "ko": "가족",
       "ipa": "/ˈfæməɫi/, /ˈfæmɫi/",
-      "dictionary": "family"
+      "dictionary": "family",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "fanciest": {
       "label": "fanciest",
       "ko": "가장 화려한, 제일 좋은",
-      "ipa": "/ˈfænsiəst/"
+      "ipa": "/ˈfænsiəst/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "fancy": {
       "label": "fancy",
@@ -2694,7 +2856,9 @@
       "label": "fart",
       "ko": "방귀를 뀌다 · 비격식",
       "ipa": "/ˈfɑɹt/",
-      "dictionary": "fart"
+      "dictionary": "fart",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "fast": {
       "label": "fast",
@@ -2712,7 +2876,9 @@
       "label": "fatty",
       "ko": "뚱뚱하다고 사람을 조롱하는 욕설",
       "ipa": "/ˈfæti/",
-      "dictionary": "fatty"
+      "dictionary": "fatty",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "fault": {
       "label": "fault",
@@ -2747,7 +2913,9 @@
       "label": "feed",
       "ko": "먹이를 주다, 식사를 제공하다",
       "ipa": "/ˈfid/",
-      "dictionary": "feed"
+      "dictionary": "feed",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "feel": {
       "label": "feel",
@@ -2770,7 +2938,9 @@
     "fendi": {
       "label": "Fendi",
       "ko": "말 보온용으로 잘라 쓴 레깅스의 명품 상표 펜디",
-      "ipa": "/ˈfɛndi/"
+      "ipa": "/ˈfɛndi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "festive": {
       "label": "festive",
@@ -2866,7 +3036,9 @@
       "label": "fluffy",
       "ko": "폭신한, 보송보송한",
       "ipa": "/ˈfɫəfi/",
-      "dictionary": "fluffy"
+      "dictionary": "fluffy",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "fly": {
       "label": "fly",
@@ -2926,12 +3098,16 @@
       "label": "freak",
       "ko": "괴짜; freak out은 크게 흥분하거나 당황하다",
       "ipa": "/ˈfɹik/",
-      "dictionary": "freak"
+      "dictionary": "freak",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "freakin": {
       "label": "freakin",
       "ko": "freaking의 구어 표기 · 강한 강조",
-      "ipa": "/ˈfrikɪn/"
+      "ipa": "/ˈfrikɪn/",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "freaky": {
       "label": "freaky",
@@ -2961,7 +3137,9 @@
       "label": "french",
       "ko": "프랑스의; French bulldog는 견종",
       "ipa": "/ˈfɹɛntʃ/",
-      "dictionary": "french"
+      "dictionary": "french",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "fresh": {
       "label": "fresh",
@@ -2979,7 +3157,9 @@
       "label": "friend",
       "ko": "친구",
       "ipa": "/ˈfɹɛnd/",
-      "dictionary": "friend"
+      "dictionary": "friend",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "from": {
       "label": "from",
@@ -3009,7 +3189,9 @@
       "label": "full-body",
       "ko": "전신을 대상으로 하는",
       "ipa": "/ˈfʊlˌbɑdi/",
-      "dictionary": "full-body"
+      "dictionary": "full-body",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "fumble": {
       "label": "fumble",
@@ -3069,7 +3251,9 @@
       "label": "geez",
       "ko": "놀람·짜증을 나타내는 ‘아이고, 참’",
       "ipa": "/ˈdʒiz/",
-      "dictionary": "geez"
+      "dictionary": "geez",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "gender": {
       "label": "gender",
@@ -3135,7 +3319,9 @@
       "label": "gonna",
       "ko": "going to가 줄어든 소리 · ~할 거야",
       "ipa": "/ˈɡɑnə/",
-      "dictionary": "gonna"
+      "dictionary": "gonna",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "good": {
       "label": "good",
@@ -3147,19 +3333,25 @@
       "label": "goodbye",
       "ko": "작별 인사",
       "ipa": "/ˌɡʊdˈbaɪ/",
-      "dictionary": "goodbye"
+      "dictionary": "goodbye",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "google": {
       "label": "google",
       "ko": "구글에서 검색하다",
       "ipa": "/ˈɡuɡəɫ/",
-      "dictionary": "google"
+      "dictionary": "google",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "gotta": {
       "label": "gotta",
       "ko": "got to / have got to의 구어형 · 해야 해",
       "ipa": "/ˈɡɑtə/",
-      "dictionary": "gotta"
+      "dictionary": "gotta",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "grab": {
       "label": "grab",
@@ -3171,7 +3363,9 @@
       "label": "gracias",
       "ko": "스페인어 · 고마워요",
       "ipa": "/ˈɡɹɑsiəz/",
-      "dictionary": "gracias"
+      "dictionary": "gracias",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "grand": {
       "label": "grand",
@@ -3182,7 +3376,9 @@
     "grandin": {
       "label": "Grandin",
       "ko": "그랜딘 · Temple Grandin의 성",
-      "ipa": "/ˈɡɹænˌdɪn/"
+      "ipa": "/ˈɡɹænˌdɪn/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "great": {
       "label": "great",
@@ -3247,7 +3443,9 @@
       "label": "hair",
       "ko": "머리카락",
       "ipa": "/ˈhɛɹ/",
-      "dictionary": "hair"
+      "dictionary": "hair",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "half": {
       "label": "half",
@@ -3259,13 +3457,17 @@
       "label": "hallway",
       "ko": "복도",
       "ipa": "/ˈhɔɫˌweɪ/",
-      "dictionary": "hallway"
+      "dictionary": "hallway",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "hampshire": {
       "label": "Hampshire",
       "ko": "New Hampshire · 미국 뉴햄프셔주",
       "ipa": "/ˈhæmpʃaɪɝ/, /ˈhæmpʃɝ/, /ˈhæmʃaɪɝ/, /ˈhæmʃɝ/",
-      "dictionary": "Hampshire"
+      "dictionary": "Hampshire",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "hampton": {
       "label": "Hampton",
@@ -3276,7 +3478,9 @@
     "han": {
       "label": "Han",
       "ko": "한 · 다이너 사장",
-      "ipa": "/ˈhæn/, /ˈhɑn/"
+      "ipa": "/ˈhæn/, /ˈhɑn/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "hand": {
       "label": "hand",
@@ -3294,12 +3498,16 @@
       "label": "handle",
       "ko": "다루다, 맡아서 처리하다",
       "ipa": "/ˈhændəɫ/",
-      "dictionary": "handle"
+      "dictionary": "handle",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "hands-y": {
       "label": "hands-y",
       "ko": "handsy의 자막 표기 · 상대 몸에 함부로 손을 대는",
-      "ipa": "/ˈhændzi/"
+      "ipa": "/ˈhændzi/",
+      "difficulty": "advanced",
+      "importance": "caution"
     },
     "hang": {
       "label": "hang",
@@ -3311,7 +3519,9 @@
       "label": "Hanukkah",
       "ko": "유대교 명절 하누카",
       "ipa": "/ˈhɑnəkə/",
-      "dictionary": "Hanukkah"
+      "dictionary": "Hanukkah",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "happen": {
       "label": "happen",
@@ -3323,7 +3533,9 @@
       "label": "happy",
       "ko": "기쁜, 행복한",
       "ipa": "/ˈhæpi/",
-      "dictionary": "happy"
+      "dictionary": "happy",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "hard": {
       "label": "hard",
@@ -3358,7 +3570,9 @@
       "label": "haven't",
       "ko": "have not",
       "ipa": "/ˈhævən/, /ˈhævənt/",
-      "dictionary": "haven't"
+      "dictionary": "haven't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "hawking": {
       "label": "Hawking",
@@ -3375,13 +3589,17 @@
       "label": "he'd",
       "ko": "he would 또는 he had",
       "ipa": "/ˈhid/",
-      "dictionary": "he'd"
+      "dictionary": "he'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "he's": {
       "label": "he's",
       "ko": "he is 또는 he has",
       "ipa": "/ˈhiz/",
-      "dictionary": "he's"
+      "dictionary": "he's",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "head": {
       "label": "head",
@@ -3423,13 +3641,17 @@
       "label": "hello",
       "ko": "안녕하세요, 여보세요",
       "ipa": "/həˈɫoʊ/, /hɛˈɫoʊ/",
-      "dictionary": "hello"
+      "dictionary": "hello",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "help": {
       "label": "help",
       "ko": "돕다; The Help는 작품 제목",
       "ipa": "/ˈhɛɫp/",
-      "dictionary": "help"
+      "dictionary": "help",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "helper": {
       "label": "helper",
@@ -3453,7 +3675,9 @@
       "label": "here's",
       "ko": "here is · 여기 있다",
       "ipa": "/ˈhɪɹz/",
-      "dictionary": "here's"
+      "dictionary": "here's",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "herself": {
       "label": "herself",
@@ -3500,7 +3724,9 @@
     "hilton": {
       "label": "Hilton",
       "ko": "힐튼 · 여기서는 Paris Hilton의 성",
-      "ipa": "/ˈhɪɫtən/"
+      "ipa": "/ˈhɪɫtən/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "him": {
       "label": "him",
@@ -3590,7 +3816,9 @@
       "label": "honestly",
       "ko": "솔직히",
       "ipa": "/ˈɑnəsɫi/, /ˈɑnəstɫi/",
-      "dictionary": "honestly"
+      "dictionary": "honestly",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "honey": {
       "label": "honey",
@@ -3624,7 +3852,9 @@
     "hoover": {
       "label": "Hoover",
       "ko": "후버 · J. Edgar Hoover의 성",
-      "ipa": "/ˈhuvɝ/"
+      "ipa": "/ˈhuvɝ/",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "hope": {
       "label": "hope",
@@ -3636,12 +3866,16 @@
       "label": "horse",
       "ko": "말",
       "ipa": "/ˈhɔɹs/",
-      "dictionary": "horse"
+      "dictionary": "horse",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "horse-in-my-yard": {
       "label": "horse-in-my-yard",
       "ko": "‘내 마당에 말이 있는’ 상황을 통째로 수식어로 쓴 말",
-      "ipa": "/hɔrs ɪn maɪ jɑrd/"
+      "ipa": "/hɔrs ɪn maɪ jɑrd/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "horseradish": {
       "label": "horseradish",
@@ -3688,25 +3922,33 @@
       "label": "how'd",
       "ko": "how did의 축약형",
       "ipa": "/ˈhaʊd/",
-      "dictionary": "how'd"
+      "dictionary": "how'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "how's": {
       "label": "how's",
       "ko": "how is · 어떠냐고 묻는 말",
       "ipa": "/ˈhaʊz/",
-      "dictionary": "how's"
+      "dictionary": "how's",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "hug": {
       "label": "hug",
       "ko": "끌어안다",
       "ipa": "/ˈhəɡ/",
-      "dictionary": "hug"
+      "dictionary": "hug",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "huh": {
       "label": "huh",
       "ko": "반문하거나 반응을 구하는 ‘응?’",
       "ipa": "/ˈhə/",
-      "dictionary": "huh"
+      "dictionary": "huh",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "humanity": {
       "label": "humanity",
@@ -3760,31 +4002,41 @@
       "label": "i'd",
       "ko": "I would 또는 I had",
       "ipa": "/ˈaɪd/",
-      "dictionary": "I'd"
+      "dictionary": "I'd",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "i'll": {
       "label": "i'll",
       "ko": "I will",
       "ipa": "/ˈaɪɫ/",
-      "dictionary": "I'll"
+      "dictionary": "I'll",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "i'm": {
       "label": "i'm",
       "ko": "I am",
       "ipa": "/ˈaɪm/, /əm/",
-      "dictionary": "I'm"
+      "dictionary": "I'm",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "i've": {
       "label": "i've",
       "ko": "I have",
       "ipa": "/ˈaɪv/",
-      "dictionary": "I've"
+      "dictionary": "I've",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "icy": {
       "label": "icy",
       "ko": "얼음이 얼어 미끄러운",
       "ipa": "/ˈaɪsi/",
-      "dictionary": "icy"
+      "dictionary": "icy",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "idea": {
       "label": "idea",
@@ -3808,7 +4060,9 @@
       "label": "idiot",
       "ko": "멍청이라고 낮잡는 말",
       "ipa": "/ˈɪˌdiət/",
-      "dictionary": "idiot"
+      "dictionary": "idiot",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "if": {
       "label": "if",
@@ -3922,7 +4176,9 @@
       "label": "Instagram",
       "ko": "인스타그램",
       "ipa": "/ˌɪnstəˌɡɹæm/",
-      "dictionary": "Instagram"
+      "dictionary": "Instagram",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "instead": {
       "label": "instead",
@@ -3958,7 +4214,9 @@
       "label": "invite",
       "ko": "초대하다",
       "ipa": "/ˌɪnˈvaɪt/",
-      "dictionary": "invite"
+      "dictionary": "invite",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "involve": {
       "label": "involve",
@@ -3976,7 +4234,9 @@
       "label": "isn't",
       "ko": "is not",
       "ipa": "/ˈɪzən/, /ˈɪzənt/, /ɪzənt/",
-      "dictionary": "isn't"
+      "dictionary": "isn't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "issue": {
       "label": "issue",
@@ -3994,13 +4254,17 @@
       "label": "it'd",
       "ko": "it would 또는 it had",
       "ipa": "/ˈɪtəd/",
-      "dictionary": "it'd"
+      "dictionary": "it'd",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "it'll": {
       "label": "it'll",
       "ko": "it will",
       "ipa": "/ˈɪtəɫ/, /ˈɪtɫ/",
-      "dictionary": "it'll"
+      "dictionary": "it'll",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "it's": {
       "label": "it's",
@@ -4022,13 +4286,17 @@
     "j": {
       "label": "j",
       "ko": "J. Edgar Hoover 이름의 첫 글자",
-      "ipa": "/ˈdʒeɪ/"
+      "ipa": "/ˈdʒeɪ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "jacket": {
       "label": "jacket",
       "ko": "재킷, 겉옷",
       "ipa": "/ˈdʒækət/, /ˈdʒækɪt/",
-      "dictionary": "jacket"
+      "dictionary": "jacket",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "jail": {
       "label": "jail",
@@ -4039,7 +4307,9 @@
     "james": {
       "label": "James",
       "ko": "제임스 · 도어맨 이름",
-      "ipa": "/ˈdʒeɪmz/"
+      "ipa": "/ˈdʒeɪmz/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "janitor": {
       "label": "janitor",
@@ -4063,7 +4333,9 @@
       "label": "jewish",
       "ko": "유대교의, 유대인의",
       "ipa": "/ˈdʒuɪʃ/",
-      "dictionary": "Jewish"
+      "dictionary": "Jewish",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "jingle": {
       "label": "jingle",
@@ -4117,7 +4389,9 @@
       "label": "Kardashian",
       "ko": "카다시안 · 유명인 성",
       "ipa": "/ˈkɑdəˌʃeɪn/",
-      "dictionary": "Kardashian"
+      "dictionary": "Kardashian",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "keep": {
       "label": "keep",
@@ -4129,7 +4403,9 @@
       "label": "ketchup",
       "ko": "케첩",
       "ipa": "/ˈkɛtʃəp/",
-      "dictionary": "ketchup"
+      "dictionary": "ketchup",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "keyboard": {
       "label": "keyboard",
@@ -4152,7 +4428,9 @@
     "kim": {
       "label": "Kim",
       "ko": "킴 · Kim Kardashian의 이름",
-      "ipa": "/ˈkɪm/"
+      "ipa": "/ˈkɪm/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "kind": {
       "label": "kind",
@@ -4169,13 +4447,17 @@
     "kippur": {
       "label": "Kippur",
       "ko": "Yom Kippur의 일부 · 유대교 속죄일",
-      "ipa": "/ˈkɪpɝ/"
+      "ipa": "/ˈkɪpɝ/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "kitten": {
       "label": "kitten",
       "ko": "새끼 고양이",
       "ipa": "/ˈkɪtən/",
-      "dictionary": "kitten"
+      "dictionary": "kitten",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "knee": {
       "label": "knee",
@@ -4215,12 +4497,16 @@
     "kournikova": {
       "label": "Kournikova",
       "ko": "쿠르니코바 · 테니스 선수의 성",
-      "ipa": "/ˌkʊrnɪˈkoʊvə/"
+      "ipa": "/ˌkʊrnɪˈkoʊvə/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "la-la-la-la": {
       "label": "la-la-la-la",
       "ko": "흥얼거리는 후렴 소리",
-      "ipa": "/lɑ lɑ lɑ lɑ/"
+      "ipa": "/lɑ lɑ lɑ lɑ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "labor": {
       "label": "labor",
@@ -4237,7 +4523,9 @@
     "landis": {
       "label": "Landis",
       "ko": "랜디스 · 피치의 성",
-      "ipa": "/ˈɫændɪs/"
+      "ipa": "/ˈɫændɪs/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "last": {
       "label": "last",
@@ -4312,13 +4600,17 @@
     "lee": {
       "label": "Lee",
       "ko": "리 · 한의 성",
-      "ipa": "/ˈɫi/"
+      "ipa": "/ˈɫi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "leg": {
       "label": "leg",
       "ko": "다리",
       "ipa": "/ˈɫɛɡ/",
-      "dictionary": "leg"
+      "dictionary": "leg",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "legal": {
       "label": "legal",
@@ -4330,7 +4622,9 @@
       "label": "legging",
       "ko": "몸에 붙는 레깅스, 보통 복수",
       "ipa": "/ˈɫɛɡɪŋ/",
-      "dictionary": "legging"
+      "dictionary": "legging",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "less": {
       "label": "less",
@@ -4348,7 +4642,9 @@
       "label": "let's",
       "ko": "let us · 함께 ~하자",
       "ipa": "/ˈɫɛts/",
-      "dictionary": "let's"
+      "dictionary": "let's",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "liar": {
       "label": "liar",
@@ -4504,18 +4800,24 @@
       "label": "lunch",
       "ko": "점심",
       "ipa": "/ˈɫəntʃ/",
-      "dictionary": "lunch"
+      "dictionary": "lunch",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "m&ms": {
       "label": "M&Ms",
       "ko": "엠앤엠즈 초콜릿 사탕",
-      "ipa": "/ˌɛm ən ˈɛmz/"
+      "ipa": "/ˌɛm ən ˈɛmz/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "mad": {
       "label": "mad",
       "ko": "화난; 아주 열광하는",
       "ipa": "/ˈmæd/",
-      "dictionary": "mad"
+      "dictionary": "mad",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "maid": {
       "label": "maid",
@@ -4539,13 +4841,17 @@
       "label": "Manhattan",
       "ko": "뉴욕 맨해튼",
       "ipa": "/mænˈhætən/",
-      "dictionary": "manhattan"
+      "dictionary": "manhattan",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "maniac": {
       "label": "maniac",
       "ko": "광적으로 행동하는 사람을 가리키는 과장된 말",
       "ipa": "/ˈmeɪniˌæk/",
-      "dictionary": "maniac"
+      "dictionary": "maniac",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "many": {
       "label": "many",
@@ -4557,7 +4863,9 @@
       "label": "marry",
       "ko": "결혼하다, 합치다",
       "ipa": "/ˈmɛɹi/",
-      "dictionary": "marry"
+      "dictionary": "marry",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "mars": {
       "label": "Mars",
@@ -4567,17 +4875,23 @@
     "martin": {
       "label": "Martin",
       "ko": "마틴 · 캐럴라인 아버지의 이름",
-      "ipa": "/ˈmɑɹtən/, /ˈmɑɹtɪn/"
+      "ipa": "/ˈmɑɹtən/, /ˈmɑɹtɪn/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "mary": {
       "label": "Mary",
       "ko": "메리 · 행사장에서 만나는 인물",
-      "ipa": "/ˈmɛɹi/"
+      "ipa": "/ˈmɛɹi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "mastbaum": {
       "label": "Mastbaum",
       "ko": "매스트바움 · 피치와 경쟁하는 미스티의 성",
-      "ipa": "/ˈmæstbaʊm/"
+      "ipa": "/ˈmæstbaʊm/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "matter": {
       "label": "matter",
@@ -4588,7 +4902,9 @@
     "max": {
       "label": "Max",
       "ko": "맥스 · 주인공",
-      "ipa": "/ˈmæks/"
+      "ipa": "/ˈmæks/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "may": {
       "label": "may",
@@ -4629,7 +4945,9 @@
       "label": "meet",
       "ko": "만나다",
       "ipa": "/ˈmit/",
-      "dictionary": "meet"
+      "dictionary": "meet",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "menopause": {
       "label": "menopause",
@@ -4652,13 +4970,17 @@
       "label": "meow",
       "ko": "고양이가 야옹 하다",
       "ipa": "/miˈaʊ/",
-      "dictionary": "meow"
+      "dictionary": "meow",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "merry": {
       "label": "merry",
       "ko": "즐거운; Merry Christmas는 성탄 인사",
       "ipa": "/ˈmɛɹi/",
-      "dictionary": "merry"
+      "dictionary": "merry",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "met": {
       "label": "met",
@@ -4670,12 +4992,16 @@
       "label": "meth",
       "ko": "메스암페타민을 줄여 부르는 말",
       "ipa": "/ˈmɛθ/",
-      "dictionary": "meth"
+      "dictionary": "meth",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "mid-dismount": {
       "label": "mid-dismount",
       "ko": "말에서 한창 내리는 도중",
-      "ipa": "/ˌmɪd dɪsˈmaʊnt/"
+      "ipa": "/ˌmɪd dɪsˈmaʊnt/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "middle": {
       "label": "middle",
@@ -4699,7 +5025,9 @@
       "label": "milk",
       "ko": "우유",
       "ipa": "/ˈmɪɫk/",
-      "dictionary": "milk"
+      "dictionary": "milk",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "million": {
       "label": "million",
@@ -4764,7 +5092,9 @@
       "label": "mom",
       "ko": "엄마",
       "ipa": "/ˈmɑm/",
-      "dictionary": "mom"
+      "dictionary": "mom",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "money": {
       "label": "money",
@@ -4800,7 +5130,9 @@
       "label": "morning",
       "ko": "아침, 오전",
       "ipa": "/ˈmɔɹnɪŋ/",
-      "dictionary": "morning"
+      "dictionary": "morning",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "most": {
       "label": "most",
@@ -4830,7 +5162,9 @@
       "label": "mouth",
       "ko": "입",
       "ipa": "/ˈmaʊθ/",
-      "dictionary": "mouth"
+      "dictionary": "mouth",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "move": {
       "label": "move",
@@ -4848,13 +5182,17 @@
       "label": "mr",
       "ko": "남성에게 붙이는 Mr. 호칭",
       "ipa": "/ˈmɪstər/",
-      "dictionary": "mr"
+      "dictionary": "mr",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "mrs": {
       "label": "mrs",
       "ko": "Mrs. · 기혼 여성 호칭, Mrs. Claus는 산타 부인",
       "ipa": "/ˈmɪsɪz/",
-      "dictionary": "Mrs"
+      "dictionary": "Mrs",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "much": {
       "label": "much",
@@ -4895,7 +5233,9 @@
     "muy": {
       "label": "muy",
       "ko": "스페인어 · 매우",
-      "ipa": "/mwi/"
+      "ipa": "/mwi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "my": {
       "label": "my",
@@ -4990,7 +5330,9 @@
     "newly-divorced": {
       "label": "newly-divorced",
       "ko": "최근 이혼한",
-      "ipa": "/ˈnuli dɪˈvɔrst/"
+      "ipa": "/ˈnuli dɪˈvɔrst/",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "news": {
       "label": "news",
@@ -5008,7 +5350,9 @@
       "label": "nice",
       "ko": "좋은, 친절한",
       "ipa": "/ˈnaɪs/, /ˈnis/",
-      "dictionary": "nice"
+      "dictionary": "nice",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "night": {
       "label": "night",
@@ -5019,7 +5363,9 @@
     "nine-hour": {
       "label": "nine-hour",
       "ko": "아홉 시간짜리",
-      "ipa": "/naɪn aʊər/"
+      "ipa": "/naɪn aʊər/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "no": {
       "label": "no",
@@ -5090,13 +5436,17 @@
     "number-one": {
       "label": "number-one",
       "ko": "가장 좋아하는, 첫손에 꼽는",
-      "ipa": "/ˌnəmbɝˈwən/"
+      "ipa": "/ˌnəmbɝˈwən/",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "o'brien": {
       "label": "o'brien",
       "ko": "오브라이언 · 메리 가족의 성",
       "ipa": "/oʊˈbɹaɪɪn/",
-      "dictionary": "O'Brien"
+      "dictionary": "O'Brien",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "obnoxious": {
       "label": "obnoxious",
@@ -5143,12 +5493,16 @@
     "oh-ho-ho": {
       "label": "oh-ho-ho",
       "ko": "산타의 웃음을 흉내 낸 소리",
-      "ipa": "/oʊ hoʊ hoʊ/"
+      "ipa": "/oʊ hoʊ hoʊ/",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "okay": {
       "label": "okay",
       "ko": "알겠어, 괜찮은",
-      "ipa": "/ˌoʊˈkeɪ/"
+      "ipa": "/ˌoʊˈkeɪ/",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "old": {
       "label": "old",
@@ -5159,7 +5513,9 @@
     "old-school": {
       "label": "old-school",
       "ko": "옛날 방식으로, 전통적인",
-      "ipa": "/ˌoʊɫdˈskuɫ/"
+      "ipa": "/ˌoʊɫdˈskuɫ/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "old-timey": {
       "label": "old-timey",
@@ -5169,7 +5525,9 @@
     "oleg": {
       "label": "Oleg",
       "ko": "올레그 · 식당 요리사",
-      "ipa": "/ˈoʊɫəɡ/"
+      "ipa": "/ˈoʊɫəɡ/",
+      "difficulty": "elementary",
+      "importance": "scene"
     },
     "on": {
       "label": "on",
@@ -5193,7 +5551,9 @@
       "label": "one-eyed",
       "ko": "눈이 하나인",
       "ipa": "/ˌwəˈnaɪd/",
-      "dictionary": "one-eyed"
+      "dictionary": "one-eyed",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "only": {
       "label": "only",
@@ -5205,13 +5565,17 @@
       "label": "ooh",
       "ko": "놀람·감탄·불편함 등을 나타내는 소리",
       "ipa": "/ˈu/",
-      "dictionary": "ooh"
+      "dictionary": "ooh",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "open": {
       "label": "open",
       "ko": "열다, 영업을 시작하다",
       "ipa": "/ˈoʊpən/",
-      "dictionary": "open"
+      "dictionary": "open",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "opportunity": {
       "label": "opportunity",
@@ -5289,7 +5653,9 @@
       "label": "overreact",
       "ko": "상황에 지나치게 반응하다",
       "ipa": "/ˈoʊvɝɹiˈækt/",
-      "dictionary": "overreact"
+      "dictionary": "overreact",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "own": {
       "label": "own",
@@ -5300,7 +5666,9 @@
     "pacino": {
       "label": "Pacino",
       "ko": "파치노 · 배우 Al Pacino의 성",
-      "ipa": "/pəˈsinoʊ/"
+      "ipa": "/pəˈsinoʊ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "pack": {
       "label": "pack",
@@ -5324,13 +5692,17 @@
       "label": "pair",
       "ko": "한 쌍, 두 짝이 한 벌인 것",
       "ipa": "/ˈpɛɹ/",
-      "dictionary": "pair"
+      "dictionary": "pair",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "pants": {
       "label": "pants",
       "ko": "바지",
       "ipa": "/ˈpænts/",
-      "dictionary": "pants"
+      "dictionary": "pants",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "paper": {
       "label": "paper",
@@ -5348,7 +5720,9 @@
       "label": "Paris",
       "ko": "파리 / Paris Hilton의 이름",
       "ipa": "/ˈpæɹɪs/, /ˈpɛɹɪs/",
-      "dictionary": "Paris"
+      "dictionary": "Paris",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "park": {
       "label": "park",
@@ -5383,7 +5757,9 @@
     "patrick": {
       "label": "Patrick",
       "ko": "패트릭 · 메리의 형제",
-      "ipa": "/ˈpætɹɪk/"
+      "ipa": "/ˈpætɹɪk/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "pattern": {
       "label": "pattern",
@@ -5394,7 +5770,9 @@
     "paulina": {
       "label": "Paulina",
       "ko": "폴리나 · 다이너에서 일하던 직원",
-      "ipa": "/ˌpɔˈɫinə/"
+      "ipa": "/ˌpɔˈɫinə/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "pay": {
       "label": "pay",
@@ -5417,7 +5795,9 @@
       "label": "pee",
       "ko": "오줌을 누다 · 비격식",
       "ipa": "/ˈpi/",
-      "dictionary": "pee"
+      "dictionary": "pee",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "penniless": {
       "label": "penniless",
@@ -5501,7 +5881,9 @@
       "label": "phone",
       "ko": "전화, 전화기",
       "ipa": "/ˈfoʊn/",
-      "dictionary": "phone"
+      "dictionary": "phone",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "photo": {
       "label": "photo",
@@ -5549,13 +5931,17 @@
       "label": "piss",
       "ko": "piss off · 화나게 하다라는 거친 구어",
       "ipa": "/ˈpɪs/",
-      "dictionary": "piss"
+      "dictionary": "piss",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "pissed": {
       "label": "pissed",
       "ko": "단단히 화난 · 거친 구어",
       "ipa": "/ˈpɪst/",
-      "dictionary": "pissed"
+      "dictionary": "pissed",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "pjs": {
       "label": "PJs",
@@ -5621,13 +6007,17 @@
       "label": "pony",
       "ko": "조랑말",
       "ipa": "/ˈpoʊˌni/",
-      "dictionary": "pony"
+      "dictionary": "pony",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "ponzi": {
       "label": "Ponzi",
       "ko": "Ponzi scheme · 신규 투자금으로 기존 투자자를 갚는 사기",
       "ipa": "/ˈpɑnzi/",
-      "dictionary": "Ponzi"
+      "dictionary": "Ponzi",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "pool": {
       "label": "pool",
@@ -5875,7 +6265,9 @@
     "radiohead": {
       "label": "Radiohead",
       "ko": "라디오헤드 · 밴드 이름",
-      "ipa": "/ˈreɪdioʊhɛd/"
+      "ipa": "/ˈreɪdioʊhɛd/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "rag": {
       "label": "rag",
@@ -5904,7 +6296,9 @@
     "rapido": {
       "label": "rapido",
       "ko": "스페인어 rápido · 빠르게",
-      "ipa": "/ˈrapiðo/"
+      "ipa": "/ˈrapiðo/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "raspberry": {
       "label": "raspberry",
@@ -5922,7 +6316,9 @@
       "label": "ready",
       "ko": "준비된",
       "ipa": "/ˈɹɛdi/",
-      "dictionary": "ready"
+      "dictionary": "ready",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "real": {
       "label": "real",
@@ -5933,7 +6329,9 @@
     "real-life": {
       "label": "real-life",
       "ko": "실생활의, 실제로 겪는",
-      "ipa": "/ˈɹiɫˌɫaɪf/"
+      "ipa": "/ˈɹiɫˌɫaɪf/",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "realistic": {
       "label": "realistic",
@@ -5987,7 +6385,9 @@
       "label": "reindeer",
       "ko": "순록",
       "ipa": "/ˈɹeɪnˌdɪɹ/",
-      "dictionary": "reindeer"
+      "dictionary": "reindeer",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "relax": {
       "label": "relax",
@@ -6034,7 +6434,9 @@
     "rent-a-fur": {
       "label": "rent-a-fur",
       "ko": "빌려 입는 모피 외투처럼 부른 즉석 합성어",
-      "ipa": "/ˈrɛnt ə fɝ/"
+      "ipa": "/ˈrɛnt ə fɝ/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "report": {
       "label": "report",
@@ -6045,7 +6447,9 @@
     "repossessed": {
       "label": "repossessed",
       "ko": "대금 미납 등으로 회수된",
-      "ipa": "/ˌɹipəˈzɛst/"
+      "ipa": "/ˌɹipəˈzɛst/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "request": {
       "label": "request",
@@ -6069,7 +6473,9 @@
       "label": "restaurant",
       "ko": "식당",
       "ipa": "/ˈɹɛsˌtɹɑnt/, /ˈɹɛstɝˌɑnt/",
-      "dictionary": "restaurant"
+      "dictionary": "restaurant",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "result": {
       "label": "result",
@@ -6164,7 +6570,9 @@
     "robbie": {
       "label": "Robbie",
       "ko": "로비 · 맥스의 남자 친구",
-      "ipa": "/ˈɹɑbi/"
+      "ipa": "/ˈɹɑbi/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "roof": {
       "label": "roof",
@@ -6211,7 +6619,9 @@
     "rudolph": {
       "label": "Rudolph",
       "ko": "루돌프 · 산타의 순록 이름",
-      "ipa": "/ˈɹudɔf/, /ˈɹudɔɫf/"
+      "ipa": "/ˈɹudɔf/, /ˈɹudɔɫf/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "ruin": {
       "label": "ruin",
@@ -6229,12 +6639,16 @@
       "label": "russian",
       "ko": "러시아의, 러시아인",
       "ipa": "/ˈɹəʃən/",
-      "dictionary": "Russian"
+      "dictionary": "Russian",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "s.t.d": {
       "label": "S.T.D.",
       "ko": "STD · 성매개질환의 약어",
-      "ipa": "/ˌɛs ti ˈdi/"
+      "ipa": "/ˌɛs ti ˈdi/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "saas-fee": {
       "label": "Saas-Fee",
@@ -6287,7 +6701,9 @@
       "label": "sandwich",
       "ko": "샌드위치",
       "ipa": "/ˈsæmwɪtʃ/, /ˈsændwɪtʃ/, /ˈsænwɪtʃ/",
-      "dictionary": "sandwich"
+      "dictionary": "sandwich",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "santa": {
       "label": "Santa",
@@ -6298,12 +6714,16 @@
     "santaland": {
       "label": "Santaland",
       "ko": "산타 행사장 이름",
-      "ipa": "/ˈsæntəˌlænd/"
+      "ipa": "/ˈsæntəˌlænd/",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "santaworld": {
       "label": "Santaworld",
       "ko": "산타 행사장 이름",
-      "ipa": "/ˈsæntəˌwɝld/"
+      "ipa": "/ˈsæntəˌwɝld/",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "sat": {
       "label": "SAT",
@@ -6361,7 +6781,9 @@
     "schindler": {
       "label": "Schindler",
       "ko": "쉰들러 · 영화 제목에 등장하는 성",
-      "ipa": "/ˈʃɪndɫɝ/"
+      "ipa": "/ˈʃɪndɫɝ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "school": {
       "label": "school",
@@ -6372,7 +6794,9 @@
     "schoolkids": {
       "label": "schoolkids",
       "ko": "학교에 다니는 아이들",
-      "ipa": "/ˈskulˌkɪdz/"
+      "ipa": "/ˈskulˌkɪdz/",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "schwarzenegger": {
       "label": "schwarzenegger",
@@ -6384,7 +6808,9 @@
       "label": "screw",
       "ko": "get screwed · 당하다; 성적 중의도 있는 거친 말",
       "ipa": "/ˈskɹu/",
-      "dictionary": "screw"
+      "dictionary": "screw",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "scurvy": {
       "label": "scurvy",
@@ -6431,7 +6857,9 @@
     "sedaris": {
       "label": "Sedaris",
       "ko": "시더리스 · 유머 작가 David Sedaris의 성",
-      "ipa": "/sɪˈdɛrɪs/"
+      "ipa": "/sɪˈdɛrɪs/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "see": {
       "label": "see",
@@ -6563,19 +6991,25 @@
       "label": "she'd",
       "ko": "she would 또는 she had",
       "ipa": "/ˈʃid/",
-      "dictionary": "she'd"
+      "dictionary": "she'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "she'll": {
       "label": "she'll",
       "ko": "she will",
       "ipa": "/ˈʃiɫ/",
-      "dictionary": "she'll"
+      "dictionary": "she'll",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "she's": {
       "label": "she's",
       "ko": "she is 또는 she has",
       "ipa": "/ˈʃiz/",
-      "dictionary": "she's"
+      "dictionary": "she's",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "shiny": {
       "label": "shiny",
@@ -6629,7 +7063,9 @@
       "label": "should've",
       "ko": "should have · ~했어야 했다",
       "ipa": "/ˈʃʊdəv/",
-      "dictionary": "should've"
+      "dictionary": "should've",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "show": {
       "label": "show",
@@ -6647,7 +7083,9 @@
       "label": "sick",
       "ko": "아픈; 속어로 끝내주는",
       "ipa": "/ˈsɪk/",
-      "dictionary": "sick"
+      "dictionary": "sick",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "side": {
       "label": "side",
@@ -6700,7 +7138,9 @@
       "label": "sister",
       "ko": "여자 형제, 가까운 상대를 부르는 말",
       "ipa": "/ˈsɪstɝ/",
-      "dictionary": "sister"
+      "dictionary": "sister",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "sit": {
       "label": "sit",
@@ -6717,13 +7157,17 @@
     "six-year-olds": {
       "label": "six-year-olds",
       "ko": "여섯 살 아이들",
-      "ipa": "/ˈsɪks jɪr oʊldz/"
+      "ipa": "/ˈsɪks jɪr oʊldz/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "ski": {
       "label": "ski",
       "ko": "스키, 스키를 타다",
       "ipa": "/ˈski/",
-      "dictionary": "ski"
+      "dictionary": "ski",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "skin": {
       "label": "skin",
@@ -6735,25 +7179,33 @@
       "label": "skinny",
       "ko": "마른, 몸에 꼭 붙는",
       "ipa": "/ˈskɪni/",
-      "dictionary": "skinny"
+      "dictionary": "skinny",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "slave": {
       "label": "slave",
       "ko": "노예로 강제된 사람; slave ship은 노예선",
       "ipa": "/ˈsɫeɪv/",
-      "dictionary": "slave"
+      "dictionary": "slave",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "sled": {
       "label": "sled",
       "ko": "썰매",
       "ipa": "/ˈsɫɛd/",
-      "dictionary": "sled"
+      "dictionary": "sled",
+      "difficulty": "intermediate",
+      "importance": "scene"
     },
     "sleep": {
       "label": "sleep",
       "ko": "자다",
       "ipa": "/ˈsɫip/",
-      "dictionary": "sleep"
+      "dictionary": "sleep",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "slight": {
       "label": "slight",
@@ -6795,12 +7247,16 @@
       "label": "smile",
       "ko": "미소, 미소 짓다",
       "ipa": "/ˈsmaɪɫ/",
-      "dictionary": "smile"
+      "dictionary": "smile",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "snakeskin": {
       "label": "snakeskin",
       "ko": "뱀가죽·뱀가죽 무늬",
-      "ipa": "/ˈsneɪkˌskɪn/"
+      "ipa": "/ˈsneɪkˌskɪn/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "snap": {
       "label": "snap",
@@ -6812,7 +7268,9 @@
       "label": "sneeze",
       "ko": "재채기하다",
       "ipa": "/ˈsniz/",
-      "dictionary": "sneeze"
+      "dictionary": "sneeze",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "snow": {
       "label": "snow",
@@ -6823,12 +7281,16 @@
     "snowleg": {
       "label": "snowleg",
       "ko": "눈 snow와 올레그 Oleg를 합친 별명",
-      "ipa": "/ˈsnoʊlɛɡ/"
+      "ipa": "/ˈsnoʊlɛɡ/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "snowsuits": {
       "label": "snowsuits",
       "ko": "방한용 일체형 옷들",
-      "ipa": "/ˈsnoʊˌsuts/"
+      "ipa": "/ˈsnoʊˌsuts/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "so": {
       "label": "so",
@@ -6906,7 +7368,9 @@
       "label": "sorry",
       "ko": "미안한, 유감인; feel sorry for는 딱하게 여기다",
       "ipa": "/ˈsɑɹi/",
-      "dictionary": "sorry"
+      "dictionary": "sorry",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "sound": {
       "label": "sound",
@@ -6918,7 +7382,9 @@
       "label": "spanish",
       "ko": "스페인어, 스페인의",
       "ipa": "/ˈspænɪʃ/",
-      "dictionary": "spanish"
+      "dictionary": "spanish",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "speak": {
       "label": "speak",
@@ -7013,7 +7479,9 @@
     "sstreet": {
       "label": "sstreet",
       "ko": "Street의 자막 철자 오류 · 34번가 영화 제목",
-      "ipa": "/strit/"
+      "ipa": "/strit/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "st": {
       "label": "st",
@@ -7043,7 +7511,9 @@
       "label": "staircase",
       "ko": "계단, 층계",
       "ipa": "/ˈstɛɹˌkeɪs/",
-      "dictionary": "staircase"
+      "dictionary": "staircase",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "stand": {
       "label": "stand",
@@ -7061,7 +7531,9 @@
       "label": "Starbucks",
       "ko": "스타벅스",
       "ipa": "/ˈstɑɹˌbəks/",
-      "dictionary": "Starbucks"
+      "dictionary": "Starbucks",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "start": {
       "label": "start",
@@ -7108,12 +7580,16 @@
     "stephen": {
       "label": "Stephen",
       "ko": "스티븐 · Stephen Hawking의 이름",
-      "ipa": "/ˈstivən/"
+      "ipa": "/ˈstivən/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "steven": {
       "label": "Steven",
       "ko": "스티븐 · 캐럴라인의 사촌 이름",
-      "ipa": "/ˈstivən/"
+      "ipa": "/ˈstivən/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "stick": {
       "label": "stick",
@@ -7124,7 +7600,9 @@
     "stiffed": {
       "label": "stiffed",
       "ko": "팁·대금을 떼먹은, 떼인",
-      "ipa": "/ˈstɪft/"
+      "ipa": "/ˈstɪft/",
+      "difficulty": "upper",
+      "importance": "caution"
     },
     "still": {
       "label": "still",
@@ -7214,13 +7692,17 @@
       "label": "stupid",
       "ko": "어리석은",
       "ipa": "/ˈstupəd/, /ˈstupɪd/",
-      "dictionary": "stupid"
+      "dictionary": "stupid",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "subway": {
       "label": "subway",
       "ko": "지하철",
       "ipa": "/ˈsəbˌweɪ/",
-      "dictionary": "subway"
+      "dictionary": "subway",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "success": {
       "label": "success",
@@ -7238,7 +7720,9 @@
       "label": "suck",
       "ko": "빨다; 구어로 형편없다",
       "ipa": "/ˈsək/",
-      "dictionary": "suck"
+      "dictionary": "suck",
+      "difficulty": "intermediate",
+      "importance": "caution"
     },
     "suggest": {
       "label": "suggest",
@@ -7310,13 +7794,17 @@
       "label": "Swiss",
       "ko": "스위스의",
       "ipa": "/ˈswɪs/",
-      "dictionary": "swiss"
+      "dictionary": "swiss",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "switzerland": {
       "label": "Switzerland",
       "ko": "스위스",
       "ipa": "/ˈswɪtsɝɫənd/",
-      "dictionary": "Switzerland"
+      "dictionary": "Switzerland",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "system": {
       "label": "system",
@@ -7328,7 +7816,9 @@
       "label": "t-shirt",
       "ko": "티셔츠",
       "ipa": "/ˈtiˌsɝt/",
-      "dictionary": "T-shirt"
+      "dictionary": "T-shirt",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "table": {
       "label": "table",
@@ -7382,12 +7872,16 @@
       "label": "taper",
       "ko": "서서히 줄어들다; taper off는 기세가 잦아들다",
       "ipa": "/ˈteɪpɝ/",
-      "dictionary": "taper"
+      "dictionary": "taper",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "taquitos": {
       "label": "taquitos",
       "ko": "가늘게 말아 튀기거나 구운 토르티야 간식들",
-      "ipa": "/tɑˈkitoʊz/"
+      "ipa": "/tɑˈkitoʊz/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "tarp": {
       "label": "tarp",
@@ -7476,7 +7970,9 @@
     "tetons": {
       "label": "Tetons",
       "ko": "Grand Tetons · 미국의 산 이름",
-      "ipa": "/ˈtitɑnz/, /ˈtitənz/"
+      "ipa": "/ˈtitɑnz/, /ˈtitənz/",
+      "difficulty": "advanced",
+      "importance": "scene"
     },
     "than": {
       "label": "than",
@@ -7488,7 +7984,9 @@
       "label": "thank",
       "ko": "고마워하다, 감사를 표하다",
       "ipa": "/ˈθæŋk/",
-      "dictionary": "thank"
+      "dictionary": "thank",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "thanksgiving": {
       "label": "Thanksgiving",
@@ -7506,7 +8004,9 @@
       "label": "that'll",
       "ko": "that will",
       "ipa": "/ˈðætəɫ/",
-      "dictionary": "that'll"
+      "dictionary": "that'll",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "that's": {
       "label": "that's",
@@ -7554,13 +8054,17 @@
       "label": "there'd",
       "ko": "there would 또는 there had",
       "ipa": "/ˈðɛɹd/",
-      "dictionary": "there'd"
+      "dictionary": "there'd",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "there's": {
       "label": "there's",
       "ko": "there is 또는 there has",
       "ipa": "/ˈðɛɹz/",
-      "dictionary": "there's"
+      "dictionary": "there's",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "they": {
       "label": "they",
@@ -7572,25 +8076,33 @@
       "label": "they'd",
       "ko": "they would 또는 they had",
       "ipa": "/ˈðeɪd/",
-      "dictionary": "they'd"
+      "dictionary": "they'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "they'll": {
       "label": "they'll",
       "ko": "they will",
       "ipa": "/ˈðeɪɫ/",
-      "dictionary": "they'll"
+      "dictionary": "they'll",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "they're": {
       "label": "they're",
       "ko": "they are",
       "ipa": "/ˈðɛɹ/",
-      "dictionary": "they're"
+      "dictionary": "they're",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "they've": {
       "label": "they've",
       "ko": "they have",
       "ipa": "/ˈðeɪv/",
-      "dictionary": "they've"
+      "dictionary": "they've",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "thing": {
       "label": "thing",
@@ -7638,7 +8150,9 @@
       "label": "three-legged",
       "ko": "다리가 세 개인",
       "ipa": "/ˈθri ˌlɛɡəd/",
-      "dictionary": "three-legged"
+      "dictionary": "three-legged",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "thrill": {
       "label": "thrill",
@@ -7662,7 +8176,9 @@
       "label": "tiara",
       "ko": "작은 장식 왕관",
       "ipa": "/tiˈɑɹə/",
-      "dictionary": "tiara"
+      "dictionary": "tiara",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "tight": {
       "label": "tight",
@@ -7710,13 +8226,17 @@
       "label": "today",
       "ko": "오늘",
       "ipa": "/təˈdeɪ/, /tuˈdeɪ/",
-      "dictionary": "today"
+      "dictionary": "today",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "toddler": {
       "label": "toddler",
       "ko": "걸음마를 하는 어린아이",
       "ipa": "/ˈtɑdɫɝ/",
-      "dictionary": "toddler"
+      "dictionary": "toddler",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "together": {
       "label": "together",
@@ -7734,7 +8254,9 @@
       "label": "tomorrow",
       "ko": "내일",
       "ipa": "/təˈmɑˌɹoʊ/, /tuˈmɑˌɹoʊ/",
-      "dictionary": "tomorrow"
+      "dictionary": "tomorrow",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "tone": {
       "label": "tone",
@@ -7751,7 +8273,9 @@
     "tony": {
       "label": "Tony",
       "ko": "토니 · 11화 마구간 관계자",
-      "ipa": "/ˈtoʊni/"
+      "ipa": "/ˈtoʊni/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "too": {
       "label": "too",
@@ -7781,7 +8305,9 @@
       "label": "towel",
       "ko": "수건",
       "ipa": "/ˈtaʊəɫ/, /ˈtaʊɫ/",
-      "dictionary": "towel"
+      "dictionary": "towel",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "town": {
       "label": "town",
@@ -7858,7 +8384,9 @@
       "label": "Tribeca",
       "ko": "트라이베카 · 맨해튼의 지역 이름",
       "ipa": "/tɹɪˈbɛkə/",
-      "dictionary": "Tribeca"
+      "dictionary": "Tribeca",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "trip": {
       "label": "trip",
@@ -7870,7 +8398,9 @@
       "label": "trophy",
       "ko": "성과를 기리는 트로피·상",
       "ipa": "/ˈtɹoʊfi/",
-      "dictionary": "trophy"
+      "dictionary": "trophy",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "trouble": {
       "label": "trouble",
@@ -7894,12 +8424,16 @@
       "label": "try",
       "ko": "해 보다, 노력하다",
       "ipa": "/ˈtɹaɪ/",
-      "dictionary": "try"
+      "dictionary": "try",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "tryin": {
       "label": "tryin",
       "ko": "trying에서 끝소리를 줄인 표기",
-      "ipa": "/ˈtraɪɪn/"
+      "ipa": "/ˈtraɪɪn/",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "tunnel": {
       "label": "tunnel",
@@ -7941,7 +8475,9 @@
       "label": "Twitter",
       "ko": "트위터 · 작중 소셜 미디어 이름",
       "ipa": "/ˈtwɪtɝ/",
-      "dictionary": "twitter"
+      "dictionary": "twitter",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "two": {
       "label": "two",
@@ -7959,7 +8495,9 @@
       "label": "UGG",
       "ko": "어그 부츠 상표",
       "ipa": "/ʌɡ/",
-      "dictionary": "ugg"
+      "dictionary": "ugg",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "ugh": {
       "label": "ugh",
@@ -7971,19 +8509,25 @@
       "label": "uh",
       "ko": "말을 고르며 내는 ‘어’",
       "ipa": "/ˈə/",
-      "dictionary": "uh"
+      "dictionary": "uh",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "uh-uh": {
       "label": "uh-uh",
       "ko": "아니라는 뜻으로 고개를 젓는 소리",
       "ipa": "/ˈʌʔʌ/",
-      "dictionary": "uh-uh"
+      "dictionary": "uh-uh",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "um": {
       "label": "um",
       "ko": "‘음’ 하며 말할 시간을 버는 소리",
       "ipa": "/ˈəm/",
-      "dictionary": "um"
+      "dictionary": "um",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "uncomfortable": {
       "label": "uncomfortable",
@@ -8138,7 +8682,9 @@
     "vladimir": {
       "label": "Vladimir",
       "ko": "블라디미르 · 인명 말장난에 쓰임",
-      "ipa": "/ˈvɫædəmɪɹ/"
+      "ipa": "/ˈvɫædəmɪɹ/",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "voice": {
       "label": "voice",
@@ -8156,7 +8702,9 @@
       "label": "wait",
       "ko": "기다리다; wait on tables는 서빙하다",
       "ipa": "/ˈweɪt/",
-      "dictionary": "wait"
+      "dictionary": "wait",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "waitress": {
       "label": "waitress",
@@ -8174,7 +8722,9 @@
       "label": "walk",
       "ko": "걷다, 데려다주다",
       "ipa": "/ˈwɑk/, /ˈwɔk/",
-      "dictionary": "walk"
+      "dictionary": "walk",
+      "difficulty": "basic",
+      "importance": "essential"
     },
     "wall": {
       "label": "wall",
@@ -8192,7 +8742,9 @@
       "label": "wanna",
       "ko": "want to가 줄어든 구어형",
       "ipa": "/ˈwɑnə/",
-      "dictionary": "wanna"
+      "dictionary": "wanna",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "want": {
       "label": "want",
@@ -8222,7 +8774,9 @@
       "label": "wasn't",
       "ko": "was not",
       "ipa": "/ˈwɑzənt/, /ˈwəzənt/",
-      "dictionary": "wasn't"
+      "dictionary": "wasn't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "watch": {
       "label": "watch",
@@ -8252,25 +8806,33 @@
       "label": "we'd",
       "ko": "we would 또는 we had",
       "ipa": "/ˈwid/",
-      "dictionary": "we'd"
+      "dictionary": "we'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "we'll": {
       "label": "we'll",
       "ko": "we will",
       "ipa": "/ˈwiɫ/, /ˈwɪɫ/",
-      "dictionary": "we'll"
+      "dictionary": "we'll",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "we're": {
       "label": "we're",
       "ko": "we are",
       "ipa": "/ˈwɝ/, /ˈwiɹ/, /ˈwɪɹ/",
-      "dictionary": "we're"
+      "dictionary": "we're",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "we've": {
       "label": "we've",
       "ko": "we have",
       "ipa": "/ˈwiv/",
-      "dictionary": "we've"
+      "dictionary": "we've",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "wear": {
       "label": "wear",
@@ -8317,7 +8879,9 @@
     "weirdest": {
       "label": "weirdest",
       "ko": "가장 이상한, 제일 기묘한",
-      "ipa": "/ˈwɪɹdəst/"
+      "ipa": "/ˈwɪɹdəst/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "well": {
       "label": "well",
@@ -8335,7 +8899,9 @@
       "label": "weren't",
       "ko": "were not",
       "ipa": "/ˈwɝənt/, /ˈwɝnt/",
-      "dictionary": "weren't"
+      "dictionary": "weren't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "wet": {
       "label": "wet",
@@ -8359,13 +8925,17 @@
       "label": "what'd",
       "ko": "what did",
       "ipa": "/ˈhwətɪd/, /ˈwətɪd/",
-      "dictionary": "what'd"
+      "dictionary": "what'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "what's": {
       "label": "what's",
       "ko": "what is 또는 what has",
       "ipa": "/ˈhwəts/, /ˈwəts/",
-      "dictionary": "what's"
+      "dictionary": "what's",
+      "difficulty": "elementary",
+      "importance": "essential"
     },
     "whatever": {
       "label": "whatever",
@@ -8388,19 +8958,25 @@
     "when'd": {
       "label": "when'd",
       "ko": "when did",
-      "ipa": "/wɛnd/"
+      "ipa": "/wɛnd/",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "when's": {
       "label": "when's",
       "ko": "when is",
       "ipa": "/ˈhwɛnz/, /ˈwɛnz/",
-      "dictionary": "when's"
+      "dictionary": "when's",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "whenever": {
       "label": "whenever",
       "ko": "~할 때마다, 언제든",
       "ipa": "/hwɛˈnɛvɝ/, /wɛˈnɛvɝ/",
-      "dictionary": "whenever"
+      "dictionary": "whenever",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "where": {
       "label": "where",
@@ -8412,13 +8988,17 @@
       "label": "where'd",
       "ko": "where did",
       "ipa": "/ˈhwɛɹd/, /ˈwɛɹd/",
-      "dictionary": "where'd"
+      "dictionary": "where'd",
+      "difficulty": "upper",
+      "importance": "listening"
     },
     "where's": {
       "label": "where's",
       "ko": "where is",
       "ipa": "/ˈhwɛɹz/, /ˈwɛɹz/",
-      "dictionary": "where's"
+      "dictionary": "where's",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "which": {
       "label": "which",
@@ -8441,7 +9021,9 @@
     "whiter": {
       "label": "whiter",
       "ko": "더 하얀, 백인 정체성을 더 의식하게 되는",
-      "ipa": "/ˈhwaɪtɝ/, /ˈwaɪtɝ/"
+      "ipa": "/ˈhwaɪtɝ/, /ˈwaɪtɝ/",
+      "difficulty": "intermediate",
+      "importance": "useful"
     },
     "who": {
       "label": "who",
@@ -8453,13 +9035,17 @@
       "label": "who's",
       "ko": "who is 또는 who has",
       "ipa": "/ˈhuz/",
-      "dictionary": "who's"
+      "dictionary": "who's",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "whoa": {
       "label": "whoa",
       "ko": "놀라거나 상대를 진정시키는 ‘워, 잠깐’",
       "ipa": "/ˈhoʊ/, /ˈhwoʊ/, /ˈwoʊ/",
-      "dictionary": "whoa"
+      "dictionary": "whoa",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "whole": {
       "label": "whole",
@@ -8489,7 +9075,9 @@
       "label": "Wikipedia",
       "ko": "위키백과; 장면에서는 검색해 보다는 동사처럼 씀",
       "ipa": "/ˈwɪkiˌpiˌdiə/",
-      "dictionary": "Wikipedia"
+      "dictionary": "Wikipedia",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "will": {
       "label": "will",
@@ -8500,7 +9088,9 @@
     "williamsburg": {
       "label": "Williamsburg",
       "ko": "윌리엄스버그 · 다이너가 있는 브루클린 지역",
-      "ipa": "/ˈwɪɫjəmzbɝɡ/"
+      "ipa": "/ˈwɪɫjəmzbɝɡ/",
+      "difficulty": "upper",
+      "importance": "scene"
     },
     "willing": {
       "label": "willing",
@@ -8529,7 +9119,9 @@
     "wired-off-their-asses": {
       "label": "wired-off-their-asses",
       "ko": "몹시 과각성돼 있다는 거친 강조 표현",
-      "ipa": "/waɪrd ɔf ðɛr ˈæsɪz/"
+      "ipa": "/waɪrd ɔf ðɛr ˈæsɪz/",
+      "difficulty": "advanced",
+      "importance": "caution"
     },
     "wish": {
       "label": "wish",
@@ -8565,7 +9157,9 @@
       "label": "won't",
       "ko": "will not",
       "ipa": "/ˈwoʊnt/",
-      "dictionary": "won't"
+      "dictionary": "won't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "wonder": {
       "label": "wonder",
@@ -8600,7 +9194,9 @@
     "workin": {
       "label": "workin",
       "ko": "working에서 끝소리를 줄인 표기",
-      "ipa": "/ˈwɝkɪn/"
+      "ipa": "/ˈwɝkɪn/",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "world": {
       "label": "world",
@@ -8648,7 +9244,9 @@
       "label": "wouldn't",
       "ko": "would not",
       "ipa": "/ˈwʊdənt/",
-      "dictionary": "wouldn't"
+      "dictionary": "wouldn't",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "wow": {
       "label": "wow",
@@ -8671,13 +9269,17 @@
     "y'all": {
       "label": "y'all",
       "ko": "you all · 여러 사람을 부르는 구어형",
-      "ipa": "/ˌjɔɫ/"
+      "ipa": "/ˌjɔɫ/",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "ya": {
       "label": "ya",
       "ko": "you의 약한 발음을 적은 구어 표기",
       "ipa": "/ˈjɑ/",
-      "dictionary": "ya"
+      "dictionary": "ya",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "yank": {
       "label": "yank",
@@ -8701,7 +9303,9 @@
       "label": "yeah",
       "ko": "응, 그래",
       "ipa": "/ˈjæ/",
-      "dictionary": "yeah"
+      "dictionary": "yeah",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "year": {
       "label": "year",
@@ -8713,7 +9317,9 @@
       "label": "yep",
       "ko": "응, 맞아",
       "ipa": "/ˈjɛp/",
-      "dictionary": "yep"
+      "dictionary": "yep",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "yes": {
       "label": "yes",
@@ -8737,7 +9343,9 @@
       "label": "yom",
       "ko": "Yom Kippur의 일부 · 유대교 속죄일",
       "ipa": "/ˈjɑm/, /ˈjoʊm/",
-      "dictionary": "YOM"
+      "dictionary": "YOM",
+      "difficulty": "intermediate",
+      "importance": "reference"
     },
     "york": {
       "label": "York",
@@ -8755,31 +9363,41 @@
       "label": "you'd",
       "ko": "you would 또는 you had",
       "ipa": "/ˈjud/, /ˈjʊd/",
-      "dictionary": "you'd"
+      "dictionary": "you'd",
+      "difficulty": "intermediate",
+      "importance": "listening"
     },
     "you'll": {
       "label": "you'll",
       "ko": "you will",
       "ipa": "/ˈjuɫ/",
-      "dictionary": "you'll"
+      "dictionary": "you'll",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "you're": {
       "label": "you're",
       "ko": "you are",
       "ipa": "/ˈjuɹ/, /ˈjʊɹ/",
-      "dictionary": "you're"
+      "dictionary": "you're",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "you've": {
       "label": "you've",
       "ko": "you have",
       "ipa": "/ˈjuv/",
-      "dictionary": "you've"
+      "dictionary": "you've",
+      "difficulty": "elementary",
+      "importance": "listening"
     },
     "younger": {
       "label": "younger",
       "ko": "더 젊은",
       "ipa": "/ˈjəŋɡɝ/",
-      "dictionary": "younger"
+      "dictionary": "younger",
+      "difficulty": "elementary",
+      "importance": "practical"
     },
     "your": {
       "label": "your",
